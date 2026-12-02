@@ -1,5 +1,8 @@
 {
-  "version": "2026.12.01.1",
-  "minAppVersion": "1.0.0",
-  "notes": { "en": "Initial database: Indonesia/SE Asia focus with global deadly lookalikes.", "id": "Basis data awal: fokus Indonesia/Asia Tenggara dengan tumbuhan mirip mematikan dari seluruh dunia." }
+ "version": "2026.12.02.1",
+ "minAppVersion": "1.0.0",
+ "notes": {
+  "en": "Forest expansion: 360 species, 14 landscapes, 154 natural places, 5 new hazard profiles.",
+  "id": "Perluasan hutan: 360 spesies, 14 bentang alam, 154 tempat alam, 5 profil bahaya baru."
+ }
 }

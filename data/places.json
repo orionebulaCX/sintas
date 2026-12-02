@@ -1,0 +1,4056 @@
+[
+ {
+  "id": "tn-gunung-leuser",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Gunung Leuser",
+   "en": "Gunung Leuser National Park"
+  },
+  "province": "Aceh / Sumatera Utara",
+  "island": "SUM",
+  "lat": 3.7,
+  "lon": 97.6,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Last place where tigers, elephants, rhinos and orangutans live together. Rivers and steep rainforest.",
+   "id": "Satu-satunya tempat harimau, gajah, badak, dan orangutan hidup bersama. Sungai dan hutan hujan curam."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "wiki": "Gunung Leuser National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-batang-gadis",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Batang Gadis",
+   "en": "Batang Gadis National Park"
+  },
+  "province": "Sumatera Utara",
+  "island": "SUM",
+  "lat": 0.85,
+  "lon": 99.45,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Mandailing rainforest with Sorik Marapi volcano and tigers.",
+   "id": "Hutan hujan Mandailing dengan Gunung Sorik Marapi dan harimau."
+  },
+  "wiki": "Batang Gadis National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-siberut",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Siberut",
+   "en": "Siberut National Park"
+  },
+  "province": "Sumatera Barat",
+  "island": "SUM",
+  "lat": -1.4,
+  "lon": 98.9,
+  "habitats": [
+   "lowland_forest",
+   "mangrove",
+   "coast"
+  ],
+  "summary": {
+   "en": "Mentawai island forest with 4 endemic primates; Mentawai people live by sago.",
+   "id": "Hutan pulau Mentawai dengan 4 primata endemik; masyarakat Mentawai hidup dari sagu."
+  },
+  "hazards": [
+   "vector_borne"
+  ],
+  "wiki": "Siberut National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-kerinci-seblat",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Kerinci Seblat",
+   "en": "Kerinci Seblat National Park"
+  },
+  "province": "Jambi / Sumbar / Bengkulu / Sumsel",
+  "island": "SUM",
+  "lat": -2.0,
+  "lon": 101.5,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "subalpine",
+   "volcanic"
+  ],
+  "summary": {
+   "en": "Sumatra's largest park, around Mount Kerinci; strong tiger population.",
+   "id": "Taman nasional terluas di Sumatra, di sekitar Gunung Kerinci; populasi harimau kuat."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "wiki": "Kerinci Seblat National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-bukit-tigapuluh",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Bukit Tigapuluh",
+   "en": "Bukit Tigapuluh National Park"
+  },
+  "province": "Riau / Jambi",
+  "island": "SUM",
+  "lat": -0.85,
+  "lon": 102.5,
+  "habitats": [
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Lowland hills; home of the Talang Mamak and Orang Rimba; reintroduced orangutans.",
+   "id": "Perbukitan dataran rendah; rumah suku Talang Mamak dan Orang Rimba; orangutan yang dilepasliarkan."
+  },
+  "wiki": "Bukit Tiga Puluh National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-bukit-duabelas",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Bukit Duabelas",
+   "en": "Bukit Duabelas National Park"
+  },
+  "province": "Jambi",
+  "island": "SUM",
+  "lat": -1.9,
+  "lon": 102.6,
+  "habitats": [
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Forest home of the Orang Rimba (Suku Anak Dalam).",
+   "id": "Hutan tempat tinggal Orang Rimba (Suku Anak Dalam)."
+  },
+  "wiki": "Bukit Duabelas National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-berbak-sembilang",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Berbak Sembilang",
+   "en": "Berbak and Sembilang National Park"
+  },
+  "province": "Jambi / Sumatera Selatan",
+  "island": "SUM",
+  "lat": -1.6,
+  "lon": 104.4,
+  "habitats": [
+   "peat_swamp",
+   "mangrove",
+   "freshwater_swamp"
+  ],
+  "summary": {
+   "en": "Huge peat swamp and mangrove coast; crocodiles and migratory birds.",
+   "id": "Rawa gambut dan pesisir mangrove yang luas; buaya dan burung migran."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "wiki": "Berbak National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-tesso-nilo",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Tesso Nilo",
+   "en": "Tesso Nilo National Park"
+  },
+  "province": "Riau",
+  "island": "SUM",
+  "lat": -0.2,
+  "lon": 101.95,
+  "habitats": [
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Elephant forest heavily encroached by plantations.",
+   "id": "Hutan gajah yang banyak dirambah perkebunan."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "wiki": "Tesso Nilo National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-zamrud",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Zamrud",
+   "en": "Zamrud National Park"
+  },
+  "province": "Riau",
+  "island": "SUM",
+  "lat": 0.8,
+  "lon": 102.05,
+  "habitats": [
+   "peat_swamp",
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Peat-swamp forest around two blackwater lakes.",
+   "id": "Hutan rawa gambut di sekitar dua danau air hitam."
+  },
+  "wiki": "Zamrud National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-bukit-barisan-selatan",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Bukit Barisan Selatan",
+   "en": "Bukit Barisan Selatan National Park"
+  },
+  "province": "Lampung / Bengkulu",
+  "island": "SUM",
+  "lat": -5.0,
+  "lon": 104.0,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "coast"
+  ],
+  "summary": {
+   "en": "Southern Sumatra rainforest with tigers, elephants and rhinos.",
+   "id": "Hutan hujan Sumatra selatan dengan harimau, gajah, dan badak."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "wiki": "Bukit Barisan Selatan National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-way-kambas",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Way Kambas",
+   "en": "Way Kambas National Park"
+  },
+  "province": "Lampung",
+  "island": "SUM",
+  "lat": -4.93,
+  "lon": 105.78,
+  "habitats": [
+   "lowland_forest",
+   "freshwater_swamp"
+  ],
+  "summary": {
+   "en": "Elephant training centre and Sumatran rhino sanctuary.",
+   "id": "Pusat latihan gajah dan suaka badak sumatra."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "wiki": "Way Kambas National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-gunung-maras",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Gunung Maras",
+   "en": "Gunung Maras National Park"
+  },
+  "province": "Bangka Belitung",
+  "island": "SUM",
+  "lat": -1.95,
+  "lon": 105.9,
+  "habitats": [
+   "lowland_forest",
+   "heath"
+  ],
+  "summary": {
+   "en": "Bangka's highest hill and forest.",
+   "id": "Bukit dan hutan tertinggi di Bangka."
+  },
+  "wiki": "Mount Maras",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-ujung-kulon",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Ujung Kulon",
+   "en": "Ujung Kulon National Park"
+  },
+  "province": "Banten",
+  "island": "JAW",
+  "lat": -6.75,
+  "lon": 105.35,
+  "habitats": [
+   "lowland_forest",
+   "coast",
+   "reef_sea"
+  ],
+  "summary": {
+   "en": "Last home of the Javan rhino; faces Anak Krakatau — tsunami risk on all coasts.",
+   "id": "Rumah terakhir badak jawa; berhadapan dengan Anak Krakatau — risiko tsunami di seluruh pantai."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "wiki": "Ujung Kulon National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-halimun-salak",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Gunung Halimun Salak",
+   "en": "Mount Halimun Salak National Park"
+  },
+  "province": "Jawa Barat / Banten",
+  "island": "JAW",
+  "lat": -6.72,
+  "lon": 106.5,
+  "habitats": [
+   "montane_forest",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Java's largest remaining rainforest; Javan gibbon and hawk-eagle.",
+   "id": "Hutan hujan tersisa terluas di Jawa; owa jawa dan elang jawa."
+  },
+  "wiki": "Mount Halimun Salak National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-gede-pangrango",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Gunung Gede Pangrango",
+   "en": "Mount Gede Pangrango National Park"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -6.78,
+  "lon": 106.98,
+  "habitats": [
+   "montane_forest",
+   "subalpine",
+   "volcanic"
+  ],
+  "summary": {
+   "en": "Popular climb with cloud forest, hot springs and edelweiss meadows; registration required.",
+   "id": "Pendakian populer dengan hutan lumut, air panas, dan padang edelweis; wajib registrasi."
+  },
+  "hazards": [
+   "volcanic_gas"
+  ],
+  "wiki": "Mount Gede Pangrango National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-kepulauan-seribu",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Kepulauan Seribu",
+   "en": "Thousand Islands National Park"
+  },
+  "province": "DKI Jakarta",
+  "island": "JAW",
+  "lat": -5.6,
+  "lon": 106.55,
+  "habitats": [
+   "reef_sea",
+   "coast"
+  ],
+  "summary": {
+   "en": "Marine park of small coral islands north of Jakarta.",
+   "id": "Taman laut berupa pulau-pulau karang kecil di utara Jakarta."
+  },
+  "wiki": "Thousand Islands (Indonesia)",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-gunung-ciremai",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Gunung Ciremai",
+   "en": "Mount Ciremai National Park"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -6.89,
+  "lon": 108.4,
+  "habitats": [
+   "montane_forest",
+   "volcanic"
+  ],
+  "summary": {
+   "en": "West Java's highest volcano.",
+   "id": "Gunung api tertinggi di Jawa Barat."
+  },
+  "wiki": "Mount Ciremai",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-karimunjawa",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Karimunjawa",
+   "en": "Karimunjawa National Park"
+  },
+  "province": "Jawa Tengah",
+  "island": "JAW",
+  "lat": -5.85,
+  "lon": 110.45,
+  "habitats": [
+   "reef_sea",
+   "coast",
+   "mangrove"
+  ],
+  "summary": {
+   "en": "Island marine park in the Java Sea.",
+   "id": "Taman laut kepulauan di Laut Jawa."
+  },
+  "wiki": "Karimunjawa National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-gunung-merapi",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Gunung Merapi",
+   "en": "Mount Merapi National Park"
+  },
+  "province": "DIY / Jawa Tengah",
+  "island": "JAW",
+  "lat": -7.54,
+  "lon": 110.44,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Around Indonesia's most active volcano; obey the exclusion radius.",
+   "id": "Mengelilingi gunung api paling aktif di Indonesia; patuhi radius larangan."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Merapi National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-gunung-merbabu",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Gunung Merbabu",
+   "en": "Mount Merbabu National Park"
+  },
+  "province": "Jawa Tengah",
+  "island": "JAW",
+  "lat": -7.45,
+  "lon": 110.44,
+  "habitats": [
+   "montane_forest",
+   "subalpine"
+  ],
+  "summary": {
+   "en": "Grassy summit ridges facing Merapi; cold, windy nights.",
+   "id": "Punggungan puncak berumput menghadap Merapi; malam dingin dan berangin."
+  },
+  "wiki": "Mount Merbabu National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-bromo-tengger-semeru",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Bromo Tengger Semeru",
+   "en": "Bromo Tengger Semeru National Park"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -8.0,
+  "lon": 112.95,
+  "habitats": [
+   "volcanic",
+   "subalpine",
+   "montane_forest",
+   "savanna"
+  ],
+  "summary": {
+   "en": "Sand sea caldera with Bromo and Semeru; Tengger communities.",
+   "id": "Kaldera lautan pasir dengan Bromo dan Semeru; masyarakat Tengger."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Bromo Tengger Semeru National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-meru-betiri",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Meru Betiri",
+   "en": "Meru Betiri National Park"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -8.45,
+  "lon": 113.75,
+  "habitats": [
+   "lowland_forest",
+   "coast"
+  ],
+  "summary": {
+   "en": "Wild south coast; turtle nesting beaches at Sukamade.",
+   "id": "Pantai selatan yang liar; pantai peneluran penyu di Sukamade."
+  },
+  "wiki": "Meru Betiri National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-alas-purwo",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Alas Purwo",
+   "en": "Alas Purwo National Park"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -8.65,
+  "lon": 114.35,
+  "habitats": [
+   "lowland_forest",
+   "coast",
+   "savanna",
+   "mangrove"
+  ],
+  "summary": {
+   "en": "Java's eastern tip: banteng at Sadengan, surf at G-Land.",
+   "id": "Ujung timur Jawa: banteng di Sadengan, ombak di G-Land."
+  },
+  "wiki": "Alas Purwo National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-baluran",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Baluran",
+   "en": "Baluran National Park"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -7.85,
+  "lon": 114.42,
+  "habitats": [
+   "savanna",
+   "coast",
+   "mangrove"
+  ],
+  "summary": {
+   "en": "\"Africa van Java\": savanna with banteng, deer and peafowl; very dry from June to October.",
+   "id": "\"Afrika van Java\": sabana dengan banteng, rusa, dan merak; sangat kering Juni–Oktober."
+  },
+  "wiki": "Baluran National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-bali-barat",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Bali Barat",
+   "en": "West Bali National Park"
+  },
+  "province": "Bali",
+  "island": "JAW",
+  "lat": -8.13,
+  "lon": 114.5,
+  "habitats": [
+   "savanna",
+   "coast",
+   "reef_sea",
+   "mangrove"
+  ],
+  "summary": {
+   "en": "Last wild Bali starlings; Menjangan Island reefs.",
+   "id": "Jalak bali liar terakhir; terumbu Pulau Menjangan."
+  },
+  "wiki": "West Bali National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-gunung-rinjani",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Gunung Rinjani",
+   "en": "Mount Rinjani National Park"
+  },
+  "province": "Nusa Tenggara Barat",
+  "island": "NT",
+  "lat": -8.41,
+  "lon": 116.46,
+  "habitats": [
+   "volcanic",
+   "montane_forest",
+   "subalpine"
+  ],
+  "summary": {
+   "en": "Indonesia's second-highest volcano with the Segara Anak crater lake; deaths from falls and cold each year.",
+   "id": "Gunung api tertinggi kedua di Indonesia dengan danau kawah Segara Anak; ada korban jatuh dan kedinginan tiap tahun."
+  },
+  "hazards": [
+   "volcanic_gas"
+  ],
+  "wiki": "Mount Rinjani National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-tambora",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Tambora",
+   "en": "Tambora National Park"
+  },
+  "province": "Nusa Tenggara Barat",
+  "island": "NT",
+  "lat": -8.25,
+  "lon": 118.0,
+  "habitats": [
+   "volcanic",
+   "savanna",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Site of the 1815 eruption, the deadliest in recorded history; 6 km-wide caldera.",
+   "id": "Lokasi letusan 1815, yang paling mematikan dalam sejarah tercatat; kaldera selebar 6 km."
+  },
+  "wiki": "Mount Tambora",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-komodo",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Komodo",
+   "en": "Komodo National Park"
+  },
+  "province": "Nusa Tenggara Timur",
+  "island": "NT",
+  "lat": -8.55,
+  "lon": 119.5,
+  "habitats": [
+   "savanna",
+   "coast",
+   "reef_sea"
+  ],
+  "summary": {
+   "en": "Komodo dragons on land, strong currents and manta rays at sea. Walk only with rangers.",
+   "id": "Komodo di darat, arus kuat dan pari manta di laut. Berjalan hanya bersama jagawana."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "wiki": "Komodo National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-kelimutu",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Kelimutu",
+   "en": "Kelimutu National Park"
+  },
+  "province": "Nusa Tenggara Timur",
+  "island": "NT",
+  "lat": -8.77,
+  "lon": 121.82,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Three crater lakes that change colour; acidic water, steep crater rims.",
+   "id": "Tiga danau kawah yang berubah warna; air asam, bibir kawah curam."
+  },
+  "hazards": [
+   "volcanic_gas"
+  ],
+  "wiki": "Kelimutu National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-matalawa",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Manupeu Tanah Daru dan Laiwangi Wanggameti",
+   "en": "Matalawa (Sumba) National Park"
+  },
+  "province": "Nusa Tenggara Timur",
+  "island": "NT",
+  "lat": -9.95,
+  "lon": 119.9,
+  "habitats": [
+   "savanna",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Sumba's last forests and savanna hills.",
+   "id": "Hutan terakhir Sumba dan perbukitan sabana."
+  },
+  "wiki": "Manupeu Tanah Daru and Laiwangi Wanggameti National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-mutis-timau",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Mutis Timau",
+   "en": "Mutis Timau National Park"
+  },
+  "province": "Nusa Tenggara Timur",
+  "island": "NT",
+  "lat": -9.6,
+  "lon": 124.25,
+  "habitats": [
+   "montane_forest",
+   "savanna"
+  ],
+  "summary": {
+   "en": "Timor's highest mountains and eucalyptus forest; newest national park (2024).",
+   "id": "Pegunungan tertinggi Timor dan hutan ampupu; taman nasional terbaru (2024)."
+  },
+  "wiki": "Mount Mutis",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-danau-sentarum",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Danau Sentarum",
+   "en": "Danau Sentarum National Park"
+  },
+  "province": "Kalimantan Barat",
+  "island": "KAL",
+  "lat": 0.85,
+  "lon": 112.1,
+  "habitats": [
+   "freshwater_swamp",
+   "river_lake",
+   "peat_swamp"
+  ],
+  "summary": {
+   "en": "Seasonal lake system that nearly dries out each year; fishing villages on stilts.",
+   "id": "Sistem danau musiman yang hampir kering tiap tahun; desa nelayan di atas panggung."
+  },
+  "wiki": "Danau Sentarum National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-betung-kerihun",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Betung Kerihun",
+   "en": "Betung Kerihun National Park"
+  },
+  "province": "Kalimantan Barat",
+  "island": "KAL",
+  "lat": 1.2,
+  "lon": 113.3,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Remote mountain rainforest at the heart of Borneo; river travel only.",
+   "id": "Hutan hujan pegunungan terpencil di jantung Borneo; hanya bisa lewat sungai."
+  },
+  "wiki": "Betung Kerihun National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-gunung-palung",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Gunung Palung",
+   "en": "Gunung Palung National Park"
+  },
+  "province": "Kalimantan Barat",
+  "island": "KAL",
+  "lat": -1.2,
+  "lon": 110.1,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "peat_swamp",
+   "mangrove"
+  ],
+  "summary": {
+   "en": "From mangroves to mountain peaks; dense orangutan population.",
+   "id": "Dari mangrove hingga puncak gunung; populasi orangutan padat."
+  },
+  "wiki": "Gunung Palung National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-bukit-baka-bukit-raya",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Bukit Baka Bukit Raya",
+   "en": "Bukit Baka Bukit Raya National Park"
+  },
+  "province": "Kalbar / Kalteng",
+  "island": "KAL",
+  "lat": -0.6,
+  "lon": 112.6,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Includes Bukit Raya, Kalimantan's high point among the Seven Summits.",
+   "id": "Mencakup Bukit Raya, salah satu Seven Summits Indonesia."
+  },
+  "wiki": "Bukit Baka Bukit Raya National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-tanjung-puting",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Tanjung Puting",
+   "en": "Tanjung Puting National Park"
+  },
+  "province": "Kalimantan Tengah",
+  "island": "KAL",
+  "lat": -2.95,
+  "lon": 111.9,
+  "habitats": [
+   "peat_swamp",
+   "heath",
+   "freshwater_swamp",
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Orangutan rehabilitation camps along the Sekonyer River.",
+   "id": "Kamp rehabilitasi orangutan di sepanjang Sungai Sekonyer."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "wiki": "Tanjung Puting National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-sebangau",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Sebangau",
+   "en": "Sebangau National Park"
+  },
+  "province": "Kalimantan Tengah",
+  "island": "KAL",
+  "lat": -2.5,
+  "lon": 113.8,
+  "habitats": [
+   "peat_swamp",
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Largest orangutan population in a peat swamp; burns in dry years.",
+   "id": "Populasi orangutan terbesar di rawa gambut; terbakar di tahun kering."
+  },
+  "hazards": [
+   "smoke_ash"
+  ],
+  "wiki": "Sebangau National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-kutai",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Kutai",
+   "en": "Kutai National Park"
+  },
+  "province": "Kalimantan Timur",
+  "island": "KAL",
+  "lat": 0.5,
+  "lon": 117.4,
+  "habitats": [
+   "lowland_forest",
+   "mangrove"
+  ],
+  "summary": {
+   "en": "Lowland forest near Bontang and Sangatta, pressured by mining.",
+   "id": "Hutan dataran rendah dekat Bontang dan Sangatta, tertekan pertambangan."
+  },
+  "wiki": "Kutai National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-kayan-mentarang",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Kayan Mentarang",
+   "en": "Kayan Mentarang National Park"
+  },
+  "province": "Kalimantan Utara",
+  "island": "KAL",
+  "lat": 2.9,
+  "lon": 115.8,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Vast roadless highlands of the Dayak Kenyah and Lundayeh.",
+   "id": "Dataran tinggi luas tanpa jalan milik Dayak Kenyah dan Lundayeh."
+  },
+  "wiki": "Kayan Mentarang National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-bunaken",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Bunaken",
+   "en": "Bunaken National Park"
+  },
+  "province": "Sulawesi Utara",
+  "island": "SUL",
+  "lat": 1.62,
+  "lon": 124.75,
+  "habitats": [
+   "reef_sea",
+   "coast",
+   "mangrove"
+  ],
+  "summary": {
+   "en": "Coral walls off Manado with strong currents.",
+   "id": "Dinding karang di lepas Manado dengan arus kuat."
+  },
+  "wiki": "Bunaken National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-bogani-nani-wartabone",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Bogani Nani Wartabone",
+   "en": "Bogani Nani Wartabone National Park"
+  },
+  "province": "Sulawesi Utara / Gorontalo",
+  "island": "SUL",
+  "lat": 0.55,
+  "lon": 123.9,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Maleo nesting grounds, anoa and babirusa.",
+   "id": "Tempat bertelur maleo, anoa, dan babirusa."
+  },
+  "wiki": "Bogani Nani Wartabone National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-lore-lindu",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Lore Lindu",
+   "en": "Lore Lindu National Park"
+  },
+  "province": "Sulawesi Tengah",
+  "island": "SUL",
+  "lat": -1.4,
+  "lon": 120.1,
+  "habitats": [
+   "montane_forest",
+   "lowland_forest",
+   "freshwater_swamp",
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Megaliths of Bada and Napu, Lake Lindu — schistosomiasis area: avoid wading in still water.",
+   "id": "Megalit Bada dan Napu, Danau Lindu — daerah schistosomiasis: hindari mengarungi air tenang."
+  },
+  "hazards": [
+   "schistosomiasis"
+  ],
+  "wiki": "Lore Lindu National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-rawa-aopa-watumohai",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Rawa Aopa Watumohai",
+   "en": "Rawa Aopa Watumohai National Park"
+  },
+  "province": "Sulawesi Tenggara",
+  "island": "SUL",
+  "lat": -4.4,
+  "lon": 122.0,
+  "habitats": [
+   "freshwater_swamp",
+   "savanna",
+   "mangrove",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Swamp, savanna and mangrove in one park; anoa and many birds.",
+   "id": "Rawa, sabana, dan mangrove dalam satu taman; anoa dan banyak burung."
+  },
+  "wiki": "Rawa Aopa Watumohai National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-wakatobi",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Wakatobi",
+   "en": "Wakatobi National Park"
+  },
+  "province": "Sulawesi Tenggara",
+  "island": "SUL",
+  "lat": -5.5,
+  "lon": 123.75,
+  "habitats": [
+   "reef_sea",
+   "coast"
+  ],
+  "summary": {
+   "en": "Coral-reef islands of the Bajau sea people.",
+   "id": "Pulau-pulau terumbu karang suku laut Bajau."
+  },
+  "wiki": "Wakatobi National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-taka-bonerate",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Taka Bonerate",
+   "en": "Taka Bonerate National Park"
+  },
+  "province": "Sulawesi Selatan",
+  "island": "SUL",
+  "lat": -6.75,
+  "lon": 121.1,
+  "habitats": [
+   "reef_sea",
+   "coast"
+  ],
+  "summary": {
+   "en": "One of the world's largest atolls.",
+   "id": "Salah satu atol terbesar di dunia."
+  },
+  "wiki": "Taka Bonerate National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-bantimurung-bulusaraung",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Bantimurung Bulusaraung",
+   "en": "Bantimurung Bulusaraung National Park"
+  },
+  "province": "Sulawesi Selatan",
+  "island": "SUL",
+  "lat": -5.0,
+  "lon": 119.7,
+  "habitats": [
+   "karst",
+   "lowland_forest",
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Maros karst towers, caves with prehistoric art and butterfly valleys.",
+   "id": "Menara karst Maros, gua berlukisan prasejarah, dan lembah kupu-kupu."
+  },
+  "wiki": "Bantimurung – Bulusaraung National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-kepulauan-togean",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Kepulauan Togean",
+   "en": "Togean Islands National Park"
+  },
+  "province": "Sulawesi Tengah",
+  "island": "SUL",
+  "lat": -0.4,
+  "lon": 121.95,
+  "habitats": [
+   "reef_sea",
+   "coast",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Remote islands in Tomini Bay with the Una-Una (Colo) volcano.",
+   "id": "Pulau terpencil di Teluk Tomini dengan gunung api Una-Una (Colo)."
+  },
+  "wiki": "Togian Islands",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-gandang-dewata",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Gandang Dewata",
+   "en": "Gandang Dewata National Park"
+  },
+  "province": "Sulawesi Barat",
+  "island": "SUL",
+  "lat": -2.85,
+  "lon": 119.4,
+  "habitats": [
+   "montane_forest",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "High, little-explored mountains of West Sulawesi.",
+   "id": "Pegunungan tinggi Sulawesi Barat yang jarang dijelajahi."
+  },
+  "wiki": "Mount Gandang Dewata",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-manusela",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Manusela",
+   "en": "Manusela National Park"
+  },
+  "province": "Maluku",
+  "island": "MAL",
+  "lat": -3.1,
+  "lon": 129.6,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "coast"
+  ],
+  "summary": {
+   "en": "Seram's mountains including Mount Binaiya; cassowaries and cockatoos.",
+   "id": "Pegunungan Seram termasuk Gunung Binaiya; kasuari dan kakatua."
+  },
+  "hazards": [
+   "vector_borne"
+  ],
+  "wiki": "Manusela National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-aketajawe-lolobata",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Aketajawe Lolobata",
+   "en": "Aketajawe-Lolobata National Park"
+  },
+  "province": "Maluku Utara",
+  "island": "MAL",
+  "lat": 0.8,
+  "lon": 128.1,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Halmahera rainforest; home of the Togutil (O'Hongana Manyawa).",
+   "id": "Hutan hujan Halmahera; rumah suku Togutil (O'Hongana Manyawa)."
+  },
+  "hazards": [
+   "vector_borne"
+  ],
+  "wiki": "Aketajawe-Lolobata National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-lorentz",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Lorentz",
+   "en": "Lorentz National Park"
+  },
+  "province": "Papua / Papua Pegunungan",
+  "island": "PAP",
+  "lat": -4.6,
+  "lon": 138.2,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "subalpine",
+   "mangrove"
+  ],
+  "summary": {
+   "en": "From mangroves to equatorial glaciers on Puncak Jaya — the largest park in Southeast Asia.",
+   "id": "Dari mangrove hingga gletser khatulistiwa di Puncak Jaya — taman nasional terluas di Asia Tenggara."
+  },
+  "hazards": [
+   "vector_borne"
+  ],
+  "wiki": "Lorentz National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-wasur",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Wasur",
+   "en": "Wasur National Park"
+  },
+  "province": "Papua Selatan",
+  "island": "PAP",
+  "lat": -8.6,
+  "lon": 140.7,
+  "habitats": [
+   "savanna",
+   "freshwater_swamp",
+   "mangrove"
+  ],
+  "summary": {
+   "en": "Savanna and seasonal wetlands with wallabies and termite towers near Merauke.",
+   "id": "Sabana dan lahan basah musiman dengan walabi dan menara rayap dekat Merauke."
+  },
+  "hazards": [
+   "vector_borne",
+   "wildlife_attack"
+  ],
+  "wiki": "Wasur National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "tn-teluk-cenderawasih",
+  "type": "national_park",
+  "names": {
+   "id": "Taman Nasional Teluk Cenderawasih",
+   "en": "Cenderawasih Bay National Park"
+  },
+  "province": "Papua Barat / Papua Tengah",
+  "island": "PAP",
+  "lat": -2.6,
+  "lon": 134.5,
+  "habitats": [
+   "reef_sea",
+   "coast"
+  ],
+  "summary": {
+   "en": "Largest marine park; whale sharks at fishing platforms.",
+   "id": "Taman laut terluas; hiu paus di bagan nelayan."
+  },
+  "wiki": "Cenderawasih Bay National Park",
+  "sources": [
+   "klhk-tn"
+  ]
+ },
+ {
+  "id": "sinabung",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Sinabung",
+   "en": "Mount Sinabung"
+  },
+  "province": "Sumatera Utara",
+  "island": "SUM",
+  "lat": 3.17,
+  "lon": 98.39,
+  "elev": 2460,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Erupting on and off since 2010; pyroclastic flows killed 16 in 2014. Villages inside the zone were relocated.",
+   "id": "Erupsi berulang sejak 2010; awan panas menewaskan 16 orang pada 2014. Desa di dalam zona telah direlokasi."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Sinabung",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "sibayak",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Sibayak",
+   "en": "Mount Sibayak"
+  },
+  "province": "Sumatera Utara",
+  "island": "SUM",
+  "lat": 3.24,
+  "lon": 98.52,
+  "elev": 2212,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Easy day climb near Berastagi with steaming vents and hot springs.",
+   "id": "Pendakian sehari dekat Berastagi dengan solfatara dan air panas."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Sibayak",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "marapi-sumbar",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Marapi",
+   "en": "Mount Marapi (West Sumatra)"
+  },
+  "province": "Sumatera Barat",
+  "island": "SUM",
+  "lat": -0.38,
+  "lon": 100.47,
+  "elev": 2891,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Sudden eruption in Dec 2023 killed 24 climbers. Explosions come with little warning — climb only when MAGMA allows.",
+   "id": "Erupsi mendadak Desember 2023 menewaskan 24 pendaki. Letusan datang dengan sedikit peringatan — mendaki hanya bila MAGMA mengizinkan."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Marapi (Sumatra)",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "kerinci",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Kerinci",
+   "en": "Mount Kerinci"
+  },
+  "province": "Jambi",
+  "island": "SUM",
+  "lat": -1.7,
+  "lon": 101.26,
+  "elev": 3805,
+  "habitats": [
+   "volcanic",
+   "montane_forest",
+   "subalpine"
+  ],
+  "summary": {
+   "en": "Indonesia's highest volcano; cold, windy summit; frequent ash puffs.",
+   "id": "Gunung api tertinggi di Indonesia; puncak dingin dan berangin; sering mengeluarkan abu."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Kerinci",
+  "parent": "tn-kerinci-seblat",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "dempo",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Dempo",
+   "en": "Mount Dempo"
+  },
+  "province": "Sumatera Selatan",
+  "island": "SUM",
+  "lat": -4.03,
+  "lon": 103.13,
+  "elev": 3173,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Tea plantations on the slopes; acidic crater lake.",
+   "id": "Kebun teh di lerengnya; danau kawah asam."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Dempo",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "anak-krakatau",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Anak Krakatau",
+   "en": "Anak Krakatau"
+  },
+  "province": "Lampung",
+  "island": "SUM",
+  "lat": -6.1,
+  "lon": 105.42,
+  "elev": 157,
+  "habitats": [
+   "volcanic",
+   "coast"
+  ],
+  "summary": {
+   "en": "Its 2018 flank collapse caused a tsunami that killed over 400 on Sunda Strait coasts — with no earthquake warning.",
+   "id": "Longsoran tubuhnya pada 2018 memicu tsunami yang menewaskan lebih dari 400 orang di pesisir Selat Sunda — tanpa peringatan gempa."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Anak Krakatoa",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "salak",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Salak",
+   "en": "Mount Salak"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -6.72,
+  "lon": 106.73,
+  "elev": 2211,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Steep, foggy forest; many hikers get lost here. Site of the 2012 Sukhoi crash.",
+   "id": "Hutan curam berkabut; banyak pendaki tersesat di sini. Lokasi jatuhnya Sukhoi 2012."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Salak",
+  "parent": "tn-halimun-salak",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "gede",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Gede",
+   "en": "Mount Gede"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -6.79,
+  "lon": 106.98,
+  "elev": 2958,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Active crater beside Pangrango; Surya Kencana edelweiss meadow.",
+   "id": "Kawah aktif di samping Pangrango; padang edelweis Surya Kencana."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Gede",
+  "parent": "tn-gede-pangrango",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "tangkuban-parahu",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Tangkuban Parahu",
+   "en": "Tangkuban Perahu"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -6.77,
+  "lon": 107.6,
+  "elev": 2084,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Drive-up crater north of Bandung; gas builds up in Kawah Ratu during calm weather.",
+   "id": "Kawah yang bisa dicapai mobil di utara Bandung; gas menumpuk di Kawah Ratu saat cuaca tenang."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Tangkuban Perahu",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "papandayan",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Papandayan",
+   "en": "Mount Papandayan"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -7.32,
+  "lon": 107.73,
+  "elev": 2665,
+  "habitats": [
+   "volcanic",
+   "montane_forest",
+   "subalpine"
+  ],
+  "summary": {
+   "en": "Walk-in crater field and dead forest; edelweiss at Tegal Alun.",
+   "id": "Lapangan kawah yang bisa dijelajahi dan hutan mati; edelweis di Tegal Alun."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Papandayan",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "guntur",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Guntur",
+   "en": "Mount Guntur"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -7.14,
+  "lon": 107.84,
+  "elev": 2249,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Bare scree slopes above Garut; hot by day.",
+   "id": "Lereng kerikil gundul di atas Garut; panas di siang hari."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Guntur",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "galunggung",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Galunggung",
+   "en": "Galunggung"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -7.25,
+  "lon": 108.06,
+  "elev": 2168,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "1982 ash cloud stopped all four engines of a Boeing 747; crater lake.",
+   "id": "Awan abu 1982 mematikan keempat mesin Boeing 747; danau kawah."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Galunggung",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "ciremai",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Ciremai",
+   "en": "Mount Ciremai"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -6.89,
+  "lon": 108.41,
+  "elev": 3078,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "West Java's highest peak; long dry climbs — carry all water.",
+   "id": "Puncak tertinggi Jawa Barat; pendakian panjang dan kering — bawa semua air."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Ciremai",
+  "parent": "tn-gunung-ciremai",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "slamet",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Slamet",
+   "en": "Mount Slamet"
+  },
+  "province": "Jawa Tengah",
+  "island": "JAW",
+  "lat": -7.24,
+  "lon": 109.21,
+  "elev": 3428,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Java's second-highest peak; bare summit of loose scree.",
+   "id": "Puncak tertinggi kedua di Jawa; puncak gundul berkerikil lepas."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Slamet",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "sindoro",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Sindoro",
+   "en": "Mount Sindoro"
+  },
+  "province": "Jawa Tengah",
+  "island": "JAW",
+  "lat": -7.3,
+  "lon": 109.99,
+  "elev": 3136,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Cone volcano beside Sumbing; exposed, windy summit.",
+   "id": "Gunung kerucut di samping Sumbing; puncak terbuka dan berangin."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Sindoro",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "sumbing",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Sumbing",
+   "en": "Mount Sumbing"
+  },
+  "province": "Jawa Tengah",
+  "island": "JAW",
+  "lat": -7.38,
+  "lon": 110.07,
+  "elev": 3371,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Java's third-highest; farmed almost to the summit.",
+   "id": "Tertinggi ketiga di Jawa; diladangi hampir sampai puncak."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Sumbing",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "merapi",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Merapi",
+   "en": "Mount Merapi"
+  },
+  "province": "DIY / Jawa Tengah",
+  "island": "JAW",
+  "lat": -7.54,
+  "lon": 110.45,
+  "elev": 2930,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Indonesia's most active volcano. Pyroclastic flows in 2010 killed 353, including the gatekeeper Mbah Maridjan. Follow BPPTKG alerts.",
+   "id": "Gunung api paling aktif di Indonesia. Awan panas 2010 menewaskan 353 orang, termasuk juru kunci Mbah Maridjan. Ikuti peringatan BPPTKG."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Merapi",
+  "parent": "tn-gunung-merapi",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "lawu",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Lawu",
+   "en": "Mount Lawu"
+  },
+  "province": "Jawa Tengah / Jawa Timur",
+  "island": "JAW",
+  "lat": -7.63,
+  "lon": 111.19,
+  "elev": 3265,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Sacred mountain with temples; a deadly forest fire trapped climbers in 2015.",
+   "id": "Gunung keramat dengan candi; kebakaran hutan 2015 menjebak dan menewaskan pendaki."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Lawu",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "kelud",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Kelud",
+   "en": "Mount Kelud"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -7.93,
+  "lon": 112.31,
+  "elev": 1731,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Explosive eruptions with lahars; 1919 crater-lake burst killed 5,000. Ash in 2014 reached Yogyakarta.",
+   "id": "Letusan eksplosif dengan lahar; jebolnya danau kawah 1919 menewaskan 5.000 orang. Abu 2014 sampai Yogyakarta."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Kelud",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "arjuno-welirang",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Arjuno-Welirang",
+   "en": "Arjuno-Welirang"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -7.73,
+  "lon": 112.58,
+  "elev": 3339,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Twin volcano; sulfur miners on Welirang. Fires on its dry slopes in August–October.",
+   "id": "Gunung kembar; penambang belerang di Welirang. Kebakaran di lereng kering Agustus–Oktober."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Arjuno-Welirang",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "bromo",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Bromo",
+   "en": "Mount Bromo"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -7.94,
+  "lon": 112.95,
+  "elev": 2329,
+  "habitats": [
+   "volcanic",
+   "subalpine",
+   "savanna"
+  ],
+  "summary": {
+   "en": "Steaming cone in the Tengger sand sea; ash eruptions close the area. Sand storms in the dry season.",
+   "id": "Kerucut berasap di lautan pasir Tengger; erupsi abu menutup kawasan. Badai pasir di musim kemarau."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Bromo",
+  "parent": "tn-bromo-tengger-semeru",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "semeru",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Semeru",
+   "en": "Mount Semeru"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -8.11,
+  "lon": 112.92,
+  "elev": 3676,
+  "habitats": [
+   "volcanic",
+   "montane_forest",
+   "subalpine"
+  ],
+  "summary": {
+   "en": "Java's highest peak, erupting every few minutes. The Dec 2021 collapse sent hot avalanches down Besuk Kobokan, killing 51.",
+   "id": "Puncak tertinggi Jawa, erupsi setiap beberapa menit. Guguran Desember 2021 meluncurkan awan panas ke Besuk Kobokan, menewaskan 51 orang."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Semeru",
+  "parent": "tn-bromo-tengger-semeru",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "raung",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Raung",
+   "en": "Mount Raung"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -8.12,
+  "lon": 114.04,
+  "elev": 3332,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Huge open caldera; the summit climb needs ropes.",
+   "id": "Kaldera terbuka raksasa; pendakian ke puncak perlu tali."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Raung",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "ijen",
+  "type": "volcano",
+  "names": {
+   "id": "Kawah Ijen",
+   "en": "Ijen"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -8.06,
+  "lon": 114.24,
+  "elev": 2769,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "World's largest acid crater lake (pH ~0) and sulfur miners. The blue fire is burning sulfur gas — bring a gas mask; turn back if the plume blows toward you.",
+   "id": "Danau kawah asam terbesar di dunia (pH ±0) dan penambang belerang. Api biru adalah gas belerang yang terbakar — bawa masker gas; kembali bila asap mengarah kepada Anda."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Ijen",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "agung",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Agung",
+   "en": "Mount Agung"
+  },
+  "province": "Bali",
+  "island": "JAW",
+  "lat": -8.34,
+  "lon": 115.51,
+  "elev": 3031,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Bali's sacred peak; the 1963 eruption killed over 1,100. Closed during ceremonies and alerts.",
+   "id": "Puncak suci Bali; letusan 1963 menewaskan lebih dari 1.100 orang. Ditutup saat upacara dan status waspada."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Agung",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "batur",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Batur",
+   "en": "Mount Batur"
+  },
+  "province": "Bali",
+  "island": "JAW",
+  "lat": -8.24,
+  "lon": 115.38,
+  "elev": 1717,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Popular sunrise climb inside a caldera with a lake.",
+   "id": "Pendakian matahari terbit populer di dalam kaldera berdanau."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Batur",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "rinjani",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Rinjani",
+   "en": "Mount Rinjani"
+  },
+  "province": "Nusa Tenggara Barat",
+  "island": "NT",
+  "lat": -8.41,
+  "lon": 116.46,
+  "elev": 3726,
+  "habitats": [
+   "volcanic",
+   "montane_forest",
+   "subalpine"
+  ],
+  "summary": {
+   "en": "Summit on a knife-edge scree ridge; Barujari cone erupts inside the Segara Anak lake.",
+   "id": "Puncak di punggungan kerikil setajam pisau; kerucut Barujari erupsi di dalam Danau Segara Anak."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Rinjani",
+  "parent": "tn-gunung-rinjani",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "tambora",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Tambora",
+   "en": "Mount Tambora"
+  },
+  "province": "Nusa Tenggara Barat",
+  "island": "NT",
+  "lat": -8.25,
+  "lon": 118.0,
+  "elev": 2850,
+  "habitats": [
+   "volcanic",
+   "savanna",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "1815 eruption caused the \"year without a summer\". Long, waterless climb.",
+   "id": "Letusan 1815 menyebabkan \"tahun tanpa musim panas\". Pendakian panjang tanpa sumber air."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Tambora",
+  "parent": "tn-tambora",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "sangeang-api",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Sangeang Api",
+   "en": "Sangeang Api"
+  },
+  "province": "Nusa Tenggara Barat",
+  "island": "NT",
+  "lat": -8.2,
+  "lon": 119.06,
+  "elev": 1949,
+  "habitats": [
+   "volcanic",
+   "coast",
+   "savanna"
+  ],
+  "summary": {
+   "en": "Island volcano off Bima; evacuated during eruptions.",
+   "id": "Gunung api pulau di lepas Bima; dikosongkan saat erupsi."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Sangeang Api",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "inerie",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Inerie",
+   "en": "Mount Inerie"
+  },
+  "province": "Nusa Tenggara Timur",
+  "island": "NT",
+  "lat": -8.87,
+  "lon": 120.95,
+  "elev": 2245,
+  "habitats": [
+   "volcanic",
+   "savanna"
+  ],
+  "summary": {
+   "en": "Perfect cone above Bajawa's traditional villages.",
+   "id": "Kerucut sempurna di atas kampung adat Bajawa."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Inerie",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "egon",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Egon",
+   "en": "Mount Egon"
+  },
+  "province": "Nusa Tenggara Timur",
+  "island": "NT",
+  "lat": -8.67,
+  "lon": 122.45,
+  "elev": 1703,
+  "habitats": [
+   "volcanic",
+   "savanna"
+  ],
+  "summary": {
+   "en": "Sikka's active crater; gas emissions close the summit.",
+   "id": "Kawah aktif di Sikka; emisi gas menutup puncak."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Egon",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "lewotobi",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Lewotobi Laki-laki",
+   "en": "Lewotobi Laki-laki"
+  },
+  "province": "Nusa Tenggara Timur",
+  "island": "NT",
+  "lat": -8.54,
+  "lon": 122.78,
+  "elev": 1584,
+  "habitats": [
+   "volcanic",
+   "savanna"
+  ],
+  "summary": {
+   "en": "Night eruption in Nov 2024 killed 9 in nearby villages; repeated large eruptions in 2025.",
+   "id": "Erupsi malam November 2024 menewaskan 9 orang di desa sekitar; erupsi besar berulang pada 2025."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Lewotobi",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "ili-lewotolok",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Ili Lewotolok",
+   "en": "Ili Lewotolok"
+  },
+  "province": "Nusa Tenggara Timur",
+  "island": "NT",
+  "lat": -8.27,
+  "lon": 123.5,
+  "elev": 1423,
+  "habitats": [
+   "volcanic",
+   "savanna",
+   "coast"
+  ],
+  "summary": {
+   "en": "Lembata volcano erupting since 2020.",
+   "id": "Gunung api Lembata yang erupsi sejak 2020."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Lewotolok",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "ruang",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Ruang",
+   "en": "Mount Ruang"
+  },
+  "province": "Sulawesi Utara",
+  "island": "SUL",
+  "lat": 2.3,
+  "lon": 125.37,
+  "elev": 725,
+  "habitats": [
+   "volcanic",
+   "coast"
+  ],
+  "summary": {
+   "en": "April 2024 eruption forced the whole island to evacuate; collapse can trigger tsunamis.",
+   "id": "Erupsi April 2024 memaksa seluruh pulau mengungsi; longsoran dapat memicu tsunami."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Ruang",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "karangetang",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Karangetang",
+   "en": "Karangetang"
+  },
+  "province": "Sulawesi Utara",
+  "island": "SUL",
+  "lat": 2.78,
+  "lon": 125.4,
+  "elev": 1797,
+  "habitats": [
+   "volcanic",
+   "coast"
+  ],
+  "summary": {
+   "en": "One of the most active volcanoes, on Siau island; lava flows reach the sea.",
+   "id": "Salah satu gunung api paling aktif, di Pulau Siau; aliran lava mencapai laut."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Karangetang",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "awu",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Awu",
+   "en": "Mount Awu"
+  },
+  "province": "Sulawesi Utara",
+  "island": "SUL",
+  "lat": 3.69,
+  "lon": 125.45,
+  "elev": 1320,
+  "habitats": [
+   "volcanic",
+   "coast"
+  ],
+  "summary": {
+   "en": "Sangihe volcano with a deadly eruption history.",
+   "id": "Gunung api Sangihe dengan sejarah letusan mematikan."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Awu",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "lokon",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Lokon",
+   "en": "Mount Lokon"
+  },
+  "province": "Sulawesi Utara",
+  "island": "SUL",
+  "lat": 1.36,
+  "lon": 124.79,
+  "elev": 1580,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Twin peaks above Tomohon; Tompaluan crater erupts often.",
+   "id": "Puncak kembar di atas Tomohon; kawah Tompaluan sering erupsi."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Lokon-Empung",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "soputan",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Soputan",
+   "en": "Mount Soputan"
+  },
+  "province": "Sulawesi Utara",
+  "island": "SUL",
+  "lat": 1.11,
+  "lon": 124.73,
+  "elev": 1784,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Frequent ash eruptions; Minahasa's most active cone.",
+   "id": "Sering erupsi abu; kerucut paling aktif di Minahasa."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Soputan",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "gamalama",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Gamalama",
+   "en": "Mount Gamalama"
+  },
+  "province": "Maluku Utara",
+  "island": "MAL",
+  "lat": 0.8,
+  "lon": 127.33,
+  "elev": 1715,
+  "habitats": [
+   "volcanic",
+   "coast"
+  ],
+  "summary": {
+   "en": "Ternate island is the volcano — the city wraps around it.",
+   "id": "Pulau Ternate adalah gunung api ini — kotanya melingkarinya."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Gamalama",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "ibu",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Ibu",
+   "en": "Mount Ibu"
+  },
+  "province": "Maluku Utara",
+  "island": "MAL",
+  "lat": 1.49,
+  "lon": 127.63,
+  "elev": 1325,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Erupting frequently since 2008; villages evacuated in 2024.",
+   "id": "Sering erupsi sejak 2008; desa-desa dievakuasi pada 2024."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Ibu (volcano)",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "dukono",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Dukono",
+   "en": "Mount Dukono"
+  },
+  "province": "Maluku Utara",
+  "island": "MAL",
+  "lat": 1.7,
+  "lon": 127.89,
+  "elev": 1229,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Continuously erupting since 1933 — ash clouds affect flights.",
+   "id": "Erupsi terus-menerus sejak 1933 — awan abu mengganggu penerbangan."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Mount Dukono",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "banda-api",
+  "type": "volcano",
+  "names": {
+   "id": "Gunung Banda Api",
+   "en": "Banda Api"
+  },
+  "province": "Maluku",
+  "island": "MAL",
+  "lat": -4.52,
+  "lon": 129.88,
+  "elev": 640,
+  "habitats": [
+   "volcanic",
+   "coast",
+   "reef_sea"
+  ],
+  "summary": {
+   "en": "Island volcano facing Banda Neira, the old nutmeg capital.",
+   "id": "Gunung api pulau berhadapan dengan Banda Neira, pusat pala masa lalu."
+  },
+  "hazards": [
+   "volcanic_gas",
+   "smoke_ash"
+  ],
+  "wiki": "Banda Api",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "puncak-jaya",
+  "type": "mountain",
+  "names": {
+   "id": "Puncak Jaya (Carstensz)",
+   "en": "Puncak Jaya"
+  },
+  "province": "Papua Tengah",
+  "island": "PAP",
+  "lat": -4.08,
+  "lon": 137.16,
+  "elev": 4884,
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "subalpine"
+  ],
+  "summary": {
+   "en": "Highest peak in Oceania with shrinking glaciers. Technical climb; altitude sickness and hypothermia risk.",
+   "id": "Puncak tertinggi di Oseania dengan gletser yang menyusut. Pendakian teknis; risiko penyakit ketinggian dan hipotermia."
+  },
+  "parent": "tn-lorentz"
+ },
+ {
+  "id": "puncak-trikora",
+  "type": "mountain",
+  "names": {
+   "id": "Puncak Trikora",
+   "en": "Puncak Trikora"
+  },
+  "province": "Papua Pegunungan",
+  "island": "PAP",
+  "lat": -4.26,
+  "lon": 138.68,
+  "elev": 4750,
+  "habitats": [
+   "subalpine",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Limestone peak above the Baliem highlands; frost and snow possible.",
+   "id": "Puncak kapur di atas dataran tinggi Baliem; embun beku dan salju mungkin terjadi."
+  },
+  "parent": "tn-lorentz"
+ },
+ {
+  "id": "latimojong",
+  "type": "mountain",
+  "names": {
+   "id": "Gunung Latimojong (Rantemario)",
+   "en": "Mount Latimojong"
+  },
+  "province": "Sulawesi Selatan",
+  "island": "SUL",
+  "lat": -3.38,
+  "lon": 120.02,
+  "elev": 3478,
+  "habitats": [
+   "montane_forest",
+   "subalpine"
+  ],
+  "summary": {
+   "en": "Sulawesi's highest peak (Rantemario); mossy forest and cold nights.",
+   "id": "Puncak tertinggi Sulawesi (Rantemario); hutan lumut dan malam dingin."
+  },
+  "wiki": "Latimojong Mountains"
+ },
+ {
+  "id": "binaiya",
+  "type": "mountain",
+  "names": {
+   "id": "Gunung Binaiya",
+   "en": "Mount Binaiya"
+  },
+  "province": "Maluku",
+  "island": "MAL",
+  "lat": -3.18,
+  "lon": 129.48,
+  "elev": 3027,
+  "habitats": [
+   "montane_forest",
+   "subalpine"
+  ],
+  "summary": {
+   "en": "Seram's highest peak, deep in Manusela; days of jungle walking.",
+   "id": "Puncak tertinggi Seram, jauh di Manusela; berhari-hari berjalan di hutan."
+  },
+  "parent": "tn-manusela"
+ },
+ {
+  "id": "bukit-raya",
+  "type": "mountain",
+  "names": {
+   "id": "Bukit Raya",
+   "en": "Bukit Raya"
+  },
+  "province": "Kalimantan Tengah",
+  "island": "KAL",
+  "lat": -0.68,
+  "lon": 112.68,
+  "elev": 2278,
+  "habitats": [
+   "montane_forest",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Kalimantan's Seven Summits peak; long river and forest approach.",
+   "id": "Puncak Seven Summits Kalimantan; perjalanan sungai dan hutan yang panjang."
+  },
+  "parent": "tn-bukit-baka-bukit-raya"
+ },
+ {
+  "id": "danau-toba",
+  "type": "lake",
+  "names": {
+   "id": "Danau Toba",
+   "en": "Lake Toba"
+  },
+  "province": "Sumatera Utara",
+  "island": "SUM",
+  "lat": 2.62,
+  "lon": 98.83,
+  "elev": 905,
+  "habitats": [
+   "river_lake",
+   "volcanic"
+  ],
+  "summary": {
+   "en": "Largest volcanic lake on Earth, left by a super-eruption 74,000 years ago; Samosir island in the middle. Sudden storms sink boats.",
+   "id": "Danau vulkanik terbesar di Bumi, sisa letusan super 74.000 tahun lalu; Pulau Samosir di tengahnya. Badai mendadak menenggelamkan kapal."
+  },
+  "wiki": "Lake Toba"
+ },
+ {
+  "id": "danau-laut-tawar",
+  "type": "lake",
+  "names": {
+   "id": "Danau Laut Tawar",
+   "en": "Lake Laut Tawar"
+  },
+  "province": "Aceh",
+  "island": "SUM",
+  "lat": 4.6,
+  "lon": 96.93,
+  "elev": 1200,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Highland lake of the Gayo coffee country.",
+   "id": "Danau dataran tinggi di negeri kopi Gayo."
+  },
+  "wiki": "Lake Laut Tawar"
+ },
+ {
+  "id": "danau-maninjau",
+  "type": "lake",
+  "names": {
+   "id": "Danau Maninjau",
+   "en": "Lake Maninjau"
+  },
+  "province": "Sumatera Barat",
+  "island": "SUM",
+  "lat": -0.31,
+  "lon": 100.2,
+  "elev": 461,
+  "habitats": [
+   "river_lake",
+   "volcanic"
+  ],
+  "summary": {
+   "en": "Caldera lake reached by 44 hairpin bends; fish-cage die-offs pollute it.",
+   "id": "Danau kaldera yang dicapai lewat 44 kelokan; kematian ikan keramba mencemarinya."
+  },
+  "wiki": "Lake Maninjau"
+ },
+ {
+  "id": "danau-singkarak",
+  "type": "lake",
+  "names": {
+   "id": "Danau Singkarak",
+   "en": "Lake Singkarak"
+  },
+  "province": "Sumatera Barat",
+  "island": "SUM",
+  "lat": -0.62,
+  "lon": 100.55,
+  "elev": 362,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Home of the endemic bilih fish.",
+   "id": "Rumah ikan bilih endemik."
+  },
+  "wiki": "Lake Singkarak"
+ },
+ {
+  "id": "danau-kerinci",
+  "type": "lake",
+  "names": {
+   "id": "Danau Kerinci",
+   "en": "Lake Kerinci"
+  },
+  "province": "Jambi",
+  "island": "SUM",
+  "lat": -2.12,
+  "lon": 101.5,
+  "elev": 783,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Lake in the Kerinci valley below the volcano.",
+   "id": "Danau di lembah Kerinci di bawah gunung api."
+  },
+  "wiki": "Lake Kerinci"
+ },
+ {
+  "id": "danau-gunung-tujuh",
+  "type": "lake",
+  "names": {
+   "id": "Danau Gunung Tujuh",
+   "en": "Lake Gunung Tujuh"
+  },
+  "province": "Jambi",
+  "island": "SUM",
+  "lat": -1.71,
+  "lon": 101.39,
+  "elev": 1950,
+  "habitats": [
+   "river_lake",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Highest caldera lake in Southeast Asia, ringed by seven peaks.",
+   "id": "Danau kaldera tertinggi di Asia Tenggara, dikelilingi tujuh puncak."
+  },
+  "wiki": "Lake Gunung Tujuh",
+  "parent": "tn-kerinci-seblat"
+ },
+ {
+  "id": "danau-ranau",
+  "type": "lake",
+  "names": {
+   "id": "Danau Ranau",
+   "en": "Lake Ranau"
+  },
+  "province": "Lampung / Sumatera Selatan",
+  "island": "SUM",
+  "lat": -4.86,
+  "lon": 103.93,
+  "elev": 540,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Lake with Mount Seminung and hot springs on its shore.",
+   "id": "Danau dengan Gunung Seminung dan air panas di tepinya."
+  },
+  "wiki": "Lake Ranau"
+ },
+ {
+  "id": "rawa-pening",
+  "type": "lake",
+  "names": {
+   "id": "Rawa Pening",
+   "en": "Rawa Pening"
+  },
+  "province": "Jawa Tengah",
+  "island": "JAW",
+  "lat": -7.28,
+  "lon": 110.43,
+  "elev": 463,
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp"
+  ],
+  "summary": {
+   "en": "Shallow lake choked by water hyacinth.",
+   "id": "Danau dangkal yang dipenuhi eceng gondok."
+  },
+  "wiki": "Rawa Pening"
+ },
+ {
+  "id": "danau-batur",
+  "type": "lake",
+  "names": {
+   "id": "Danau Batur",
+   "en": "Lake Batur"
+  },
+  "province": "Bali",
+  "island": "JAW",
+  "lat": -8.26,
+  "lon": 115.4,
+  "elev": 1050,
+  "habitats": [
+   "river_lake",
+   "volcanic"
+  ],
+  "summary": {
+   "en": "Crescent lake in Batur caldera; sudden fish kills from volcanic gas upwelling.",
+   "id": "Danau sabit di kaldera Batur; kematian ikan mendadak akibat gas vulkanik yang naik."
+  },
+  "wiki": "Lake Batur",
+  "parent": "batur"
+ },
+ {
+  "id": "danau-beratan",
+  "type": "lake",
+  "names": {
+   "id": "Danau Beratan",
+   "en": "Lake Bratan"
+  },
+  "province": "Bali",
+  "island": "JAW",
+  "lat": -8.27,
+  "lon": 115.17,
+  "elev": 1231,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Cool highland lake with Ulun Danu temple.",
+   "id": "Danau dataran tinggi sejuk dengan Pura Ulun Danu."
+  },
+  "wiki": "Lake Bratan"
+ },
+ {
+  "id": "segara-anak",
+  "type": "lake",
+  "names": {
+   "id": "Danau Segara Anak",
+   "en": "Segara Anak"
+  },
+  "province": "Nusa Tenggara Barat",
+  "island": "NT",
+  "lat": -8.4,
+  "lon": 116.43,
+  "elev": 2010,
+  "habitats": [
+   "river_lake",
+   "volcanic"
+  ],
+  "summary": {
+   "en": "Crater lake inside Rinjani with hot springs; cold nights at camp.",
+   "id": "Danau kawah di dalam Rinjani dengan air panas; malam dingin di perkemahan."
+  },
+  "wiki": "Segara Anak",
+  "parent": "tn-gunung-rinjani"
+ },
+ {
+  "id": "danau-tempe",
+  "type": "lake",
+  "names": {
+   "id": "Danau Tempe",
+   "en": "Lake Tempe"
+  },
+  "province": "Sulawesi Selatan",
+  "island": "SUL",
+  "lat": -4.1,
+  "lon": 120.05,
+  "elev": 10,
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp"
+  ],
+  "summary": {
+   "en": "Floating houses on a lake that shrinks hugely in the dry season.",
+   "id": "Rumah terapung di danau yang menyusut sangat besar di musim kemarau."
+  },
+  "wiki": "Lake Tempe"
+ },
+ {
+  "id": "danau-poso",
+  "type": "lake",
+  "names": {
+   "id": "Danau Poso",
+   "en": "Lake Poso"
+  },
+  "province": "Sulawesi Tengah",
+  "island": "SUL",
+  "lat": -1.9,
+  "lon": 120.6,
+  "elev": 485,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Deep clear lake with endemic eels and shrimp.",
+   "id": "Danau dalam yang jernih dengan sidat dan udang endemik."
+  },
+  "wiki": "Lake Poso"
+ },
+ {
+  "id": "danau-lindu",
+  "type": "lake",
+  "names": {
+   "id": "Danau Lindu",
+   "en": "Lake Lindu"
+  },
+  "province": "Sulawesi Tengah",
+  "island": "SUL",
+  "lat": -1.3,
+  "lon": 120.07,
+  "elev": 1000,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Schistosomiasis area — do not wade or bathe in the lake edges, swamps or streams.",
+   "id": "Daerah schistosomiasis — jangan mengarungi atau mandi di tepi danau, rawa, atau sungai."
+  },
+  "hazards": [
+   "schistosomiasis"
+  ],
+  "wiki": "Lake Lindu",
+  "parent": "tn-lore-lindu"
+ },
+ {
+  "id": "danau-matano",
+  "type": "lake",
+  "names": {
+   "id": "Danau Matano",
+   "en": "Lake Matano"
+  },
+  "province": "Sulawesi Selatan",
+  "island": "SUL",
+  "lat": -2.47,
+  "lon": 121.37,
+  "elev": 382,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Deepest lake in Southeast Asia (590 m), ancient and full of endemic species.",
+   "id": "Danau terdalam di Asia Tenggara (590 m), purba dan penuh spesies endemik."
+  },
+  "wiki": "Lake Matano"
+ },
+ {
+  "id": "danau-towuti",
+  "type": "lake",
+  "names": {
+   "id": "Danau Towuti",
+   "en": "Lake Towuti"
+  },
+  "province": "Sulawesi Selatan",
+  "island": "SUL",
+  "lat": -2.8,
+  "lon": 121.53,
+  "elev": 293,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Largest lake in Sulawesi, next to nickel mines.",
+   "id": "Danau terbesar di Sulawesi, berdampingan dengan tambang nikel."
+  },
+  "wiki": "Lake Towuti"
+ },
+ {
+  "id": "danau-tondano",
+  "type": "lake",
+  "names": {
+   "id": "Danau Tondano",
+   "en": "Lake Tondano"
+  },
+  "province": "Sulawesi Utara",
+  "island": "SUL",
+  "lat": 1.27,
+  "lon": 124.9,
+  "elev": 680,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Minahasa's main lake.",
+   "id": "Danau utama Minahasa."
+  },
+  "wiki": "Lake Tondano"
+ },
+ {
+  "id": "danau-limboto",
+  "type": "lake",
+  "names": {
+   "id": "Danau Limboto",
+   "en": "Lake Limboto"
+  },
+  "province": "Gorontalo",
+  "island": "SUL",
+  "lat": 0.58,
+  "lon": 122.95,
+  "elev": 25,
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp"
+  ],
+  "summary": {
+   "en": "Shrinking, silting lake that floods Gorontalo.",
+   "id": "Danau yang menyusut dan mendangkal yang membanjiri Gorontalo."
+  },
+  "wiki": "Lake Limboto"
+ },
+ {
+  "id": "danau-jempang",
+  "type": "lake",
+  "names": {
+   "id": "Danau Jempang",
+   "en": "Lake Jempang"
+  },
+  "province": "Kalimantan Timur",
+  "island": "KAL",
+  "lat": -0.45,
+  "lon": 116.2,
+  "elev": 10,
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp",
+   "peat_swamp"
+  ],
+  "summary": {
+   "en": "Mahakam lakes with the last Irrawaddy dolphins.",
+   "id": "Danau Mahakam dengan pesut terakhir."
+  },
+  "wiki": "Lake Jempang"
+ },
+ {
+  "id": "danau-sentani",
+  "type": "lake",
+  "names": {
+   "id": "Danau Sentani",
+   "en": "Lake Sentani"
+  },
+  "province": "Papua",
+  "island": "PAP",
+  "lat": -2.6,
+  "lon": 140.55,
+  "elev": 75,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Lake below the Cyclops Mountains near Jayapura; 2019 flash floods.",
+   "id": "Danau di bawah Pegunungan Cyclops dekat Jayapura; banjir bandang 2019."
+  },
+  "wiki": "Lake Sentani"
+ },
+ {
+  "id": "danau-paniai",
+  "type": "lake",
+  "names": {
+   "id": "Danau Paniai",
+   "en": "Lake Paniai"
+  },
+  "province": "Papua Tengah",
+  "island": "PAP",
+  "lat": -3.9,
+  "lon": 136.33,
+  "elev": 1750,
+  "habitats": [
+   "river_lake"
+  ],
+  "summary": {
+   "en": "Highland lake of the Mee people.",
+   "id": "Danau dataran tinggi suku Mee."
+  },
+  "wiki": "Lake Paniai"
+ },
+ {
+  "id": "sipiso-piso",
+  "type": "waterfall",
+  "names": {
+   "id": "Air Terjun Sipiso-piso",
+   "en": "Sipiso-piso Falls"
+  },
+  "province": "Sumatera Utara",
+  "island": "SUM",
+  "lat": 2.92,
+  "lon": 98.52,
+  "habitats": [
+   "river_lake",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "120 m fall dropping into a gorge at the north end of Lake Toba.",
+   "id": "Air terjun 120 m jatuh ke ngarai di ujung utara Danau Toba."
+  },
+  "dangers": {
+   "en": "Flash floods can come from rain far upstream — leave the pool when the water turns muddy or rises.",
+   "id": "Banjir bandang bisa datang dari hujan jauh di hulu — tinggalkan kolam bila air menjadi keruh atau naik."
+  },
+  "wiki": "Sipisopiso"
+ },
+ {
+  "id": "lembah-anai",
+  "type": "waterfall",
+  "names": {
+   "id": "Air Terjun Lembah Anai",
+   "en": "Lembah Anai Falls"
+  },
+  "province": "Sumatera Barat",
+  "island": "SUM",
+  "lat": -0.48,
+  "lon": 100.34,
+  "habitats": [
+   "river_lake",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Roadside fall in a valley prone to landslides and flash floods.",
+   "id": "Air terjun tepi jalan di lembah rawan longsor dan banjir bandang."
+  },
+  "dangers": {
+   "en": "Flash floods can come from rain far upstream — leave the pool when the water turns muddy or rises.",
+   "id": "Banjir bandang bisa datang dari hujan jauh di hulu — tinggalkan kolam bila air menjadi keruh atau naik."
+  },
+  "wiki": "Lembah Anai Waterfall"
+ },
+ {
+  "id": "curug-cikaso",
+  "type": "waterfall",
+  "names": {
+   "id": "Curug Cikaso",
+   "en": "Cikaso Falls"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -7.36,
+  "lon": 106.62,
+  "habitats": [
+   "river_lake",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Three-stream fall near the Ciletuh geopark.",
+   "id": "Air terjun tiga aliran dekat geopark Ciletuh."
+  },
+  "dangers": {
+   "en": "Flash floods can come from rain far upstream — leave the pool when the water turns muddy or rises.",
+   "id": "Banjir bandang bisa datang dari hujan jauh di hulu — tinggalkan kolam bila air menjadi keruh atau naik."
+  },
+  "wiki": "Cikaso Waterfall"
+ },
+ {
+  "id": "coban-rondo",
+  "type": "waterfall",
+  "names": {
+   "id": "Coban Rondo",
+   "en": "Coban Rondo"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -7.89,
+  "lon": 112.48,
+  "habitats": [
+   "river_lake",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Forest fall near Batu at 1,100 m.",
+   "id": "Air terjun hutan dekat Batu di ketinggian 1.100 m."
+  },
+  "dangers": {
+   "en": "Flash floods can come from rain far upstream — leave the pool when the water turns muddy or rises.",
+   "id": "Banjir bandang bisa datang dari hujan jauh di hulu — tinggalkan kolam bila air menjadi keruh atau naik."
+  },
+  "wiki": "Coban Rondo"
+ },
+ {
+  "id": "madakaripura",
+  "type": "waterfall",
+  "names": {
+   "id": "Air Terjun Madakaripura",
+   "en": "Madakaripura Falls"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -7.85,
+  "lon": 113.0,
+  "habitats": [
+   "river_lake",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Narrow canyon of curtain falls below Bromo — deadly in a flash flood.",
+   "id": "Ngarai sempit air terjun tirai di bawah Bromo — mematikan saat banjir bandang."
+  },
+  "dangers": {
+   "en": "Flash floods can come from rain far upstream — leave the pool when the water turns muddy or rises.",
+   "id": "Banjir bandang bisa datang dari hujan jauh di hulu — tinggalkan kolam bila air menjadi keruh atau naik."
+  },
+  "wiki": "Madakaripura Waterfall"
+ },
+ {
+  "id": "tumpak-sewu",
+  "type": "waterfall",
+  "names": {
+   "id": "Air Terjun Tumpak Sewu",
+   "en": "Tumpak Sewu"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -8.23,
+  "lon": 112.92,
+  "habitats": [
+   "river_lake",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Semicircle of falls; the valley floor drains Semeru — lahars and ash floods are possible.",
+   "id": "Air terjun berbentuk setengah lingkaran; dasar lembah menampung aliran dari Semeru — lahar dan banjir abu mungkin terjadi."
+  },
+  "dangers": {
+   "en": "Flash floods can come from rain far upstream — leave the pool when the water turns muddy or rises.",
+   "id": "Banjir bandang bisa datang dari hujan jauh di hulu — tinggalkan kolam bila air menjadi keruh atau naik."
+  },
+  "hazards": [
+   "smoke_ash"
+  ],
+  "wiki": "Tumpak Sewu Waterfall"
+ },
+ {
+  "id": "sekumpul",
+  "type": "waterfall",
+  "names": {
+   "id": "Air Terjun Sekumpul",
+   "en": "Sekumpul Waterfall"
+  },
+  "province": "Bali",
+  "island": "JAW",
+  "lat": -8.17,
+  "lon": 115.18,
+  "habitats": [
+   "river_lake",
+   "secondary"
+  ],
+  "summary": {
+   "en": "Group of tall falls in north Bali's clove hills.",
+   "id": "Kumpulan air terjun tinggi di perbukitan cengkeh Bali utara."
+  },
+  "dangers": {
+   "en": "Flash floods can come from rain far upstream — leave the pool when the water turns muddy or rises.",
+   "id": "Banjir bandang bisa datang dari hujan jauh di hulu — tinggalkan kolam bila air menjadi keruh atau naik."
+  },
+  "wiki": "Sekumpul Waterfall"
+ },
+ {
+  "id": "tiu-kelep",
+  "type": "waterfall",
+  "names": {
+   "id": "Air Terjun Tiu Kelep",
+   "en": "Tiu Kelep"
+  },
+  "province": "Nusa Tenggara Barat",
+  "island": "NT",
+  "lat": -8.3,
+  "lon": 116.4,
+  "habitats": [
+   "river_lake",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Fall on Rinjani's northern slope near Senaru.",
+   "id": "Air terjun di lereng utara Rinjani dekat Senaru."
+  },
+  "dangers": {
+   "en": "Flash floods can come from rain far upstream — leave the pool when the water turns muddy or rises.",
+   "id": "Banjir bandang bisa datang dari hujan jauh di hulu — tinggalkan kolam bila air menjadi keruh atau naik."
+  },
+  "wiki": "Tiu Kelep Waterfall",
+  "parent": "tn-gunung-rinjani"
+ },
+ {
+  "id": "moramo",
+  "type": "waterfall",
+  "names": {
+   "id": "Air Terjun Moramo",
+   "en": "Moramo Waterfall"
+  },
+  "province": "Sulawesi Tenggara",
+  "island": "SUL",
+  "lat": -4.1,
+  "lon": 122.65,
+  "habitats": [
+   "river_lake",
+   "karst",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Terraced limestone cascade.",
+   "id": "Air terjun bertingkat di batu kapur."
+  },
+  "dangers": {
+   "en": "Flash floods can come from rain far upstream — leave the pool when the water turns muddy or rises.",
+   "id": "Banjir bandang bisa datang dari hujan jauh di hulu — tinggalkan kolam bila air menjadi keruh atau naik."
+  },
+  "wiki": "Moramo Waterfall"
+ },
+ {
+  "id": "gunung-sewu",
+  "type": "karst_cave",
+  "names": {
+   "id": "Karst Gunung Sewu",
+   "en": "Gunung Sewu karst"
+  },
+  "province": "DIY / Jawa Tengah / Jawa Timur",
+  "island": "JAW",
+  "lat": -8.05,
+  "lon": 110.6,
+  "habitats": [
+   "karst"
+  ],
+  "summary": {
+   "en": "UNESCO geopark of a thousand conical hills; water disappears underground and droughts are common.",
+   "id": "Geopark UNESCO berupa seribu bukit kerucut; air hilang ke bawah tanah dan kekeringan sering terjadi."
+  },
+  "dangers": {
+   "en": "Caves flood fast after rain, even rain you cannot see. Go with a guide, two lights and a helmet.",
+   "id": "Gua cepat banjir setelah hujan, bahkan hujan yang tidak terlihat. Masuk bersama pemandu, dua lampu, dan helm."
+  },
+  "wiki": "Gunung Sewu"
+ },
+ {
+  "id": "goa-jomblang",
+  "type": "karst_cave",
+  "names": {
+   "id": "Goa Jomblang",
+   "en": "Jomblang Cave"
+  },
+  "province": "DIY",
+  "island": "JAW",
+  "lat": -8.03,
+  "lon": 110.64,
+  "habitats": [
+   "karst"
+  ],
+  "summary": {
+   "en": "60 m vertical sinkhole entered by rope.",
+   "id": "Lubang runtuhan vertikal 60 m yang dimasuki dengan tali."
+  },
+  "dangers": {
+   "en": "Caves flood fast after rain, even rain you cannot see. Go with a guide, two lights and a helmet.",
+   "id": "Gua cepat banjir setelah hujan, bahkan hujan yang tidak terlihat. Masuk bersama pemandu, dua lampu, dan helm."
+  },
+  "wiki": "Jomblang Cave"
+ },
+ {
+  "id": "goa-pindul",
+  "type": "karst_cave",
+  "names": {
+   "id": "Goa Pindul",
+   "en": "Pindul Cave"
+  },
+  "province": "DIY",
+  "island": "JAW",
+  "lat": -7.93,
+  "lon": 110.64,
+  "habitats": [
+   "karst"
+  ],
+  "summary": {
+   "en": "River cave floated on tubes; closed when the river is high.",
+   "id": "Gua sungai yang dijelajahi dengan ban; ditutup saat air sungai tinggi."
+  },
+  "dangers": {
+   "en": "Caves flood fast after rain, even rain you cannot see. Go with a guide, two lights and a helmet.",
+   "id": "Gua cepat banjir setelah hujan, bahkan hujan yang tidak terlihat. Masuk bersama pemandu, dua lampu, dan helm."
+  },
+  "wiki": "Pindul Cave"
+ },
+ {
+  "id": "goa-gong",
+  "type": "karst_cave",
+  "names": {
+   "id": "Goa Gong",
+   "en": "Gong Cave"
+  },
+  "province": "Jawa Timur",
+  "island": "JAW",
+  "lat": -8.21,
+  "lon": 110.95,
+  "habitats": [
+   "karst"
+  ],
+  "summary": {
+   "en": "Show cave in Pacitan with large stalactites.",
+   "id": "Gua wisata di Pacitan dengan stalaktit besar."
+  },
+  "dangers": {
+   "en": "Caves flood fast after rain, even rain you cannot see. Go with a guide, two lights and a helmet.",
+   "id": "Gua cepat banjir setelah hujan, bahkan hujan yang tidak terlihat. Masuk bersama pemandu, dua lampu, dan helm."
+  },
+  "wiki": "Gong Cave"
+ },
+ {
+  "id": "maros-pangkep",
+  "type": "karst_cave",
+  "names": {
+   "id": "Karst Maros-Pangkep (Rammang-Rammang)",
+   "en": "Maros-Pangkep karst"
+  },
+  "province": "Sulawesi Selatan",
+  "island": "SUL",
+  "lat": -4.95,
+  "lon": 119.65,
+  "habitats": [
+   "karst"
+  ],
+  "summary": {
+   "en": "Second-largest karst in the world; caves hold 45,000-year-old paintings.",
+   "id": "Karst terbesar kedua di dunia; gua menyimpan lukisan berumur 45.000 tahun."
+  },
+  "dangers": {
+   "en": "Caves flood fast after rain, even rain you cannot see. Go with a guide, two lights and a helmet.",
+   "id": "Gua cepat banjir setelah hujan, bahkan hujan yang tidak terlihat. Masuk bersama pemandu, dua lampu, dan helm."
+  },
+  "wiki": "Maros-Pangkep karst",
+  "parent": "tn-bantimurung-bulusaraung"
+ },
+ {
+  "id": "sangkulirang-mangkalihat",
+  "type": "karst_cave",
+  "names": {
+   "id": "Karst Sangkulirang-Mangkalihat",
+   "en": "Sangkulirang-Mangkalihat karst"
+  },
+  "province": "Kalimantan Timur",
+  "island": "KAL",
+  "lat": 1.0,
+  "lon": 117.9,
+  "habitats": [
+   "karst"
+  ],
+  "summary": {
+   "en": "Remote karst with very old cave hand-stencils.",
+   "id": "Karst terpencil dengan lukisan tangan gua yang sangat tua."
+  },
+  "dangers": {
+   "en": "Caves flood fast after rain, even rain you cannot see. Go with a guide, two lights and a helmet.",
+   "id": "Gua cepat banjir setelah hujan, bahkan hujan yang tidak terlihat. Masuk bersama pemandu, dua lampu, dan helm."
+  },
+  "wiki": "Sangkulirang–Mangkalihat Karst"
+ },
+ {
+  "id": "dieng",
+  "type": "crater",
+  "names": {
+   "id": "Dataran Tinggi Dieng",
+   "en": "Dieng Plateau"
+  },
+  "province": "Jawa Tengah",
+  "island": "JAW",
+  "lat": -7.2,
+  "lon": 109.92,
+  "elev": 2093,
+  "habitats": [
+   "volcanic",
+   "secondary",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Plateau of craters and temples. CO₂ from Sinila crater killed 149 villagers in 1979; Timbang crater still releases gas.",
+   "id": "Dataran tinggi berkawah dan bercandi. CO₂ dari kawah Sinila menewaskan 149 warga pada 1979; kawah Timbang masih mengeluarkan gas."
+  },
+  "dangers": {
+   "en": "Gas collects in hollows on calm mornings — stay on marked paths and leave if you smell rotten eggs or feel dizzy.",
+   "id": "Gas berkumpul di cekungan pada pagi yang tenang — tetap di jalur bertanda dan pergi bila mencium bau telur busuk atau pusing."
+  },
+  "hazards": [
+   "volcanic_gas"
+  ],
+  "wiki": "Dieng Plateau",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "kawah-putih",
+  "type": "crater",
+  "names": {
+   "id": "Kawah Putih",
+   "en": "Kawah Putih"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -7.17,
+  "lon": 107.4,
+  "elev": 2430,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Turquoise acid lake in Mount Patuha's crater; strong sulfur smell — keep visits short.",
+   "id": "Danau asam toska di kawah Gunung Patuha; bau belerang kuat — jangan lama-lama."
+  },
+  "dangers": {
+   "en": "Gas collects in hollows on calm mornings — stay on marked paths and leave if you smell rotten eggs or feel dizzy.",
+   "id": "Gas berkumpul di cekungan pada pagi yang tenang — tetap di jalur bertanda dan pergi bila mencium bau telur busuk atau pusing."
+  },
+  "hazards": [
+   "volcanic_gas"
+  ],
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "kawah-kamojang",
+  "type": "crater",
+  "names": {
+   "id": "Kawah Kamojang",
+   "en": "Kamojang crater"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -7.13,
+  "lon": 107.79,
+  "elev": 1500,
+  "habitats": [
+   "volcanic",
+   "montane_forest"
+  ],
+  "summary": {
+   "en": "Geothermal field of roaring steam vents.",
+   "id": "Lapangan panas bumi dengan semburan uap yang menderu."
+  },
+  "dangers": {
+   "en": "Gas collects in hollows on calm mornings — stay on marked paths and leave if you smell rotten eggs or feel dizzy.",
+   "id": "Gas berkumpul di cekungan pada pagi yang tenang — tetap di jalur bertanda dan pergi bila mencium bau telur busuk atau pusing."
+  },
+  "hazards": [
+   "volcanic_gas"
+  ],
+  "wiki": "Kamojang",
+  "sources": [
+   "magma"
+  ]
+ },
+ {
+  "id": "pulau-weh",
+  "type": "coast_island",
+  "names": {
+   "id": "Pulau Weh (Sabang)",
+   "en": "Weh Island"
+  },
+  "province": "Aceh",
+  "island": "SUM",
+  "lat": 5.85,
+  "lon": 95.32,
+  "habitats": [
+   "coast",
+   "reef_sea",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Indonesia's northwest tip; Iboih coral reefs.",
+   "id": "Ujung barat laut Indonesia; terumbu karang Iboih."
+  },
+  "dangers": {
+   "en": "Coastal: if shaking is strong or lasts long, or the sea pulls back, run to high ground at once — do not wait for a siren.",
+   "id": "Pesisir: bila guncangan kuat atau lama, atau laut surut tiba-tiba, segera lari ke tempat tinggi — jangan menunggu sirene."
+  },
+  "wiki": "Weh Island",
+  "sources": [
+   "bmkg"
+  ]
+ },
+ {
+  "id": "pantai-banda-aceh",
+  "type": "coast_island",
+  "names": {
+   "id": "Pesisir Banda Aceh (Ulee Lheue–Lhoknga)",
+   "en": "Banda Aceh coast"
+  },
+  "province": "Aceh",
+  "island": "SUM",
+  "lat": 5.55,
+  "lon": 95.28,
+  "habitats": [
+   "coast"
+  ],
+  "summary": {
+   "en": "Struck by the 2004 tsunami that killed over 160,000 in Aceh. Evacuation buildings and routes are signposted.",
+   "id": "Dihantam tsunami 2004 yang menewaskan lebih dari 160.000 orang di Aceh. Gedung dan jalur evakuasi diberi rambu."
+  },
+  "dangers": {
+   "en": "Coastal: if shaking is strong or lasts long, or the sea pulls back, run to high ground at once — do not wait for a siren.",
+   "id": "Pesisir: bila guncangan kuat atau lama, atau laut surut tiba-tiba, segera lari ke tempat tinggi — jangan menunggu sirene."
+  },
+  "wiki": "Banda Aceh",
+  "sources": [
+   "bmkg"
+  ]
+ },
+ {
+  "id": "belitung",
+  "type": "coast_island",
+  "names": {
+   "id": "Pantai granit Belitung",
+   "en": "Belitung granite coast"
+  },
+  "province": "Bangka Belitung",
+  "island": "SUM",
+  "lat": -2.75,
+  "lon": 107.65,
+  "habitats": [
+   "coast",
+   "reef_sea",
+   "heath"
+  ],
+  "summary": {
+   "en": "Beaches of giant granite boulders.",
+   "id": "Pantai dengan batu granit raksasa."
+  },
+  "dangers": {
+   "en": "Coastal: if shaking is strong or lasts long, or the sea pulls back, run to high ground at once — do not wait for a siren.",
+   "id": "Pesisir: bila guncangan kuat atau lama, atau laut surut tiba-tiba, segera lari ke tempat tinggi — jangan menunggu sirene."
+  },
+  "wiki": "Belitung",
+  "sources": [
+   "bmkg"
+  ]
+ },
+ {
+  "id": "pangandaran",
+  "type": "coast_island",
+  "names": {
+   "id": "Pantai Pangandaran",
+   "en": "Pangandaran"
+  },
+  "province": "Jawa Barat",
+  "island": "JAW",
+  "lat": -7.7,
+  "lon": 108.65,
+  "habitats": [
+   "coast",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Beach town hit by the 2006 tsunami (over 600 dead); peninsula forest reserve.",
+   "id": "Kota pantai yang dihantam tsunami 2006 (lebih dari 600 korban); hutan cagar alam di semenanjung."
+  },
+  "dangers": {
+   "en": "Coastal: if shaking is strong or lasts long, or the sea pulls back, run to high ground at once — do not wait for a siren.",
+   "id": "Pesisir: bila guncangan kuat atau lama, atau laut surut tiba-tiba, segera lari ke tempat tinggi — jangan menunggu sirene."
+  },
+  "wiki": "Pangandaran",
+  "sources": [
+   "bmkg"
+  ]
+ },
+ {
+  "id": "parangtritis",
+  "type": "coast_island",
+  "names": {
+   "id": "Pantai Parangtritis",
+   "en": "Parangtritis Beach"
+  },
+  "province": "DIY",
+  "island": "JAW",
+  "lat": -8.02,
+  "lon": 110.33,
+  "habitats": [
+   "coast"
+  ],
+  "summary": {
+   "en": "Huge surf and rip currents drown swimmers every year; sand dunes behind.",
+   "id": "Ombak besar dan arus balik menenggelamkan perenang setiap tahun; gumuk pasir di belakangnya."
+  },
+  "dangers": {
+   "en": "Coastal: if shaking is strong or lasts long, or the sea pulls back, run to high ground at once — do not wait for a siren.",
+   "id": "Pesisir: bila guncangan kuat atau lama, atau laut surut tiba-tiba, segera lari ke tempat tinggi — jangan menunggu sirene."
+  },
+  "wiki": "Parangtritis",
+  "sources": [
+   "bmkg"
+  ]
+ },
+ {
+  "id": "nusa-penida",
+  "type": "coast_island",
+  "names": {
+   "id": "Nusa Penida",
+   "en": "Nusa Penida"
+  },
+  "province": "Bali",
+  "island": "JAW",
+  "lat": -8.73,
+  "lon": 115.54,
+  "habitats": [
+   "coast",
+   "reef_sea",
+   "karst"
+  ],
+  "summary": {
+   "en": "Limestone island with cliff beaches; very strong, cold currents.",
+   "id": "Pulau kapur dengan pantai tebing; arus sangat kuat dan dingin."
+  },
+  "dangers": {
+   "en": "Coastal: if shaking is strong or lasts long, or the sea pulls back, run to high ground at once — do not wait for a siren.",
+   "id": "Pesisir: bila guncangan kuat atau lama, atau laut surut tiba-tiba, segera lari ke tempat tinggi — jangan menunggu sirene."
+  },
+  "wiki": "Nusa Penida",
+  "sources": [
+   "bmkg"
+  ]
+ },
+ {
+  "id": "pulau-moyo",
+  "type": "coast_island",
+  "names": {
+   "id": "Pulau Moyo",
+   "en": "Moyo Island"
+  },
+  "province": "Nusa Tenggara Barat",
+  "island": "NT",
+  "lat": -8.25,
+  "lon": 117.55,
+  "habitats": [
+   "coast",
+   "savanna",
+   "reef_sea"
+  ],
+  "summary": {
+   "en": "Hunting reserve island with waterfalls and reefs.",
+   "id": "Pulau taman buru dengan air terjun dan terumbu."
+  },
+  "dangers": {
+   "en": "Coastal: if shaking is strong or lasts long, or the sea pulls back, run to high ground at once — do not wait for a siren.",
+   "id": "Pesisir: bila guncangan kuat atau lama, atau laut surut tiba-tiba, segera lari ke tempat tinggi — jangan menunggu sirene."
+  },
+  "wiki": "Moyo Island",
+  "sources": [
+   "bmkg"
+  ]
+ },
+ {
+  "id": "derawan",
+  "type": "coast_island",
+  "names": {
+   "id": "Kepulauan Derawan",
+   "en": "Derawan Islands"
+  },
+  "province": "Kalimantan Timur",
+  "island": "KAL",
+  "lat": 2.28,
+  "lon": 118.25,
+  "habitats": [
+   "reef_sea",
+   "coast"
+  ],
+  "summary": {
+   "en": "Turtle islands and Kakaban's stingless-jellyfish lake.",
+   "id": "Pulau penyu dan danau ubur-ubur tak menyengat di Kakaban."
+  },
+  "dangers": {
+   "en": "Coastal: if shaking is strong or lasts long, or the sea pulls back, run to high ground at once — do not wait for a siren.",
+   "id": "Pesisir: bila guncangan kuat atau lama, atau laut surut tiba-tiba, segera lari ke tempat tinggi — jangan menunggu sirene."
+  },
+  "wiki": "Derawan Islands",
+  "sources": [
+   "bmkg"
+  ]
+ },
+ {
+  "id": "banda-neira",
+  "type": "coast_island",
+  "names": {
+   "id": "Kepulauan Banda",
+   "en": "Banda Islands"
+  },
+  "province": "Maluku",
+  "island": "MAL",
+  "lat": -4.53,
+  "lon": 129.9,
+  "habitats": [
+   "reef_sea",
+   "coast"
+  ],
+  "summary": {
+   "en": "Nutmeg islands with coral reefs and the Banda Api volcano.",
+   "id": "Pulau pala dengan terumbu karang dan gunung api Banda Api."
+  },
+  "dangers": {
+   "en": "Coastal: if shaking is strong or lasts long, or the sea pulls back, run to high ground at once — do not wait for a siren.",
+   "id": "Pesisir: bila guncangan kuat atau lama, atau laut surut tiba-tiba, segera lari ke tempat tinggi — jangan menunggu sirene."
+  },
+  "wiki": "Banda Islands",
+  "sources": [
+   "bmkg"
+  ]
+ },
+ {
+  "id": "kepulauan-kei",
+  "type": "coast_island",
+  "names": {
+   "id": "Kepulauan Kei",
+   "en": "Kei Islands"
+  },
+  "province": "Maluku",
+  "island": "MAL",
+  "lat": -5.65,
+  "lon": 132.75,
+  "habitats": [
+   "coast",
+   "reef_sea",
+   "karst"
+  ],
+  "summary": {
+   "en": "Powder-white beaches like Ngurbloat.",
+   "id": "Pantai pasir putih halus seperti Ngurbloat."
+  },
+  "dangers": {
+   "en": "Coastal: if shaking is strong or lasts long, or the sea pulls back, run to high ground at once — do not wait for a siren.",
+   "id": "Pesisir: bila guncangan kuat atau lama, atau laut surut tiba-tiba, segera lari ke tempat tinggi — jangan menunggu sirene."
+  },
+  "wiki": "Kai Islands",
+  "sources": [
+   "bmkg"
+  ]
+ },
+ {
+  "id": "raja-ampat",
+  "type": "coast_island",
+  "names": {
+   "id": "Raja Ampat",
+   "en": "Raja Ampat"
+  },
+  "province": "Papua Barat Daya",
+  "island": "PAP",
+  "lat": -0.5,
+  "lon": 130.5,
+  "habitats": [
+   "reef_sea",
+   "coast",
+   "karst",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Richest coral reefs on Earth among karst islands; strong currents and remote — carry water and tell someone your route.",
+   "id": "Terumbu karang terkaya di Bumi di antara pulau karst; arus kuat dan terpencil — bawa air dan beri tahu orang rute Anda."
+  },
+  "dangers": {
+   "en": "Coastal: if shaking is strong or lasts long, or the sea pulls back, run to high ground at once — do not wait for a siren.",
+   "id": "Pesisir: bila guncangan kuat atau lama, atau laut surut tiba-tiba, segera lari ke tempat tinggi — jangan menunggu sirene."
+  },
+  "wiki": "Raja Ampat Islands",
+  "sources": [
+   "bmkg"
+  ]
+ },
+ {
+  "id": "teluk-bintuni",
+  "type": "wetland",
+  "names": {
+   "id": "Mangrove Teluk Bintuni",
+   "en": "Bintuni Bay mangroves"
+  },
+  "province": "Papua Barat",
+  "island": "PAP",
+  "lat": -2.2,
+  "lon": 133.5,
+  "habitats": [
+   "mangrove",
+   "coast",
+   "river_lake"
+  ],
+  "summary": {
+   "en": "One of the world's largest continuous mangrove forests; crocodiles and huge tides.",
+   "id": "Salah satu hutan mangrove kontinu terluas di dunia; buaya dan pasang surut besar."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "wiki": "Bintuni Bay"
+ },
+ {
+  "id": "segara-anakan",
+  "type": "wetland",
+  "names": {
+   "id": "Segara Anakan",
+   "en": "Segara Anakan lagoon"
+  },
+  "province": "Jawa Tengah",
+  "island": "JAW",
+  "lat": -7.7,
+  "lon": 108.9,
+  "habitats": [
+   "mangrove",
+   "coast"
+  ],
+  "summary": {
+   "en": "Java's largest mangrove lagoon behind Nusakambangan.",
+   "id": "Laguna mangrove terbesar di Jawa di balik Nusakambangan."
+  },
+  "wiki": "Segara Anakan"
+ },
+ {
+  "id": "mamberamo",
+  "type": "wetland",
+  "names": {
+   "id": "Sungai Mamberamo",
+   "en": "Mamberamo River"
+  },
+  "province": "Papua",
+  "island": "PAP",
+  "lat": -2.0,
+  "lon": 137.8,
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp",
+   "lowland_forest"
+  ],
+  "summary": {
+   "en": "Papua's great river and swamp basin; travel only by boat or plane.",
+   "id": "Sungai dan cekungan rawa besar Papua; hanya bisa dicapai dengan perahu atau pesawat."
+  },
+  "hazards": [
+   "wildlife_attack",
+   "vector_borne"
+  ],
+  "wiki": "Mamberamo River"
+ },
+ {
+  "id": "sabana-sumba",
+  "type": "savanna",
+  "names": {
+   "id": "Sabana Sumba (Puru Kambera)",
+   "en": "Sumba savanna"
+  },
+  "province": "Nusa Tenggara Timur",
+  "island": "NT",
+  "lat": -9.62,
+  "lon": 120.3,
+  "habitats": [
+   "savanna",
+   "coast"
+  ],
+  "summary": {
+   "en": "Rolling grass hills with wild horses; very dry and shadeless — carry water.",
+   "id": "Perbukitan rumput bergelombang dengan kuda liar; sangat kering dan tanpa naungan — bawa air."
+  },
+  "wiki": "Sumba"
+ }
+]
