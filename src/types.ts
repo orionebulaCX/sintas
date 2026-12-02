@@ -19,6 +19,12 @@ export interface Species {
   hazards: string[];
   lookalikes: string[];
   sources: string[];
+  /** Indonesian bioregions; absent = widespread. */
+  islands?: Island[];
+  habitats?: string[];
+  /** Legally protected in Indonesia (Permen LHK P.106/2018). */
+  protected?: boolean;
+  wiki?: string;
 }
 
 export interface Hazard {
@@ -57,6 +63,17 @@ export interface Contact { number: string; label: Bi; primary?: boolean }
 export interface Country { code: string; name: Bi; numbers: Contact[]; notes: Bi }
 export interface Source { key: string; title: string; url: string | null }
 
+export type Island = 'SUM' | 'JAW' | 'KAL' | 'SUL' | 'NT' | 'MAL' | 'PAP';
+export interface Habitat { key: string; wiki?: string; names: Bi; summary: Bi; water: Bi; food: Bi; dangers: Bi; shelter: Bi }
+export type PlaceType = 'national_park' | 'volcano' | 'mountain' | 'lake' | 'waterfall' | 'karst_cave' | 'coast_island' | 'crater' | 'wetland' | 'savanna';
+export interface Place {
+  id: string; type: PlaceType; names: { id: string; en: string }; province: string; island: Island;
+  lat: number; lon: number; elev?: number; habitats: string[]; summary: Bi; dangers?: Bi;
+  hazards?: string[]; wiki?: string; parent?: string; sources?: string[];
+}
+/** Credit for a real photo fetched in CI (Wikimedia Commons / iNaturalist). */
+export interface PhotoCredit { file: string; w: number; h: number; credit: string; license: string; url: string }
+
 export interface Pack {
   format: 'sintas-pack';
   formatVersion: number;
@@ -66,6 +83,9 @@ export interface Pack {
   notes?: Bi;
   counts: Record<string, number>;
   species: Species[];
+  habitats?: Habitat[];
+  places?: Place[];
+  photos?: Record<string, PhotoCredit>;
   hazards: Hazard[];
   substances: Substance[];
   guides: Guide[];

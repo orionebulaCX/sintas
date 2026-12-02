@@ -97,7 +97,7 @@ const ui: Dict = {
   results: { en: 'results', id: 'hasil' },
   noResults: { en: 'Nothing matches. Try a local name, the Latin name, or fewer words.', id: 'Tidak ada yang cocok. Coba nama lokal, nama Latin, atau kata yang lebih sedikit.' },
   all: { en: 'All', id: 'Semua' },
-  living: { en: 'Living things', id: 'Makhluk hidup' },
+  living: { en: 'Species', id: 'Makhluk hidup' },
   substances: { en: 'Substances', id: 'Zat & bahan' },
   plants: { en: 'Plants', id: 'Tumbuhan' },
   fungi: { en: 'Fungi', id: 'Jamur' },
@@ -105,6 +105,32 @@ const ui: Dict = {
   sortFamine: { en: 'Best famine value first', id: 'Nilai paceklik tertinggi' },
   sortName: { en: 'A–Z', id: 'A–Z' },
   regionID: { en: 'Indonesia only', id: 'Hanya Indonesia' },
+  nature: { en: 'Nature', id: 'Alam' },
+  landscapes: { en: 'Landscapes', id: 'Bentang alam' },
+  places: { en: 'Places', id: 'Tempat' },
+  nearMe: { en: 'Nearest first', id: 'Terdekat dulu' },
+  needFix: { en: 'Get my location in Alerts to sort by distance.', id: 'Ambil lokasi saya di Peringatan untuk mengurutkan menurut jarak.' },
+  water: { en: 'Water', id: 'Air' },
+  food: { en: 'Food', id: 'Makanan' },
+  shelterT: { en: 'Shelter', id: 'Tempat berlindung' },
+  whatToKnow: { en: 'What to know', id: 'Yang perlu diketahui' },
+  speciesHere: { en: 'Species you may meet here', id: 'Spesies yang mungkin ditemui di sini' },
+  showAll: { en: 'Show all', id: 'Tampilkan semua' },
+  nearbyEvents: { en: 'Recent events within 150 km', id: 'Kejadian terbaru dalam 150 km' },
+  openMap: { en: 'Open in maps', id: 'Buka di peta' },
+  copyCoords: { en: 'Copy coordinates', id: 'Salin koordinat' },
+  partOf: { en: 'Part of', id: 'Bagian dari' },
+  inside: { en: 'Inside this area', id: 'Di dalam kawasan ini' },
+  elevation: { en: 'Elevation', id: 'Ketinggian' },
+  protectedBadge: { en: 'Protected species', id: 'Satwa/tumbuhan dilindungi' },
+  protectedNote: { en: 'Protected by Indonesian law: do not hunt, collect, keep or trade it. Report sightings to the nearest BKSDA or park office.', id: 'Dilindungi hukum Indonesia: jangan diburu, diambil, dipelihara, atau diperdagangkan. Laporkan penampakan ke BKSDA atau kantor taman nasional terdekat.' },
+  foundIn: { en: 'Found in', id: 'Ditemukan di' },
+  allIslands: { en: 'All islands', id: 'Semua pulau' },
+  photoBy: { en: 'Photo', id: 'Foto' },
+  savePhotos: { en: 'Save all photos for offline', id: 'Simpan semua foto untuk offline' },
+  savePhotosHint: { en: 'Downloads every photo once (about 25 MB) so they show without internet. The Android app already includes them.', id: 'Mengunduh semua foto sekali (sekitar 25 MB) agar tampil tanpa internet. Aplikasi Android sudah menyertakannya.' },
+  photosSaved: { en: 'photos saved', id: 'foto tersimpan' },
+
   parts: { en: 'Part by part', id: 'Per bagian' },
   whatItIs: { en: 'What you need to know', id: 'Yang perlu diketahui' },
   identify: { en: 'How to recognise it', id: 'Cara mengenali' },
@@ -210,7 +236,8 @@ export const statusShort: Record<string, Bi> = {
 };
 
 export const partLabel: Dict = {
-  aril: { en: 'Red seed cup', id: 'Salut biji merah' }, bark: { en: 'Bark', id: 'Kulit batang' }, bite: { en: 'Bite', id: 'Gigitan' },
+  aril: { en: 'Red seed cup', id: 'Salut biji merah' }, resin: { en: 'Resin', id: 'Getah / damar' }, fiber: { en: 'Fibre', id: 'Serat' },
+  honey: { en: 'Honey', id: 'Madu' }, nest: { en: 'Nest', id: 'Sarang' }, blood: { en: 'Blood', id: 'Darah' }, claws: { en: 'Claws', id: 'Capit' }, quills: { en: 'Quills', id: 'Duri' }, bark: { en: 'Bark', id: 'Kulit batang' }, bite: { en: 'Bite', id: 'Gigitan' },
   body: { en: 'Body', id: 'Tubuh' }, brood: { en: 'Larvae & pupae', id: 'Larva & pupa' }, bulb: { en: 'Bulb', id: 'Umbi lapis' },
   bulbil: { en: 'Aerial bulbils', id: 'Umbi gantung' }, corm: { en: 'Corm', id: 'Umbi' }, eggs: { en: 'Eggs', id: 'Telur' },
   flower: { en: 'Flower', id: 'Bunga' }, frond_young: { en: 'Young fronds', id: 'Pucuk muda' }, fruit: { en: 'Fruit', id: 'Buah' },
@@ -240,6 +267,35 @@ export const groupLabel: Dict = {
   marine: { en: 'Sea creatures', id: 'Hewan laut' }, arthropod: { en: 'Spiders, scorpions & kin', id: 'Laba-laba, kalajengking & kerabat' }, worm: { en: 'Worms & leeches', id: 'Cacing & pacet' },
 };
 
+export const islandLabel: Dict = {
+  SUM: { en: 'Sumatra', id: 'Sumatra' }, JAW: { en: 'Java & Bali', id: 'Jawa & Bali' }, KAL: { en: 'Kalimantan', id: 'Kalimantan' },
+  SUL: { en: 'Sulawesi', id: 'Sulawesi' }, NT: { en: 'Nusa Tenggara', id: 'Nusa Tenggara' }, MAL: { en: 'Maluku', id: 'Maluku' }, PAP: { en: 'Papua', id: 'Papua' },
+};
+export const placeTypeLabel: Dict = {
+  national_park: { en: 'National parks', id: 'Taman nasional' }, volcano: { en: 'Volcanoes', id: 'Gunung api' }, mountain: { en: 'Peaks', id: 'Puncak' },
+  lake: { en: 'Lakes', id: 'Danau' }, waterfall: { en: 'Waterfalls', id: 'Air terjun' }, karst_cave: { en: 'Karst & caves', id: 'Karst & gua' },
+  coast_island: { en: 'Coasts & islands', id: 'Pantai & pulau' }, crater: { en: 'Craters & gas fields', id: 'Kawah & lapangan gas' },
+  wetland: { en: 'Wetlands & mangroves', id: 'Lahan basah & mangrove' }, savanna: { en: 'Savanna', id: 'Sabana' },
+};
+export const placeTypeOne: Dict = {
+  national_park: { en: 'National park', id: 'Taman nasional' }, volcano: { en: 'Volcano', id: 'Gunung api' }, mountain: { en: 'Peak', id: 'Puncak' },
+  lake: { en: 'Lake', id: 'Danau' }, waterfall: { en: 'Waterfall', id: 'Air terjun' }, karst_cave: { en: 'Karst & caves', id: 'Karst & gua' },
+  coast_island: { en: 'Coast & islands', id: 'Pantai & pulau' }, crater: { en: 'Crater & gas field', id: 'Kawah & lapangan gas' },
+  wetland: { en: 'Wetland', id: 'Lahan basah' }, savanna: { en: 'Savanna', id: 'Sabana' },
+};
+/** Advice shown on every place of a type, so each entry only carries what is specific to it. */
+export const placeTypeAdvice: Dict = {
+  national_park: { en: 'Register at the ranger post, stay on marked trails and tell someone your route and return time.', id: 'Lapor di pos jagawana, tetap di jalur bertanda, dan beri tahu orang rute serta waktu kembali Anda.' },
+  volcano: { en: 'Check the alert level on MAGMA Indonesia before going; obey the exclusion radius. Never camp in hollows near craters (gas) or in valleys draining the volcano (lahars).', id: 'Periksa status di MAGMA Indonesia sebelum berangkat; patuhi radius larangan. Jangan berkemah di cekungan dekat kawah (gas) atau di lembah yang berhulu di gunung api (lahar).' },
+  mountain: { en: 'Cold and wet kill more climbers than anything else: carry dry clothes, a warm layer and a headlamp; turn back by early afternoon.', id: 'Dingin dan basah paling banyak menewaskan pendaki: bawa pakaian kering, lapisan hangat, dan senter kepala; putar balik paling lambat siang hari.' },
+  lake: { en: 'Afternoon storms raise big waves — avoid small boats then. Treat all lake water before drinking.', id: 'Badai sore menimbulkan ombak besar — hindari perahu kecil saat itu. Olah semua air danau sebelum diminum.' },
+  waterfall: { en: 'Leave the pool at once if the water turns muddy, rises or you hear a roar upstream.', id: 'Segera tinggalkan kolam bila air menjadi keruh, naik, atau terdengar gemuruh dari hulu.' },
+  karst_cave: { en: 'Caves flood after rain; carry two lights and never go alone.', id: 'Gua banjir setelah hujan; bawa dua lampu dan jangan sendirian.' },
+  coast_island: { en: 'Strong or long shaking, or the sea pulling back, means run uphill now. Swim between flags; rip currents pull straight out to sea.', id: 'Guncangan kuat atau lama, atau laut surut, berarti segera lari ke tempat tinggi. Berenang di antara bendera; arus balik menarik lurus ke tengah laut.' },
+  crater: { en: 'Gas pools in hollows on calm mornings. Leave if you smell rotten eggs, feel dizzy or see dead insects and birds.', id: 'Gas berkumpul di cekungan pada pagi yang tenang. Pergi bila mencium bau telur busuk, pusing, atau melihat serangga dan burung mati.' },
+  wetland: { en: 'Crocodiles live here — keep away from the water edge at dusk and night. Check the tide before crossing.', id: 'Buaya hidup di sini — jauhi tepi air saat senja dan malam. Periksa pasang sebelum menyeberang.' },
+  savanna: { en: 'Carry more water than you think; rest in shade at midday. Grass fires move fast — stay upwind.', id: 'Bawa air lebih banyak dari perkiraan; istirahat di tempat teduh siang hari. Kebakaran rumput bergerak cepat — tetap di arah atas angin.' },
+};
 export const guideCatLabel: Dict = {
   basics: { en: 'First things', id: 'Dasar' }, water: { en: 'Water', id: 'Air' }, food: { en: 'Food & famine', id: 'Pangan & paceklik' },
   shelter: { en: 'Shelter & fire', id: 'Tempat berlindung & api' }, firstaid: { en: 'First aid', id: 'P3K' },

@@ -5,7 +5,7 @@ import { useStore } from '../lib/store';
 import { checkForUpdate, exportAll, importFile, manifestUrl } from '../lib/updater';
 import { syncOutbox } from '../lib/sync';
 import { outboxAll, kvGet } from '../lib/db';
-import { APP_VERSION, platformName, requestNotifyPermission } from '../lib/platform';
+import { APP_VERSION, platformName, requestNotifyPermission, isNative } from '../lib/platform';
 import { Back, Section, timeAgo } from '../components';
 import { L, t } from '../i18n';
 
@@ -81,6 +81,7 @@ export default function SettingsPage() {
         <div className="status-line" aria-live="polite">{imp}</div>
       </Section>
 
+      {!isNative && <SavePhotos />}
       <Section title={t('cloudSync')}>
         <label className="f">{t('supaUrl')}<input value={s.supabaseUrl} placeholder="https://xxxx.supabase.co" onChange={(e) => updateSettings({ supabaseUrl: e.target.value.trim() })} inputMode="url" /></label>
         <label className="f">{t('supaKey')}<input value={s.supabaseKey} onChange={(e) => updateSettings({ supabaseKey: e.target.value.trim() })} /></label>
@@ -94,5 +95,28 @@ export default function SettingsPage() {
         <ul className="srcs">{d.pack?.sources.map((src) => <li key={src.key}>{src.url ? <a href={src.url} target="_blank" rel="noreferrer">{src.title}</a> : src.title}</li>)}</ul>
       </Section>
     </>
+  );
+}
+
+/** Web/PWA only: pull every photo once so the service worker keeps it for offline use. */
+function SavePhotos() {
+  const d = useStore(data);
+  const files = Object.values(d.pack?.photos || {}).map((p) => p.file);
+  const [done, setDone] = useState(-1);
+  if (!files.length) return null;
+  const run = async () => {
+    setDone(0);
+    let n = 0;
+    for (let i = 0; i < files.length; i += 6) {
+      await Promise.all(files.slice(i, i + 6).map((f) => fetch(f).then(() => n++).catch(() => {})));
+      setDone(n);
+    }
+  };
+  return (
+    <Section title={t('savePhotos')}>
+      <p className="small muted">{t('savePhotosHint')}</p>
+      <div className="btns"><button className="btn ghost" disabled={done >= 0 && done < files.length} onClick={run}>{t('savePhotos')}</button></div>
+      {done >= 0 && <p className="small" aria-live="polite">{done} / {files.length} {t('photosSaved')}</p>}
+    </Section>
   );
 }

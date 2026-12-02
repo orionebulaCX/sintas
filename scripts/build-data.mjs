@@ -64,7 +64,7 @@ if (habitatKeys.size !== habitats.length) err('duplicate habitat keys');
 for (const h of hazards) {
   if (!h.key) err('hazard without key');
   if (!STATUS.includes(h.severity)) err(`hazard ${h.key}: bad severity ${h.severity}`);
-  bi(h.name, `hazard ${h.key}.name`); bi(h.symptoms, `hazard ${h.key}.symptoms`); bi(h.firstAid, `hazard ${h.key}.firstAid`); bi(h.onset, `hazard ${h.key}.onset`);
+  bi(h.name, `hazard ${h.key}.name`); bi(h.symptoms, `hazard ${h.key}.symptoms`); bi(h.firstAid, `hazard ${h.key}.firstAid`); if (!Array.isArray(h.firstAid?.en) || !Array.isArray(h.firstAid?.id)) err(`hazard ${h.key}: firstAid must be a list of steps`); bi(h.onset, `hazard ${h.key}.onset`);
 }
 if (hazardKeys.size !== hazards.length) err('duplicate hazard keys');
 

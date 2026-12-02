@@ -1,0 +1,63 @@
+name: Photos
+
+# Fetches real, freely licensed photos (Wikimedia Commons, iNaturalist) for
+# every species, place and landscape, commits them, then rebuilds the APK so
+# the photos ship inside the app for offline use.
+on:
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: 'Re-check every entry, not only ones without a photo'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - 'data/species/**'
+      - 'data/places.json'
+      - 'data/habitats.json'
+      - 'scripts/fetch-photos.mjs'
+
+concurrency:
+  group: photos
+  cancel-in-progress: false
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # commit photos back to main
+      actions: write    # start the Android build afterwards
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+
+      - name: Fetch photos
+        run: node scripts/fetch-photos.mjs ${{ inputs.refresh && '--refresh' || '' }}
+
+      - name: Rebuild data pack with photo credits
+        run: npm run data
+
+      - name: Commit photos
+        id: commit
+        run: |
+          git config user.name "sintas-photos[bot]"
+          git config user.email "sintas-photos[bot]@users.noreply.github.com"
+          git add public/photos data/photos.json public/data src/seed
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"; echo "No new photos."; exit 0
+          fi
+          git commit -m "Photos: $(jq '.items | length' data/photos.json) entries with free photos"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      # Pushes made with GITHUB_TOKEN do not trigger other workflows, so start
+      # the APK build explicitly.
+      - name: Rebuild Android APK with the photos
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run android.yml --ref main

@@ -5,7 +5,8 @@ import { noteGet, notePut, outboxAdd } from '../lib/db';
 import { syncOutbox } from '../lib/sync';
 import { feed } from '../lib/feeds/client';
 import { href } from '../router';
-import { Back, Famine, Pill, Section, Verdict, subOrder } from '../components';
+import { Back, Famine, Photo, Pill, Section, Verdict, subOrder } from '../components';
+import { WhereChips } from './Nature';
 import { L, t, partLabel, groupLabel, getLang } from '../i18n';
 import type { Hazard, Species, Substance } from '../types';
 import { Kawan, kawanName } from '../game/Kawan';
@@ -91,10 +92,12 @@ export function SpeciesView({ id }: { id: string }) {
   return (
     <article>
       <Back to="index" />
+      <Photo id={s.id} alt={primary} />
       <h1>{primary}</h1>
       <p className="muted" style={{ margin: '6px 0 0' }}>{[secondary, ...(s.names.alt || [])].join(', ')}</p>
       <p className="sci" style={{ margin: '2px 0 0' }}>{s.sci} — {L(groupLabel[s.group])}</p>
       <Verdict status={s.status} why={L(s.summary)} />
+      {s.protected && <div className="card protected"><b>{t('protectedBadge')}</b><p className="small">{t('protectedNote')}</p></div>}
       <a className="card mini-kawan" href={href('k/' + s.id)}>
         <Kawan sp={s} stage={stageOf(g.creatures[s.id]) || 1} size={72} />
         <span><b>{stageOf(g.creatures[s.id]) ? kawanName(s, stageOf(g.creatures[s.id]), lang) : t('seenNotFriend')}</b><br /><span className="small muted">{stageOf(g.creatures[s.id]) ? t('howGrow') : t('befriendCta')}</span></span>
@@ -108,6 +111,7 @@ export function SpeciesView({ id }: { id: string }) {
       </Section>
 
       <Section title={t('identify')}><p>{L(s.identify)}</p></Section>
+      <WhereChips s={s} />
       {s.prepare && <Section title={t('prepare')}><p>{L(s.prepare)}</p></Section>}
       <HazardCards keys={s.hazards} />
 

@@ -42,6 +42,9 @@ export default defineConfig(({ mode }) => {
               runtimeCaching: [
                 { urlPattern: ({ url }) => url.pathname.endsWith('/data/manifest.json'), handler: 'NetworkOnly' },
                 { urlPattern: ({ url }) => url.pathname.startsWith('/api/'), handler: 'NetworkOnly' },
+                // Photos are not precached (~25 MB); each one is kept after its first view,
+                // and Settings → "Save all photos" fills the cache for full offline use.
+                { urlPattern: ({ url }) => url.pathname.includes('/photos/'), handler: 'CacheFirst', options: { cacheName: 'sintas-photos', expiration: { maxEntries: 1500 } } },
               ],
             },
           }),

@@ -59,3 +59,20 @@ Severity runs from 0 (info) to 4 (extreme). Types: `earthquake`, `tsunami`, `vol
 
 ## Adding a language
 Bilingual fields are open objects, so add a key (for example `"jv"` for Javanese) and extend `Lang` in `src/types.ts` plus the UI strings in `src/i18n.ts`. The validator currently requires `en` and `id`.
+
+## Forest & nature fields (v1.2)
+
+**Species — optional fields**
+
+| Field | Meaning |
+|---|---|
+| `islands` | Bioregions where it occurs: `SUM` Sumatra, `JAW` Java & Bali, `KAL` Kalimantan, `SUL` Sulawesi, `NT` Nusa Tenggara, `MAL` Maluku, `PAP` Papua. Leave out for widespread species. |
+| `habitats` | Keys from `data/habitats.json`. Used to list "species you may meet here" on place and landscape pages. |
+| `protected` | `true` if listed in Permen LHK P.106/2018. Shows a "do not hunt or collect" card. |
+| `wiki` | English Wikipedia article title used to find the photo, when the scientific name is not a good title. |
+
+**`data/habitats.json`**: landscape types (lowland rainforest, peat swamp, mangrove, karst, volcano slopes and so on). Each has a bilingual summary plus water, food, dangers and shelter notes.
+
+**`data/places.json`**: national parks, volcanoes, peaks, lakes, waterfalls, karst, craters, coasts, wetlands and savanna. Each has `type`, `province`, `island`, `lat`/`lon`, optional `elev`, `habitats`, `hazards` (hazard keys), `dangers`, and `parent` (for example a volcano inside a national park). Advice common to a whole type, such as checking MAGMA for volcanoes, lives in `placeTypeAdvice` in `src/i18n.ts`, so entries hold only what is specific to them.
+
+**Photos.** `scripts/fetch-photos.mjs` runs in GitHub Actions through `.github/workflows/photos.yml`. It runs automatically when species, places or landscapes change, or by hand with "refresh". For each entry it takes the lead image of the Wikipedia article (then iNaturalist for species). It keeps only CC0, public-domain, CC BY and CC BY-SA images, saves them to `public/photos/<id>.webp`, and writes the credits to `data/photos.json`. The app shows the credit under every photo. Photos are bundled in the APK. On the web they are cached as they are viewed, or all at once from Settings → "Save all photos for offline". Photos are real, never generated, because a wrong picture in an identification guide can kill.

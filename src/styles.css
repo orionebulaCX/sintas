@@ -288,3 +288,30 @@ label.check.done span { color: var(--muted); text-decoration: line-through; }
 .walknum { font: 600 64px/1 'Fredoka', sans-serif; text-align: center; margin: 18px 0 4px; font-variant-numeric: tabular-nums; }
 .kawan-hero { display: flex; justify-content: center; margin: 6px 0; }
 .mini-kawan { display: flex; align-items: center; gap: 14px; margin: 16px 0 6px; text-decoration: none; }
+
+/* ---- Real photos & Nature section ---- */
+.photo { margin: 4px 0 14px; border-radius: 18px; overflow: hidden; background: var(--surface-2); }
+.photo img { display: block; width: 100%; height: auto; max-height: 58vh; object-fit: cover; }
+.photo figcaption { padding: 6px 12px 8px; font-size: 12px; line-height: 1.35; }
+.photo figcaption a { color: var(--muted); text-decoration: none; }
+.thumb { width: 52px; height: 52px; border-radius: 12px; object-fit: cover; background: var(--surface-2); flex: none; }
+.thumb.ph { display: grid; place-items: center; color: var(--muted); }
+.thumb.ph svg { width: 24px; height: 24px; }
+.row.with-thumb { grid-template-columns: 5px 52px 1fr auto; }
+.row.place { grid-template-columns: 52px 1fr auto; }
+.nowrap { white-space: nowrap; }
+.sub { font-size: 17px; margin: 18px 0 8px; }
+.hscroll { display: flex; gap: 10px; overflow-x: auto; padding: 2px 2px 10px; scroll-snap-type: x proximity; }
+.hcard { flex: 0 0 132px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: var(--text); font-size: 14px; line-height: 1.25; }
+.hcard .thumb { width: 132px; height: 92px; border-radius: 14px; }
+.card.warn { border-left: 4px solid var(--deadly, #D3304B); }
+.card.protected { border-left: 4px solid var(--brand, #6457E8); }
+.card.link { display: block; text-decoration: none; color: var(--text); margin-bottom: 10px; }
+.chip.static { cursor: default; }
+.chips.scroll { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; scrollbar-width: none; }
+.chips.scroll::-webkit-scrollbar { display: none; }
+.chips.scroll .chip { flex: none; }
+.seg { overflow-x: auto; scrollbar-width: none; }
+.seg::-webkit-scrollbar { display: none; }
+.seg button { white-space: nowrap; flex: 1 0 auto; }
+.seg button { padding-left: 12px; padding-right: 12px; font-size: 15px; }
