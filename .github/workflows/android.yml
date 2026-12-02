@@ -29,6 +29,8 @@ jobs:
       - uses: android-actions/setup-android@v3
         with:
           packages: 'platform-tools platforms;android-36 build-tools;35.0.0'
+      # Caches downloaded Gradle dependencies between runs.
+      - uses: gradle/actions/setup-gradle@v4
 
       - run: npm ci
       - run: echo "SINTAS_VERSION_NAME=$(node -p "require('./package.json').version")" >> $GITHUB_ENV
@@ -38,7 +40,14 @@ jobs:
 
       - name: Debug APK (installable, for testing / sideloading)
         working-directory: android
-        run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon
+        run: |
+          chmod +x gradlew
+          # Retry: a dependency host can still rate-limit a run now and then.
+          for i in 1 2 3; do
+            ./gradlew assembleDebug --no-daemon --init-script "$GITHUB_WORKSPACE/.github/gradle-mirror.gradle" && break
+            if [ "$i" = 3 ]; then exit 1; fi
+            echo "Gradle attempt $i failed; retrying in 45s"; sleep 45
+          done
 
       - name: Release APK + AAB (only when signing secrets exist)
         if: ${{ env.HAS_KEYSTORE == 'true' }}
@@ -50,7 +59,7 @@ jobs:
         run: |
           echo "${{ secrets.SINTAS_KEYSTORE_BASE64 }}" | base64 -d > $RUNNER_TEMP/sintas.jks
           export SINTAS_KEYSTORE_PATH=$RUNNER_TEMP/sintas.jks
-          ./gradlew assembleRelease bundleRelease --no-daemon
+          ./gradlew assembleRelease bundleRelease --no-daemon --init-script "$GITHUB_WORKSPACE/.github/gradle-mirror.gradle"
 
       - uses: actions/upload-artifact@v4
         with:

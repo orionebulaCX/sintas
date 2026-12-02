@@ -1,0 +1,17 @@
+// CI-only Gradle init script.
+// Maven Central often answers shared GitHub runners with HTTP 429 (Too Many
+// Requests). Google hosts a full mirror of Maven Central, so look there first.
+// Repositories added here come before the ones declared in each build.gradle,
+// including the buildscript blocks of Capacitor plugin modules.
+def centralMirror = 'https://maven-central.storage-download.googleapis.com/maven2/'
+
+allprojects {
+    buildscript {
+        repositories {
+            maven { url centralMirror }
+        }
+    }
+    repositories {
+        maven { url centralMirror }
+    }
+}
