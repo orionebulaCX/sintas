@@ -1,0 +1,1746 @@
+[
+ {
+  "id": "sus-scrofa",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Sus scrofa, S. barbatus, S. celebensis",
+  "names": {
+   "id": "Babi hutan",
+   "en": "Wild boar",
+   "alt": [
+    "Babi berjenggot",
+    "Babi sulawesi"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "NT",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary",
+   "savanna"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Edible only thoroughly cooked (trichinella, tapeworm). Not halal. Boars, especially sows with young, charge when cornered.",
+   "id": "Dapat dimakan hanya bila dimasak sangat matang (trikinella, cacing pita). Tidak halal. Babi hutan, terutama induk beranak, menyeruduk bila terpojok."
+  },
+  "identify": {
+   "en": "Bristly dark pig with tusks; rooted-up soil and wallows show it is near.",
+   "id": "Babi gelap berbulu kasar bertaring; tanah bekas galian dan kubangan menandakan keberadaannya."
+  },
+  "hazards": [
+   "parasites_raw",
+   "zoonosis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Wild boar"
+ },
+ {
+  "id": "babyrousa-spp",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Babyrousa spp.",
+  "names": {
+   "id": "Babirusa",
+   "en": "Babirusa"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL",
+   "MAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "freshwater_swamp"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Endemic pig-deer of Sulawesi and Buru.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Babi-rusa endemik Sulawesi dan Buru."
+  },
+  "identify": {
+   "en": "Nearly hairless grey pig; males have upper tusks growing up through the snout.",
+   "id": "Babi abu-abu hampir tak berbulu; jantan bertaring atas yang menembus moncong."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true
+ },
+ {
+  "id": "rusa-deer",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Rusa timorensis, R. unicolor, Axis kuhlii",
+  "names": {
+   "id": "Rusa",
+   "en": "Sambar & Javan deer"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "NT",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "savanna",
+   "secondary"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Most native deer are protected; hunting only under official permits.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Sebagian besar rusa asli dilindungi; perburuan hanya dengan izin resmi."
+  },
+  "identify": {
+   "en": "Brown deer; stags with 3-tined antlers; barks loudly when alarmed.",
+   "id": "Rusa coklat; jantan bertanduk bercabang 3; menyalak keras saat terkejut."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Rusa timorensis"
+ },
+ {
+  "id": "tragulus-spp",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Tragulus kanchil, T. javanicus, T. napu",
+  "names": {
+   "id": "Kancil / pelanduk",
+   "en": "Mouse-deer"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Tiny shy forest ungulate of folk tales.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Hewan berkuku kecil pemalu dari dongeng."
+  },
+  "identify": {
+   "en": "Rabbit-sized, deer-shaped; thin legs; white throat stripes.",
+   "id": "Sebesar kelinci, berbentuk rusa; kaki ramping; garis putih di leher."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Lesser mouse-deer"
+ },
+ {
+  "id": "manis-javanica",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Manis javanica",
+  "names": {
+   "id": "Trenggiling",
+   "en": "Sunda pangolin"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Most trafficked mammal in the world; can carry coronaviruses — do not handle.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Mamalia paling banyak diperdagangkan di dunia; dapat membawa virus korona — jangan dipegang."
+  },
+  "identify": {
+   "en": "Scaly anteater that rolls into a ball.",
+   "id": "Pemakan semut bersisik yang menggulung seperti bola."
+  },
+  "hazards": [
+   "zoonosis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true
+ },
+ {
+  "id": "hystrix-spp",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Hystrix spp.",
+  "names": {
+   "id": "Landak",
+   "en": "Porcupine"
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary",
+   "karst"
+  ],
+  "parts": {
+   "meat": "caution",
+   "quills": "caution"
+  },
+  "summary": {
+   "en": "Eaten in some areas, but several porcupines are protected — check local rules. Quills cause deep wounds; cook meat well.",
+   "id": "Dimakan di beberapa daerah, tetapi beberapa landak dilindungi — periksa aturan setempat. Duri menyebabkan luka dalam; masak daging hingga matang."
+  },
+  "identify": {
+   "en": "Large rodent with black-and-white quills; burrows in banks and caves.",
+   "id": "Hewan pengerat besar berduri hitam-putih; liang di tebing dan gua."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Malayan porcupine"
+ },
+ {
+  "id": "paradoxurus-hermaphroditus",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Paradoxurus hermaphroditus",
+  "names": {
+   "id": "Musang luak",
+   "en": "Common palm civet"
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "caution",
+   "bite": "caution"
+  },
+  "summary": {
+   "en": "Not protected and sometimes eaten, but can carry rabies and parasites. Avoid bites; cook any meat thoroughly.",
+   "id": "Tidak dilindungi dan kadang dimakan, tetapi bisa membawa rabies dan parasit. Hindari gigitan; masak daging hingga matang."
+  },
+  "identify": {
+   "en": "Cat-sized, grey-brown with dark spots and a mask; climbs roofs at night.",
+   "id": "Sebesar kucing, abu-abu coklat berbintik gelap dan bertopeng; memanjat atap di malam hari."
+  },
+  "hazards": [
+   "rabies",
+   "parasites_raw"
+  ],
+  "lookalikes": [
+   "rabid-animals"
+  ],
+  "sources": [
+   "rabies-who"
+  ]
+ },
+ {
+  "id": "arctictis-binturong",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Arctictis binturong",
+  "names": {
+   "id": "Binturong",
+   "en": "Binturong"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Bearcat; smells like popcorn.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Musang besar beraroma berondong jagung."
+  },
+  "identify": {
+   "en": "Shaggy black coat, prehensile tail, tufted ears.",
+   "id": "Bulu hitam lebat, ekor pemegang, telinga berjumbai."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true
+ },
+ {
+  "id": "helarctos-malayanus",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Helarctos malayanus",
+  "names": {
+   "id": "Beruang madu",
+   "en": "Sun bear"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Small but dangerous when surprised, especially a mother with cubs. Make noise while walking; back away slowly.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Kecil tetapi berbahaya bila terkejut, terutama induk beranak. Bersuara saat berjalan; mundur perlahan."
+  },
+  "identify": {
+   "en": "Black bear with a yellow crescent on the chest; long claws; claw marks on trees.",
+   "id": "Beruang hitam dengan bulan sabit kuning di dada; cakar panjang; bekas cakaran di pohon."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true
+ },
+ {
+  "id": "panthera-tigris-sondaica",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Panthera tigris sondaica",
+  "names": {
+   "id": "Harimau sumatra",
+   "en": "Sumatran tiger"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "peat_swamp"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Attacks people rarely. If seen: do not run, face it, look big, back away slowly; travel in groups.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Jarang menyerang manusia. Bila melihatnya: jangan lari, hadapi, buat diri tampak besar, mundur perlahan; berjalan berkelompok."
+  },
+  "identify": {
+   "en": "Orange with dense black stripes; large paw prints 10–15 cm wide.",
+   "id": "Jingga bergaris hitam rapat; jejak kaki besar lebar 10–15 cm."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Sumatran tiger"
+ },
+ {
+  "id": "panthera-pardus-melas",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Panthera pardus melas",
+  "names": {
+   "id": "Macan tutul jawa",
+   "en": "Javan leopard"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Java's last big cat; shy of people.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Kucing besar terakhir di Jawa; menghindari manusia."
+  },
+  "identify": {
+   "en": "Spotted or all-black (macan kumbang) leopard.",
+   "id": "Macan berbintik atau hitam legam (macan kumbang)."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Javan leopard"
+ },
+ {
+  "id": "elephas-maximus",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Elephas maximus sumatranus / borneensis",
+  "names": {
+   "id": "Gajah",
+   "en": "Asian elephant"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary",
+   "peat_swamp"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Kills more people in Indonesia than any other wild mammal. Keep 100 m away, never stand downhill; if charged, run zig-zag or climb.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Menewaskan lebih banyak orang di Indonesia daripada mamalia liar lain. Jaga jarak 100 m, jangan berdiri di bawah lereng; bila diseruduk, lari zig-zag atau memanjat."
+  },
+  "identify": {
+   "en": "Unmistakable; fresh dung, broken trees and huge round footprints.",
+   "id": "Tak mungkin salah; kotoran segar, pohon patah, dan jejak bulat raksasa."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Sumatran elephant"
+ },
+ {
+  "id": "rhinoceros-indonesia",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Rhinoceros sondaicus, Dicerorhinus sumatrensis",
+  "names": {
+   "id": "Badak",
+   "en": "Javan & Sumatran rhino"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Fewer than 150 animals left in total — any sighting matters; report it to the park.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Total tersisa kurang dari 150 ekor — setiap penampakan penting; laporkan ke taman nasional."
+  },
+  "identify": {
+   "en": "Grey armoured skin; 1 horn (Javan) or 2 horns and reddish hair (Sumatran).",
+   "id": "Kulit abu-abu seperti zirah; 1 cula (Jawa) atau 2 cula dan rambut kemerahan (Sumatra)."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Javan rhinoceros"
+ },
+ {
+  "id": "tapirus-indicus",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Tapirus indicus",
+  "names": {
+   "id": "Tapir",
+   "en": "Malayan tapir"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "freshwater_swamp"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Gentle, nocturnal, swims well.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Jinak, aktif malam, pandai berenang."
+  },
+  "identify": {
+   "en": "Black front and back with a white saddle; short trunk.",
+   "id": "Hitam di depan dan belakang dengan pelana putih; belalai pendek."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Malayan tapir"
+ },
+ {
+  "id": "bubalus-anoa",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Bubalus depressicornis, B. quarlesi",
+  "names": {
+   "id": "Anoa",
+   "en": "Anoa"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Small forest buffalo, known to charge people — give way.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Kerbau hutan kecil, dikenal menyeruduk orang — beri jalan."
+  },
+  "identify": {
+   "en": "Dark dwarf buffalo with straight backward horns.",
+   "id": "Kerbau kerdil gelap bertanduk lurus ke belakang."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Anoa"
+ },
+ {
+  "id": "bos-javanicus",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Bos javanicus",
+  "names": {
+   "id": "Banteng",
+   "en": "Banteng"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "savanna",
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Wild cattle of Baluran, Alas Purwo and Ujung Kulon.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Sapi liar di Baluran, Alas Purwo, dan Ujung Kulon."
+  },
+  "identify": {
+   "en": "Bulls black, cows reddish; both with white stockings and white rump.",
+   "id": "Jantan hitam, betina kemerahan; keduanya berkaki dan berpantat putih."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true
+ },
+ {
+  "id": "pongo-spp",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Pongo abelii, P. tapanuliensis, P. pygmaeus",
+  "names": {
+   "id": "Orangutan",
+   "en": "Orangutan"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "peat_swamp"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Great ape; can bite hard and shares human diseases — keep 10 m away and never feed.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Kera besar; dapat menggigit keras dan tertular penyakit manusia — jaga jarak 10 m dan jangan memberi makan."
+  },
+  "identify": {
+   "en": "Long reddish hair; nests of bent branches high in trees.",
+   "id": "Rambut panjang kemerahan; sarang dari dahan yang ditekuk di pohon tinggi."
+  },
+  "hazards": [
+   "zoonosis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Orangutan"
+ },
+ {
+  "id": "gibbons",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Hylobates spp., Symphalangus syndactylus",
+  "names": {
+   "id": "Owa / siamang",
+   "en": "Gibbons & siamang"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Their loud morning songs carry for kilometres.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Nyanyian pagi mereka terdengar hingga berkilo-kilometer."
+  },
+  "identify": {
+   "en": "Tailless apes swinging arm-over-arm; siamang black with a throat sac.",
+   "id": "Kera tak berekor yang berayun dengan lengan; siamang hitam dengan kantong leher."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Gibbon"
+ },
+ {
+  "id": "nasalis-larvatus",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Nasalis larvatus",
+  "names": {
+   "id": "Bekantan",
+   "en": "Proboscis monkey"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "KAL"
+  ],
+  "habitats": [
+   "mangrove",
+   "peat_swamp",
+   "river_lake"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Borneo's long-nosed monkey of river and mangrove edges.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Monyet berhidung panjang Kalimantan di tepi sungai dan mangrove."
+  },
+  "identify": {
+   "en": "Orange-brown with a large drooping nose (males).",
+   "id": "Coklat jingga dengan hidung besar menjuntai (jantan)."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Proboscis monkey"
+ },
+ {
+  "id": "macaca-fascicularis",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Macaca fascicularis",
+  "names": {
+   "id": "Monyet ekor panjang",
+   "en": "Long-tailed macaque"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "NT"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "mangrove",
+   "coast",
+   "secondary"
+  ],
+  "parts": {
+   "bite": "toxic",
+   "meat": "caution"
+  },
+  "summary": {
+   "en": "Bold monkey that steals food and bites. Bites can transmit rabies and herpes B virus — wash 15 min and get care. Do not feed or eat.",
+   "id": "Monyet berani yang mencuri makanan dan menggigit. Gigitannya dapat menularkan rabies dan virus herpes B — cuci 15 menit dan cari pertolongan. Jangan diberi makan atau dimakan."
+  },
+  "identify": {
+   "en": "Grey-brown monkey with a tail as long as its body; troops near tourist sites.",
+   "id": "Monyet abu-abu coklat dengan ekor sepanjang tubuh; berkelompok di sekitar tempat wisata."
+  },
+  "hazards": [
+   "rabies",
+   "zoonosis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "rabies-who"
+  ]
+ },
+ {
+  "id": "macaca-nigra",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Macaca nigra (and other Sulawesi macaques)",
+  "names": {
+   "id": "Yaki",
+   "en": "Crested black macaque"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Hunted for bushmeat in North Sulawesi; critically endangered.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Diburu untuk daging di Sulawesi Utara; kritis terancam punah."
+  },
+  "identify": {
+   "en": "All-black monkey with a crest and almost no tail.",
+   "id": "Monyet serba hitam berjambul dan hampir tak berekor."
+  },
+  "hazards": [
+   "zoonosis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Celebes crested macaque"
+ },
+ {
+  "id": "lutung",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Trachypithecus auratus, T. cristatus",
+  "names": {
+   "id": "Lutung",
+   "en": "Langurs"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "SUM",
+   "KAL",
+   "NT"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Leaf-eating monkeys.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Monyet pemakan daun."
+  },
+  "identify": {
+   "en": "Slender black or silvery monkey with long tail; orange babies.",
+   "id": "Monyet ramping hitam atau keperakan berekor panjang; anak berwarna jingga."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Javan lutung"
+ },
+ {
+  "id": "tarsius-spp",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Tarsius spp.",
+  "names": {
+   "id": "Tarsius",
+   "en": "Tarsier"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Tiny night primate with enormous eyes.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Primata malam mungil bermata sangat besar."
+  },
+  "identify": {
+   "en": "Palm-sized, huge eyes, long thin tail; clings to stems.",
+   "id": "Sebesar telapak, mata besar, ekor panjang tipis; mencengkeram batang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Tarsier"
+ },
+ {
+  "id": "nycticebus-spp",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Nycticebus spp.",
+  "names": {
+   "id": "Kukang",
+   "en": "Slow loris"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "bite": "toxic"
+  },
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. The only venomous primate — its bite can cause severe allergic shock. Never handle or keep as a pet.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Satu-satunya primata berbisa — gigitannya dapat menyebabkan syok alergi berat. Jangan dipegang atau dipelihara."
+  },
+  "identify": {
+   "en": "Round-faced, big-eyed, slow-moving; dark eye rings.",
+   "id": "Berwajah bulat, bermata besar, bergerak lambat; lingkar mata gelap."
+  },
+  "hazards": [
+   "insect_sting_anaphylaxis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Slow loris"
+ },
+ {
+  "id": "callosciurus-spp",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Callosciurus spp. and tree squirrels",
+  "names": {
+   "id": "Bajing / tupai",
+   "en": "Tree squirrels"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Common tree squirrels are not protected and are edible well cooked. Giant squirrels (jelarang) are protected — leave them.",
+   "id": "Bajing pohon umum tidak dilindungi dan dapat dimakan bila dimasak matang. Jelarang (bajing raksasa) dilindungi — biarkan."
+  },
+  "identify": {
+   "en": "Small bushy-tailed rodents running on trunks; giant squirrels are cat-sized and dark.",
+   "id": "Hewan pengerat kecil berekor lebat berlari di batang; jelarang sebesar kucing dan gelap."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Plantain squirrel"
+ },
+ {
+  "id": "cuscus",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Phalanger, Spilocuscus, Ailurops spp.",
+  "names": {
+   "id": "Kuskus",
+   "en": "Cuscus"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Slow tree marsupials, widely hunted in the east.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Hewan berkantung lambat di pohon, banyak diburu di timur."
+  },
+  "identify": {
+   "en": "Woolly, round-eared, prehensile bare-tipped tail; often spotted.",
+   "id": "Berbulu wol, telinga bulat, ekor pemegang berujung gundul; sering berbintik."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Common spotted cuscus"
+ },
+ {
+  "id": "dendrolagus-spp",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Dendrolagus spp.",
+  "names": {
+   "id": "Kanguru pohon",
+   "en": "Tree kangaroos"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "PAP"
+  ],
+  "habitats": [
+   "montane_forest",
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Papua highland marsupials.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Hewan berkantung dataran tinggi Papua."
+  },
+  "identify": {
+   "en": "Bear-like kangaroo living in trees; long thick tail.",
+   "id": "Kanguru mirip beruang yang hidup di pohon; ekor panjang tebal."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Tree-kangaroo"
+ },
+ {
+  "id": "wallaby",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Notamacropus agilis, Dorcopsis spp.",
+  "names": {
+   "id": "Walabi",
+   "en": "Wallabies"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "PAP"
+  ],
+  "habitats": [
+   "savanna",
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Hop across Wasur's savanna.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Melompat di sabana Wasur."
+  },
+  "identify": {
+   "en": "Small kangaroo; sandy-brown; hops on hind legs.",
+   "id": "Kanguru kecil coklat pasir; melompat dengan kaki belakang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Agile wallaby"
+ },
+ {
+  "id": "zaglossus",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Zaglossus spp.",
+  "names": {
+   "id": "Landak semut moncong panjang",
+   "en": "Long-beaked echidna"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "PAP"
+  ],
+  "habitats": [
+   "montane_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Egg-laying mammal of Papua's mountains.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Mamalia bertelur di pegunungan Papua."
+  },
+  "identify": {
+   "en": "Spiny, long down-curved snout, digs for worms.",
+   "id": "Berduri, moncong panjang melengkung, menggali cacing."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Western long-beaked echidna"
+ },
+ {
+  "id": "galeopterus-variegatus",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Galeopterus variegatus",
+  "names": {
+   "id": "Kubung",
+   "en": "Sunda colugo"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Glides between trees on skin flaps.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Melayang antarpohon dengan selaput kulit."
+  },
+  "identify": {
+   "en": "Mottled grey glider clinging flat to trunks.",
+   "id": "Hewan peluncur abu-abu belang yang menempel datar di batang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true
+ },
+ {
+  "id": "dugong-dugon",
+  "kingdom": "animal",
+  "group": "marine",
+  "sci": "Dugong dugon",
+  "names": {
+   "id": "Duyung",
+   "en": "Dugong"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "NT",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "reef_sea",
+   "coast"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Sea cow of seagrass beds.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Sapi laut di padang lamun."
+  },
+  "identify": {
+   "en": "Grey marine mammal with a whale-like tail; grazes seagrass.",
+   "id": "Mamalia laut abu-abu berekor seperti paus; makan lamun."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true
+ },
+ {
+  "id": "gallus-spp",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Gallus gallus, G. varius",
+  "names": {
+   "id": "Ayam hutan",
+   "en": "Junglefowl"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "NT"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest",
+   "savanna"
+  ],
+  "parts": {
+   "meat": "edible",
+   "eggs": "edible"
+  },
+  "summary": {
+   "en": "Wild ancestors of chickens; meat and eggs edible cooked. Green junglefowl of Java and Nusa Tenggara crow from scrub at dawn.",
+   "id": "Leluhur ayam peliharaan; daging dan telur dapat dimakan setelah dimasak. Ayam hutan hijau di Jawa dan Nusa Tenggara berkokok dari semak saat subuh."
+  },
+  "identify": {
+   "en": "Slim chicken; red or green males with long tails; females brown.",
+   "id": "Ayam ramping; jantan merah atau hijau berekor panjang; betina coklat."
+  },
+  "hazards": [
+   "zoonosis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Green junglefowl"
+ },
+ {
+  "id": "columbidae-forest",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Treron, Ducula, Ptilinopus spp.",
+  "names": {
+   "id": "Punai / pergam",
+   "en": "Fruit pigeons"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Fruit pigeons gather at fruiting figs; edible cooked. A few island species are protected.",
+   "id": "Punai berkumpul di pohon ara berbuah; dapat dimakan setelah dimasak. Beberapa jenis pulau dilindungi."
+  },
+  "identify": {
+   "en": "Plump green or grey pigeons calling softly in fruiting trees.",
+   "id": "Merpati gemuk hijau atau abu-abu bersuara lembut di pohon berbuah."
+  },
+  "hazards": [
+   "zoonosis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Pink-necked green pigeon"
+ },
+ {
+  "id": "dendrocygna-spp",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Dendrocygna spp.",
+  "names": {
+   "id": "Belibis",
+   "en": "Whistling ducks"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "freshwater_swamp",
+   "river_lake",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "edible",
+   "eggs": "edible"
+  },
+  "summary": {
+   "en": "Wetland ducks; edible cooked.",
+   "id": "Itik rawa; dapat dimakan setelah dimasak."
+  },
+  "identify": {
+   "en": "Brown long-necked ducks whistling in flight.",
+   "id": "Itik coklat berleher panjang yang bersiul saat terbang."
+  },
+  "hazards": [
+   "zoonosis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Lesser whistling duck"
+ },
+ {
+  "id": "hornbills",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Bucerotidae (Buceros, Rhinoplax, Rhyticeros…)",
+  "names": {
+   "id": "Rangkong / enggang",
+   "en": "Hornbills"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "PAP"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. The helmeted hornbill is poached for its casque. Its call is like loud laughter.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Rangkong gading diburu untuk balungnya. Suaranya seperti tawa keras."
+  },
+  "identify": {
+   "en": "Large black-and-white birds with a huge bill topped by a casque; loud wingbeats.",
+   "id": "Burung besar hitam-putih berparuh besar dengan tanduk; kepakan sayap keras."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Rhinoceros hornbill"
+ },
+ {
+  "id": "paradisaeidae",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Paradisaeidae",
+  "names": {
+   "id": "Cendrawasih",
+   "en": "Birds-of-paradise"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "PAP",
+   "MAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Symbol of Papua; display trees are traditional sites.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Lambang Papua; pohon tempat menari adalah situs adat."
+  },
+  "identify": {
+   "en": "Males with spectacular plumes; females plain brown.",
+   "id": "Jantan berbulu hias spektakuler; betina coklat polos."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Greater bird-of-paradise"
+ },
+ {
+  "id": "macrocephalon-maleo",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Macrocephalon maleo",
+  "names": {
+   "id": "Maleo",
+   "en": "Maleo"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL"
+  ],
+  "habitats": [
+   "coast",
+   "lowland_forest",
+   "volcanic"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Buries its eggs in volcanic or sun-heated sand; egg collecting is illegal.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Menimbun telurnya di pasir panas vulkanik atau matahari; mengambil telurnya ilegal."
+  },
+  "identify": {
+   "en": "Black-and-pink ground bird with a black helmet knob.",
+   "id": "Burung tanah hitam-merah muda dengan jambul hitam seperti helm."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true
+ },
+ {
+  "id": "casuarius-spp",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Casuarius casuarius, C. unappendiculatus",
+  "names": {
+   "id": "Kasuari",
+   "en": "Cassowary"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "PAP",
+   "MAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. One of the most dangerous birds: a kick can disembowel. Never approach or corner; back away behind a tree.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Salah satu burung paling berbahaya: tendangannya dapat merobek perut. Jangan mendekat atau memojokkan; mundur ke balik pohon."
+  },
+  "identify": {
+   "en": "Huge flightless black bird with a blue head and a casque.",
+   "id": "Burung raksasa hitam tak bisa terbang berkepala biru dan bertanduk."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Southern cassowary"
+ },
+ {
+  "id": "raptors",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Accipitridae (Nisaetus bartelsi…)",
+  "names": {
+   "id": "Elang",
+   "en": "Eagles & hawks"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. All eagles and hawks are protected; the Javan hawk-eagle is the national bird.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Semua elang dilindungi; elang jawa adalah burung nasional."
+  },
+  "identify": {
+   "en": "Hooked bill, broad wings, soaring over forest.",
+   "id": "Paruh bengkok, sayap lebar, melayang di atas hutan."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Javan hawk-eagle"
+ },
+ {
+  "id": "pavo-muticus",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Pavo muticus",
+  "names": {
+   "id": "Merak hijau",
+   "en": "Green peafowl"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW"
+  ],
+  "habitats": [
+   "savanna",
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Survives in Baluran, Alas Purwo and Ujung Kulon.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Bertahan di Baluran, Alas Purwo, dan Ujung Kulon."
+  },
+  "identify": {
+   "en": "Shimmering green peacock with an upright crest.",
+   "id": "Merak hijau berkilau dengan jambul tegak."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Green peafowl"
+ },
+ {
+  "id": "cacatua-spp",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Cacatua spp.",
+  "names": {
+   "id": "Kakatua",
+   "en": "Cockatoos"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL",
+   "NT",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "savanna"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Heavily trapped for the pet trade.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Banyak ditangkap untuk perdagangan satwa peliharaan."
+  },
+  "identify": {
+   "en": "White or pink parrots with a crest.",
+   "id": "Burung paruh bengkok putih atau merah muda berjambul."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Yellow-crested cockatoo"
+ },
+ {
+  "id": "aerodramus-fuciphagus",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Aerodramus fuciphagus",
+  "names": {
+   "id": "Walet",
+   "en": "Edible-nest swiftlet"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "karst",
+   "coast"
+  ],
+  "parts": {
+   "nest": "edible"
+  },
+  "summary": {
+   "en": "Nests of hardened saliva are valuable food, harvested under licence from caves and swiftlet houses. Cave harvesting is dangerous — falls are common.",
+   "id": "Sarang dari air liur yang mengeras adalah pangan bernilai, dipanen dengan izin dari gua dan rumah walet. Memanen di gua berbahaya — sering terjadi jatuh."
+  },
+  "identify": {
+   "en": "Small dark swifts streaming in and out of caves at dusk; white cup nests on rock.",
+   "id": "Burung kecil gelap keluar-masuk gua saat senja; sarang putih berbentuk mangkuk di batu."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Edible-nest swiftlet"
+ }
+]

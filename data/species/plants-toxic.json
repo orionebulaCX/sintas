@@ -45,6 +45,10 @@
   "sources": [
    "cerbera",
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "coast",
+   "mangrove"
   ]
  },
  {
@@ -83,6 +87,9 @@
   "sources": [
    "hk-toxicplant",
    "inchem"
+  ],
+  "habitats": [
+   "secondary"
   ]
  },
  {
@@ -122,6 +129,9 @@
   "sources": [
    "hk-toxicplant",
    "inchem"
+  ],
+  "habitats": [
+   "secondary"
   ]
  },
  {
@@ -164,6 +174,10 @@
   "sources": [
    "hk-toxicplant",
    "inchem"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -207,6 +221,9 @@
   "sources": [
    "inchem",
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "secondary"
   ]
  },
  {
@@ -252,6 +269,9 @@
   "sources": [
    "jatropha",
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "secondary"
   ]
  },
  {
@@ -292,6 +312,10 @@
   ],
   "sources": [
    "inchem"
+  ],
+  "habitats": [
+   "secondary",
+   "savanna"
   ]
  },
  {
@@ -332,6 +356,10 @@
   ],
   "sources": [
    "inchem"
+  ],
+  "habitats": [
+   "montane_forest",
+   "secondary"
   ]
  },
  {
@@ -374,6 +402,10 @@
   "sources": [
    "inchem",
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -418,6 +450,9 @@
   "sources": [
    "alocasia",
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "secondary"
   ]
  },
  {
@@ -457,6 +492,9 @@
   ],
   "sources": [
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "secondary"
   ]
  },
  {
@@ -496,6 +534,9 @@
   ],
   "sources": [
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "secondary"
   ]
  },
  {
@@ -535,6 +576,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "mangrove",
+   "coast"
   ]
  },
  {
@@ -575,6 +620,10 @@
   ],
   "sources": [
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "savanna",
+   "secondary"
   ]
  },
  {
@@ -616,6 +665,10 @@
   "lookalikes": [],
   "sources": [
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "savanna",
+   "coast"
   ]
  },
  {
@@ -656,6 +709,9 @@
   "lookalikes": [],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "lowland_forest"
   ]
  },
  {
@@ -695,6 +751,10 @@
   "lookalikes": [],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -738,6 +798,10 @@
   "sources": [
    "cycas",
    "purdue-famine"
+  ],
+  "habitats": [
+   "coast",
+   "secondary"
   ]
  },
  {
@@ -782,6 +846,10 @@
   "sources": [
    "prosea",
    "purdue-famine"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -820,6 +888,14 @@
   "lookalikes": [],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "river_lake"
+  ],
+  "islands": [
+   "SUM",
+   "KAL"
   ]
  },
  {
@@ -862,6 +938,9 @@
   "lookalikes": [],
   "sources": [
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "secondary"
   ]
  },
  {
@@ -900,6 +979,9 @@
   "lookalikes": [],
   "sources": [
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "secondary"
   ]
  },
  {
@@ -937,6 +1019,10 @@
   "lookalikes": [],
   "sources": [
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -979,6 +1065,10 @@
   "sources": [
    "hk-toxicplant",
    "inchem"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -1017,6 +1107,9 @@
   "lookalikes": [],
   "sources": [
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "coast"
   ]
  },
  {
@@ -1055,6 +1148,10 @@
   "lookalikes": [],
   "sources": [
    "hk-toxicplant"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  }
 ]

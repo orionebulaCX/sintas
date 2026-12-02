@@ -39,6 +39,10 @@
   ],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -76,6 +80,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -114,6 +122,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -159,6 +171,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -196,6 +212,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -240,6 +260,10 @@
   "sources": [
    "purdue-famine",
    "general"
+  ],
+  "habitats": [
+   "savanna",
+   "secondary"
   ]
  },
  {
@@ -278,6 +302,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -316,6 +344,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -349,6 +381,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -385,6 +421,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -422,6 +462,10 @@
   "lookalikes": [],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -461,6 +505,14 @@
   "lookalikes": [],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "montane_forest",
+   "lowland_forest"
+  ],
+  "islands": [
+   "PAP",
+   "MAL"
   ]
  },
  {
@@ -497,6 +549,15 @@
   ],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "islands": [
+   "MAL",
+   "PAP",
+   "SUL"
   ]
  },
  {
@@ -535,6 +596,9 @@
   ],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "coast"
   ]
  },
  {
@@ -581,6 +645,10 @@
   ],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -619,6 +687,10 @@
   ],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -663,6 +735,10 @@
   ],
   "sources": [
    "djenkol"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -709,6 +785,10 @@
   "lookalikes": [],
   "sources": [
    "keluak"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -747,6 +827,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "savanna",
+   "secondary"
   ]
  },
  {
@@ -788,6 +872,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -825,6 +913,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -863,6 +955,10 @@
   "lookalikes": [],
   "sources": [
    "fm21-76"
+  ],
+  "habitats": [
+   "montane_forest",
+   "secondary"
   ]
  },
  {
@@ -900,6 +996,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -938,6 +1038,10 @@
   "lookalikes": [],
   "sources": [
    "purdue-famine"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -975,6 +1079,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -1017,6 +1125,10 @@
   ],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -1061,6 +1173,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  }
 ]

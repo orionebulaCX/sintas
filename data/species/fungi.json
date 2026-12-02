@@ -38,6 +38,10 @@
   "sources": [
    "jamur-ipb",
    "general"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -75,6 +79,10 @@
   "lookalikes": [],
   "sources": [
    "jamur-ipb"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -114,6 +122,10 @@
   "sources": [
    "jamur-ipb",
    "msd-mushroom"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -156,6 +168,11 @@
   ],
   "sources": [
    "jamur-ipb"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest",
+   "savanna"
   ]
  },
  {
@@ -192,6 +209,10 @@
   "lookalikes": [],
   "sources": [
    "jamur-ipb"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -273,6 +294,10 @@
   "sources": [
    "msd-mushroom",
    "jamur-ipb"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -311,6 +336,10 @@
   "sources": [
    "msd-mushroom",
    "jamur-ipb"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -352,6 +381,10 @@
   ],
   "sources": [
    "jamur-ipb"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -387,6 +420,10 @@
   "lookalikes": [],
   "sources": [
    "jamur-ipb"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -424,6 +461,10 @@
   ],
   "sources": [
    "jamur-ipb"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -459,6 +500,10 @@
   "lookalikes": [],
   "sources": [
    "jamur-ipb"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -496,6 +541,10 @@
   "lookalikes": [],
   "sources": [
    "jamur-ipb"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  }
 ]

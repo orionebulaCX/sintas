@@ -42,6 +42,10 @@
   "sources": [
    "prosea",
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -86,6 +90,11 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp",
+   "secondary"
   ]
  },
  {
@@ -129,6 +138,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "river_lake",
+   "secondary"
   ]
  },
  {
@@ -176,6 +189,10 @@
   "sources": [
    "general",
    "prosea"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -216,6 +233,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -261,6 +282,10 @@
   "sources": [
    "fm21-76",
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -304,6 +329,10 @@
   "sources": [
    "fm21-76",
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -347,6 +376,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -387,6 +420,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -431,6 +468,10 @@
   "lookalikes": [],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -475,6 +516,11 @@
   "sources": [
    "general",
    "fm21-76"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest",
+   "montane_forest"
   ]
  },
  {
@@ -517,6 +563,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -558,6 +608,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -599,6 +653,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -645,6 +703,10 @@
   ],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -687,6 +749,10 @@
   "lookalikes": [],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -732,6 +798,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -777,6 +847,10 @@
   ],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -820,6 +894,10 @@
   ],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -865,6 +943,10 @@
   "lookalikes": [],
   "sources": [
    "fm21-76"
+  ],
+  "habitats": [
+   "freshwater_swamp",
+   "river_lake"
   ]
  },
  {
@@ -909,6 +991,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp"
   ]
  },
  {
@@ -953,6 +1039,10 @@
   "lookalikes": [],
   "sources": [
    "fm21-76"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp"
   ]
  },
  {
@@ -997,6 +1087,10 @@
   "sources": [
    "fm21-76",
    "general"
+  ],
+  "habitats": [
+   "reef_sea",
+   "coast"
   ]
  }
 ]

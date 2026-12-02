@@ -1,0 +1,1664 @@
+[
+ {
+  "id": "ophiophagus-hannah",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Ophiophagus hannah",
+  "names": {
+   "id": "King kobra",
+   "en": "King cobra"
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary",
+   "river_lake"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "World's longest venomous snake (up to 5 m). Rarely aggressive unless guarding a nest; a bite can kill within hours. Snakebite: keep still, immobilise the limb, remove rings, no cutting, sucking or tourniquet — get to hospital for antivenom.",
+   "id": "Ular berbisa terpanjang di dunia (hingga 5 m). Jarang agresif kecuali menjaga sarang; gigitannya dapat membunuh dalam hitungan jam. Gigitan ular: tetap tenang, imobilisasi anggota tubuh, lepas cincin, jangan disayat, diisap, atau diikat — segera ke rumah sakit untuk antibisa."
+  },
+  "identify": {
+   "en": "Olive-brown, very long; raises a narrow hood high off the ground; growls.",
+   "id": "Coklat zaitun, sangat panjang; menegakkan tudung sempit tinggi dari tanah; mendesis seperti menggeram."
+  },
+  "hazards": [
+   "snake_neurotoxic"
+  ],
+  "lookalikes": [
+   "naja-sputatrix",
+   "malayopython-reticulatus"
+  ],
+  "sources": [
+   "who-snakebite"
+  ]
+ },
+ {
+  "id": "daboia-siamensis",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Daboia siamensis",
+  "names": {
+   "id": "Ular bandotan puspo",
+   "en": "Russell's viper"
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "NT"
+  ],
+  "habitats": [
+   "savanna",
+   "secondary"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Bites cause bleeding, kidney failure and shock; lives in dry grass and fields in East Java and Nusa Tenggara. Snakebite: keep still, immobilise the limb, remove rings, no cutting, sucking or tourniquet — get to hospital for antivenom.",
+   "id": "Gigitannya menyebabkan perdarahan, gagal ginjal, dan syok; hidup di rumput kering dan ladang di Jawa Timur dan Nusa Tenggara. Gigitan ular: tetap tenang, imobilisasi anggota tubuh, lepas cincin, jangan disayat, diisap, atau diikat — segera ke rumah sakit untuk antibisa."
+  },
+  "identify": {
+   "en": "Thick brown snake with 3 rows of dark-ringed oval spots; hisses loudly.",
+   "id": "Ular coklat gemuk dengan 3 baris bercak lonjong bercincin gelap; mendesis keras."
+  },
+  "hazards": [
+   "snake_hemotoxic"
+  ],
+  "lookalikes": [
+   "malayopython-reticulatus"
+  ],
+  "sources": [
+   "who-snakebite"
+  ]
+ },
+ {
+  "id": "calliophis-bivirgatus",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Calliophis bivirgatus",
+  "names": {
+   "id": "Ular cabe",
+   "en": "Blue coral snake"
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Shy, leaf-litter snake whose venom causes sudden painful spasms; no specific antivenom. Snakebite: keep still, immobilise the limb, remove rings, no cutting, sucking or tourniquet — get to hospital for antivenom.",
+   "id": "Ular serasah pemalu yang bisanya menyebabkan kejang otot nyeri mendadak; tidak ada antibisa khusus. Gigitan ular: tetap tenang, imobilisasi anggota tubuh, lepas cincin, jangan disayat, diisap, atau diikat — segera ke rumah sakit untuk antibisa."
+  },
+  "identify": {
+   "en": "Slender dark-blue body with bright red head and tail.",
+   "id": "Tubuh ramping biru gelap dengan kepala dan ekor merah menyala."
+  },
+  "hazards": [
+   "snake_neurotoxic"
+  ],
+  "lookalikes": [
+   "bungarus-spp"
+  ],
+  "sources": [
+   "who-snakebite"
+  ],
+  "wiki": "Calliophis bivirgatus"
+ },
+ {
+  "id": "malayopython-reticulatus",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Malayopython reticulatus",
+  "names": {
+   "id": "Sanca kembang",
+   "en": "Reticulated python"
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "NT",
+   "MAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary",
+   "river_lake"
+  ],
+  "parts": {
+   "meat": "edible",
+   "bite": "caution"
+  },
+  "summary": {
+   "en": "Non-venomous constrictor; very large ones have killed adults in Sulawesi. Meat edible well cooked; bites tear and get infected.",
+   "id": "Ular pembelit tak berbisa; individu sangat besar pernah menewaskan orang dewasa di Sulawesi. Daging dapat dimakan bila dimasak matang; gigitannya merobek dan mudah infeksi."
+  },
+  "identify": {
+   "en": "Huge snake with a net-like pattern of black, gold and white; no hood.",
+   "id": "Ular raksasa bermotif jala hitam, emas, dan putih; tanpa tudung."
+  },
+  "hazards": [
+   "wildlife_attack",
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "ahaetulla-boiga",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Ahaetulla prasina, Boiga dendrophila",
+  "names": {
+   "id": "Ular pucuk / ular cincin emas",
+   "en": "Vine snake & mangrove snake"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary",
+   "mangrove"
+  ],
+  "parts": {
+   "bite": "caution"
+  },
+  "summary": {
+   "en": "Rear-fanged snakes with mild venom; bites cause local swelling. Treat as a snakebite if unsure of the species.",
+   "id": "Ular bertaring belakang dengan bisa ringan; gigitannya menimbulkan bengkak setempat. Tangani sebagai gigitan ular bila ragu jenisnya."
+  },
+  "identify": {
+   "en": "Ular pucuk: bright green, whip-thin, pointed snout. Cincin emas: black with yellow rings.",
+   "id": "Ular pucuk: hijau terang, ramping seperti cambuk, moncong runcing. Cincin emas: hitam bercincin kuning."
+  },
+  "hazards": [
+   "snake_hemotoxic"
+  ],
+  "lookalikes": [
+   "trimeresurus-spp",
+   "bungarus-spp"
+  ],
+  "sources": [
+   "who-snakebite"
+  ],
+  "wiki": "Ahaetulla prasina"
+ },
+ {
+  "id": "crocodylus-porosus",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Crocodylus porosus, C. novaeguineae",
+  "names": {
+   "id": "Buaya muara",
+   "en": "Saltwater crocodile"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "NT",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "mangrove",
+   "river_lake",
+   "freshwater_swamp",
+   "coast"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Indonesia has the most crocodile attacks in the world — mostly while bathing, washing or fishing at river edges. Stay several metres from water at dusk and night; never swim in murky estuaries.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Indonesia mencatat serangan buaya terbanyak di dunia — kebanyakan saat mandi, mencuci, atau memancing di tepi sungai. Jaga jarak beberapa meter dari air saat senja dan malam; jangan berenang di muara keruh."
+  },
+  "identify": {
+   "en": "Eyes and nostrils just above the surface; slide marks on mud banks.",
+   "id": "Mata dan lubang hidung tepat di atas permukaan air; bekas seretan di tebing lumpur."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Saltwater crocodile"
+ },
+ {
+  "id": "varanus-komodoensis",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Varanus komodoensis",
+  "names": {
+   "id": "Komodo",
+   "en": "Komodo dragon"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "NT"
+  ],
+  "habitats": [
+   "savanna",
+   "coast"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Only on Komodo, Rinca, Gili Motang and western Flores. Ambushes prey; bites cause heavy bleeding and infection. Walk only with rangers; menstruating visitors should tell the rangers.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Hanya di Komodo, Rinca, Gili Motang, dan Flores barat. Menyergap mangsa; gigitannya menyebabkan perdarahan hebat dan infeksi. Berjalan hanya bersama jagawana; pengunjung yang sedang haid sebaiknya memberi tahu jagawana."
+  },
+  "identify": {
+   "en": "Giant grey-brown lizard up to 3 m; forked yellow tongue.",
+   "id": "Kadal raksasa abu-abu coklat hingga 3 m; lidah kuning bercabang."
+  },
+  "hazards": [
+   "wildlife_attack"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Komodo dragon"
+ },
+ {
+  "id": "varanus-salvator",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Varanus salvator",
+  "names": {
+   "id": "Biawak",
+   "en": "Water monitor"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "NT",
+   "MAL"
+  ],
+  "habitats": [
+   "river_lake",
+   "mangrove",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "edible",
+   "bite": "caution"
+  },
+  "summary": {
+   "en": "Not protected; eaten in many areas. Cook thoroughly (salmonella, parasites). Bites and tail lashes wound badly.",
+   "id": "Tidak dilindungi; dimakan di banyak daerah. Masak hingga matang (salmonela, parasit). Gigitan dan sabetan ekornya melukai parah."
+  },
+  "identify": {
+   "en": "Large dark lizard with yellow spots, near water; swims well.",
+   "id": "Kadal besar gelap berbintik kuning di dekat air; pandai berenang."
+  },
+  "hazards": [
+   "parasites_raw",
+   "zoonosis"
+  ],
+  "lookalikes": [
+   "varanus-komodoensis"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "eutropis-skinks",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Eutropis spp. and other skinks",
+  "names": {
+   "id": "Kadal",
+   "en": "Skinks"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Small ground lizards are edible roasted whole and gutted. Cook well — they carry salmonella.",
+   "id": "Kadal tanah kecil dapat dimakan dibakar utuh setelah dibersihkan isi perutnya. Masak matang — membawa salmonela."
+  },
+  "identify": {
+   "en": "Shiny brown lizards with smooth scales, basking on logs.",
+   "id": "Kadal coklat mengilap bersisik halus, berjemur di batang kayu."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ],
+  "wiki": "Eutropis multifasciata"
+ },
+ {
+  "id": "amyda-cartilaginea",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Amyda cartilaginea",
+  "names": {
+   "id": "Labi-labi",
+   "en": "Asiatic softshell turtle"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp"
+  ],
+  "parts": {
+   "meat": "edible",
+   "bite": "caution"
+  },
+  "summary": {
+   "en": "Eaten in many regions (harvested under quota). Long neck strikes fast and bites hard. Cook thoroughly.",
+   "id": "Dimakan di banyak daerah (dipanen dengan kuota). Leher panjangnya menyambar cepat dan menggigit keras. Masak hingga matang."
+  },
+  "identify": {
+   "en": "Flat leathery shell, snorkel nose, long neck.",
+   "id": "Tempurung pipih seperti kulit, hidung seperti snorkel, leher panjang."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "channa-striata",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Channa striata, C. micropeltes",
+  "names": {
+   "id": "Ikan gabus / toman",
+   "en": "Snakehead"
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp",
+   "peat_swamp",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Hardy swamp fish, catchable year-round; breathes air so survives in mud puddles. Always cook — raw snakehead spreads Gnathostoma worms that migrate under skin and into the brain.",
+   "id": "Ikan rawa tangguh yang bisa ditangkap sepanjang tahun; menghirup udara sehingga bertahan di kubangan lumpur. Selalu masak — gabus mentah menularkan cacing Gnathostoma yang berpindah di bawah kulit hingga otak."
+  },
+  "identify": {
+   "en": "Long cylindrical fish with a snake-like head and long fins; toman guards orange fry and can bite.",
+   "id": "Ikan panjang silindris berkepala seperti ular dan bersirip panjang; toman menjaga anaknya yang jingga dan bisa menggigit."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "clarias-batrachus",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Clarias spp.",
+  "names": {
+   "id": "Lele",
+   "en": "Walking catfish"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "edible",
+   "spines": "caution"
+  },
+  "summary": {
+   "en": "Easy catch in ditches and ponds. Pectoral spines inject a painful sting — grip behind them.",
+   "id": "Mudah ditangkap di parit dan kolam. Patil di sirip dada menyengat dan sangat nyeri — pegang di belakangnya."
+  },
+  "identify": {
+   "en": "Scaleless dark catfish with 4 pairs of whiskers and a long fin along the back.",
+   "id": "Ikan lele gelap tak bersisik dengan 4 pasang sungut dan sirip panjang di punggung."
+  },
+  "hazards": [
+   "marine_venom_heat",
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "anabas-trichopodus",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Anabas testudineus, Trichopodus spp.",
+  "names": {
+   "id": "Betok / sepat",
+   "en": "Climbing perch & gouramis"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp",
+   "peat_swamp",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Small swamp and paddy fish, easy to trap. Sharp gill covers on betok cut hands.",
+   "id": "Ikan kecil rawa dan sawah, mudah dijebak. Tutup insang betok yang tajam melukai tangan."
+  },
+  "identify": {
+   "en": "Betok: olive, spiny, can wriggle over land. Sepat: flat, with thread-like pelvic fins.",
+   "id": "Betok: hijau zaitun, berduri, bisa merayap di darat. Sepat: pipih, sirip perut seperti benang."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Climbing perch"
+ },
+ {
+  "id": "rasbora-small-fish",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Rasbora, Barbodes, Osteochilus spp.",
+  "names": {
+   "id": "Seluang / wader / nilem",
+   "en": "Small river fish"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Small schooling fish caught with nets or traps; eat whole when fried or dried — good calcium.",
+   "id": "Ikan kecil bergerombol ditangkap dengan jaring atau bubu; makan utuh digoreng atau dikeringkan — kaya kalsium."
+  },
+  "identify": {
+   "en": "Silvery minnows in clear streams.",
+   "id": "Ikan kecil keperakan di sungai jernih."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Rasbora"
+ },
+ {
+  "id": "hemibagrus-pangasius",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Hemibagrus, Mystus, Pangasius spp.",
+  "names": {
+   "id": "Baung / patin",
+   "en": "River catfishes"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW"
+  ],
+  "habitats": [
+   "river_lake"
+  ],
+  "parts": {
+   "meat": "edible",
+   "spines": "caution"
+  },
+  "summary": {
+   "en": "Big river catfishes caught on baited lines; fin spines sting.",
+   "id": "Ikan lele sungai besar ditangkap dengan pancing berumpan; duri siripnya menyengat."
+  },
+  "identify": {
+   "en": "Grey catfish with long whiskers and a forked tail.",
+   "id": "Ikan lele abu-abu bersungut panjang dan ekor bercagak."
+  },
+  "hazards": [
+   "marine_venom_heat"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Hemibagrus nemurus"
+ },
+ {
+  "id": "oreochromis-spp",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Oreochromis spp.",
+  "names": {
+   "id": "Nila / mujair",
+   "en": "Tilapia"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Introduced fish now in almost every lake, reservoir and pond; easy to catch.",
+   "id": "Ikan introduksi yang kini ada di hampir semua danau, waduk, dan kolam; mudah ditangkap."
+  },
+  "identify": {
+   "en": "Deep-bodied grey fish with spiny dorsal fin.",
+   "id": "Ikan abu-abu berbadan tinggi dengan sirip punggung berduri."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Nile tilapia"
+ },
+ {
+  "id": "anguilla-spp",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Anguilla spp.",
+  "names": {
+   "id": "Sidat",
+   "en": "Freshwater eel"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake"
+  ],
+  "parts": {
+   "meat": "edible",
+   "blood": "toxic"
+  },
+  "summary": {
+   "en": "Rich food from rivers draining to the sea. Eel blood is toxic raw (irritates eyes and cuts) — cook all eel.",
+   "id": "Pangan bergizi dari sungai yang bermuara ke laut. Darah sidat beracun saat mentah (mengiritasi mata dan luka) — masak semua sidat."
+  },
+  "identify": {
+   "en": "Long slimy fish with small pectoral fins; differs from belut by having fins.",
+   "id": "Ikan panjang berlendir bersirip dada kecil; berbeda dari belut karena bersirip."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [
+   "monopterus-albus"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "scleropages-formosus",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Scleropages formosus",
+  "names": {
+   "id": "Arwana / siluk",
+   "en": "Asian arowana"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "river_lake",
+   "peat_swamp"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Protected by law (P.106/2018): hunting, keeping or trading it is a crime. Wild arowana of Kalimantan and Sumatra blackwater rivers.",
+   "id": "Dilindungi undang-undang (P.106/2018): memburu, memelihara, atau memperdagangkannya adalah tindak pidana. Arwana liar di sungai air hitam Kalimantan dan Sumatra."
+  },
+  "identify": {
+   "en": "Long fish with large shiny scales, upturned mouth and chin barbels.",
+   "id": "Ikan panjang bersisik besar mengilap, mulut menghadap ke atas, dan sungut di dagu."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Asian arowana"
+ },
+ {
+  "id": "freshwater-puffer",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Pao, Dichotomyctere spp.",
+  "names": {
+   "id": "Buntal air tawar",
+   "en": "Freshwater pufferfish"
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW",
+   "PAP"
+  ],
+  "habitats": [
+   "river_lake",
+   "mangrove"
+  ],
+  "parts": {
+   "meat": "deadly"
+  },
+  "summary": {
+   "en": "Freshwater and estuary puffers can carry tetrodotoxin or saxitoxin like marine puffers. Never eat any puffer.",
+   "id": "Buntal air tawar dan muara dapat membawa tetrodotoksin atau saksitoksin seperti buntal laut. Jangan makan buntal apa pun."
+  },
+  "identify": {
+   "en": "Rounded fish that inflates into a ball; beak-like teeth; no scales.",
+   "id": "Ikan membulat yang menggembung seperti bola; gigi seperti paruh; tanpa sisik."
+  },
+  "hazards": [
+   "tetrodotoxin"
+  ],
+  "lookalikes": [
+   "pufferfish"
+  ],
+  "sources": [
+   "inchem"
+  ],
+  "wiki": "Dichotomyctere nigroviridis"
+ },
+ {
+  "id": "plotosus-canius",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Plotosus canius",
+  "names": {
+   "id": "Sembilang",
+   "en": "Estuary eel-tail catfish"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "mangrove",
+   "coast",
+   "river_lake"
+  ],
+  "parts": {
+   "meat": "edible",
+   "spines": "toxic"
+  },
+  "summary": {
+   "en": "Good eating, but spines on the back and pectoral fins inject a venom that can cause hours of severe pain. Soak stings in hot water.",
+   "id": "Enak dimakan, tetapi duri di punggung dan sirip dadanya menyuntikkan bisa yang menyebabkan nyeri hebat berjam-jam. Rendam sengatan dalam air panas."
+  },
+  "identify": {
+   "en": "Dark eel-shaped catfish with whiskers in muddy estuaries.",
+   "id": "Ikan lele gelap berbentuk sidat bersungut di muara berlumpur."
+  },
+  "hazards": [
+   "marine_venom_heat"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Plotosus canius"
+ },
+ {
+  "id": "pterygoplichthys",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Pterygoplichthys spp.",
+  "names": {
+   "id": "Ikan sapu-sapu",
+   "en": "Suckermouth catfish"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake"
+  ],
+  "parts": {
+   "meat": "caution"
+  },
+  "summary": {
+   "en": "Invasive armoured catfish of polluted city rivers; edible only from clean water because it accumulates heavy metals.",
+   "id": "Ikan berzirah invasif di sungai kota yang tercemar; hanya layak dimakan dari air bersih karena menimbun logam berat."
+  },
+  "identify": {
+   "en": "Armoured, spotted, sucker mouth underneath; sail-like dorsal fin.",
+   "id": "Berzirah, berbintik, mulut pengisap di bawah; sirip punggung seperti layar."
+  },
+  "hazards": [
+   "heavy_metal"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Pterygoplichthys pardalis"
+ },
+ {
+  "id": "periophthalmus",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Periophthalmus, Boleophthalmus spp.",
+  "names": {
+   "id": "Ikan glodok",
+   "en": "Mudskipper"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "mangrove",
+   "coast"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Mangrove fish that walks on mud; edible cooked.",
+   "id": "Ikan mangrove yang berjalan di lumpur; dapat dimakan setelah dimasak."
+  },
+  "identify": {
+   "en": "Bulging eyes on top of the head, hops on mud with fins.",
+   "id": "Mata menonjol di atas kepala, melompat di lumpur dengan siripnya."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Mudskipper"
+ },
+ {
+  "id": "freshwater-crabs",
+  "kingdom": "animal",
+  "group": "crustacean",
+  "sci": "Parathelphusa and other potamids",
+  "names": {
+   "id": "Ketam / yuyu sungai",
+   "en": "Freshwater crabs"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Edible only thoroughly cooked — raw or pickled crabs transmit lung flukes (paragonimiasis).",
+   "id": "Dapat dimakan hanya bila dimasak matang — kepiting mentah atau acar menularkan cacing paru (paragonimiasis)."
+  },
+  "identify": {
+   "en": "Small brown crabs under stones in streams and rice fields.",
+   "id": "Kepiting kecil coklat di bawah batu sungai dan sawah."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Parathelphusa"
+ },
+ {
+  "id": "birgus-latro",
+  "kingdom": "animal",
+  "group": "crustacean",
+  "sci": "Birgus latro",
+  "names": {
+   "id": "Ketam kenari",
+   "en": "Coconut crab"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL",
+   "MAL",
+   "PAP",
+   "NT"
+  ],
+  "habitats": [
+   "coast"
+  ],
+  "parts": {
+   "meat": "toxic",
+   "claws": "caution"
+  },
+  "summary": {
+   "en": "Protected in Indonesia. Meat can be poisonous when the crab has eaten toxic plants such as bintaro (Cerbera); claws crush fingers.",
+   "id": "Dilindungi di Indonesia. Dagingnya dapat beracun bila kepiting memakan tumbuhan beracun seperti bintaro (Cerbera); capitnya meremukkan jari."
+  },
+  "identify": {
+   "en": "Huge blue-to-orange land hermit crab climbing palms at night.",
+   "id": "Kelomang darat raksasa biru hingga jingga yang memanjat kelapa di malam hari."
+  },
+  "hazards": [
+   "cardiac_glycoside"
+  ],
+  "lookalikes": [
+   "mud-crabs-shrimp"
+  ],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Coconut crab"
+ },
+ {
+  "id": "filopaludina-javanica",
+  "kingdom": "animal",
+  "group": "mollusc",
+  "sci": "Filopaludina javanica, Pila ampullacea",
+  "names": {
+   "id": "Tutut / keong sawah",
+   "en": "Rice-field snails"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Native paddy snails; edible boiled at least 10 minutes. Raw or undercooked snails spread rat lungworm and flukes.",
+   "id": "Keong sawah asli; dapat dimakan setelah direbus minimal 10 menit. Keong mentah atau setengah matang menularkan cacing paru tikus dan cacing pipih."
+  },
+  "identify": {
+   "en": "Dark cone-shaped (tutut) or round green-brown (keong) snails in paddies.",
+   "id": "Keong gelap berbentuk kerucut (tutut) atau bulat hijau coklat (keong) di sawah."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [
+   "pomacea-spp"
+  ],
+  "sources": [
+   "cdc-ratlungworm"
+  ],
+  "wiki": "Filopaludina javanica"
+ },
+ {
+  "id": "oncomelania-lindoensis",
+  "kingdom": "animal",
+  "group": "mollusc",
+  "sci": "Oncomelania hupensis lindoensis",
+  "names": {
+   "id": "Keong schisto",
+   "en": "Schistosome snail"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL"
+  ],
+  "habitats": [
+   "freshwater_swamp",
+   "river_lake",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "toxic"
+  },
+  "summary": {
+   "en": "Tiny snail that releases schistosome larvae into water in the Lindu, Napu and Bada valleys of Central Sulawesi. The danger is the water, not eating the snail.",
+   "id": "Keong kecil yang melepaskan larva schistosoma ke air di Lembah Lindu, Napu, dan Bada, Sulawesi Tengah. Bahayanya adalah airnya, bukan memakan keongnya."
+  },
+  "identify": {
+   "en": "Rice-grain-sized dark cone snail on wet mud and grass at water edges.",
+   "id": "Keong kerucut gelap sebesar butir beras di lumpur basah dan rumput di tepi air."
+  },
+  "hazards": [
+   "schistosomiasis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "who-schisto"
+  ],
+  "wiki": "Oncomelania hupensis"
+ },
+ {
+  "id": "mangrove-shellfish",
+  "kingdom": "animal",
+  "group": "mollusc",
+  "sci": "Geloina expansa, Telescopium telescopium",
+  "names": {
+   "id": "Kerang bakau / siput bakau",
+   "en": "Mangrove clams & snails"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "mangrove",
+   "coast"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Abundant food in mangrove mud; boil until shells open (clams) or 10+ min (snails). Avoid during red-tide warnings.",
+   "id": "Pangan melimpah di lumpur mangrove; rebus hingga cangkang terbuka (kerang) atau 10+ menit (siput). Hindari saat peringatan pasang merah."
+  },
+  "identify": {
+   "en": "Thick dark clams buried in mud; tall cone snails on the surface.",
+   "id": "Kerang tebal gelap terbenam di lumpur; siput kerucut tinggi di permukaan."
+  },
+  "hazards": [
+   "shellfish_paralytic",
+   "parasites_raw"
+  ],
+  "lookalikes": [
+   "cone-snails"
+  ],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Telescopium telescopium"
+ },
+ {
+  "id": "apis-dorsata",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Apis dorsata",
+  "names": {
+   "id": "Lebah hutan",
+   "en": "Giant honey bee"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary",
+   "peat_swamp"
+  ],
+  "parts": {
+   "honey": "edible",
+   "brood": "edible",
+   "sting": "toxic"
+  },
+  "summary": {
+   "en": "Wild honey and bee brood are excellent energy food, traditionally harvested at night with smoke. Colonies attack in huge numbers — dozens of stings can kill.",
+   "id": "Madu hutan dan larva lebah adalah pangan berenergi tinggi, dipanen secara tradisional di malam hari dengan asap. Koloni menyerang dalam jumlah besar — puluhan sengatan dapat membunuh."
+  },
+  "identify": {
+   "en": "Huge open combs hanging under branches of tall sialang trees, covered in bees.",
+   "id": "Sarang terbuka besar menggantung di bawah dahan pohon sialang tinggi, tertutup lebah."
+  },
+  "hazards": [
+   "insect_sting_anaphylaxis"
+  ],
+  "lookalikes": [
+   "vespa-affinis"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "tetragonula-spp",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Tetragonula, Heterotrigona spp.",
+  "names": {
+   "id": "Kelulut / klanceng",
+   "en": "Stingless bees"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "honey": "edible"
+  },
+  "summary": {
+   "en": "Stingless bees nest in hollow trunks behind a resin tube; their tangy honey pots are safe to collect — they only bite.",
+   "id": "Lebah tanpa sengat bersarang di batang berongga dengan corong getah; kantong madunya yang asam aman diambil — mereka hanya menggigit."
+  },
+  "identify": {
+   "en": "Tiny black bees around a waxy or resin funnel entrance in a tree.",
+   "id": "Lebah kecil hitam di sekitar pintu corong lilin atau getah di pohon."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Tetragonula"
+ },
+ {
+  "id": "cicadas",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Cicadidae",
+  "names": {
+   "id": "Tonggeret",
+   "en": "Cicadas"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "body": "edible"
+  },
+  "summary": {
+   "en": "Caught at night with sticky sap or light; roasted or fried — a traditional snack in Java and Sulawesi.",
+   "id": "Ditangkap malam hari dengan getah lengket atau cahaya; dibakar atau digoreng — camilan tradisional di Jawa dan Sulawesi."
+  },
+  "identify": {
+   "en": "Loud singing insect on trunks; clear wings, broad head.",
+   "id": "Serangga bersuara nyaring di batang; sayap bening, kepala lebar."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general",
+   "fm21-76"
+  ],
+  "wiki": "Cicada"
+ },
+ {
+  "id": "dragonfly-larvae",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Odonata",
+  "names": {
+   "id": "Capung",
+   "en": "Dragonflies"
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "secondary"
+  ],
+  "parts": {
+   "body": "edible"
+  },
+  "summary": {
+   "en": "Adults caught with sticky sticks in Bali and fried; larvae from ponds are edible cooked.",
+   "id": "Capung dewasa ditangkap dengan lidi bergetah di Bali lalu digoreng; larva dari kolam dapat dimakan setelah dimasak."
+  },
+  "identify": {
+   "en": "Long-bodied insects with 4 clear wings near water.",
+   "id": "Serangga bertubuh panjang bersayap 4 bening di dekat air."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Dragonfly"
+ },
+ {
+  "id": "oryctes-larvae",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Oryctes rhinoceros larvae",
+  "names": {
+   "id": "Uret kelapa",
+   "en": "Rhinoceros beetle grubs"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary",
+   "coast"
+  ],
+  "parts": {
+   "body": "edible"
+  },
+  "summary": {
+   "en": "Fat white grubs in rotting coconut and palm logs; gut and cook well.",
+   "id": "Ulat putih gemuk di batang kelapa dan palem lapuk; buang isi perut dan masak matang."
+  },
+  "identify": {
+   "en": "C-shaped white grub with a brown head, larger than a thumb.",
+   "id": "Ulat putih melengkung seperti huruf C berkepala coklat, lebih besar dari ibu jari."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "sago-grubs"
+  ],
+  "sources": [
+   "fm21-76"
+  ],
+  "wiki": "Oryctes rhinoceros"
+ },
+ {
+  "id": "solenopsis-geminata",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Solenopsis geminata",
+  "names": {
+   "id": "Semut api",
+   "en": "Tropical fire ant"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary",
+   "savanna"
+  ],
+  "parts": {
+   "sting": "toxic"
+  },
+  "summary": {
+   "en": "Swarms and stings repeatedly, leaving itchy pustules; some people react with anaphylaxis. Check before sitting or sleeping on the ground.",
+   "id": "Mengerubungi dan menyengat berkali-kali, meninggalkan bintil bernanah gatal; sebagian orang mengalami anafilaksis. Periksa sebelum duduk atau tidur di tanah."
+  },
+  "identify": {
+   "en": "Reddish-brown ants of varied sizes; loose dirt mounds in open ground.",
+   "id": "Semut coklat kemerahan berbagai ukuran; gundukan tanah gembur di tanah terbuka."
+  },
+  "hazards": [
+   "insect_sting_anaphylaxis"
+  ],
+  "lookalikes": [
+   "weaver-ant-brood"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "paederus-beetles",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Paederus spp.",
+  "names": {
+   "id": "Tomcat / semut semai",
+   "en": "Rove beetles"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
+  ],
+  "parts": {
+   "body": "toxic"
+  },
+  "summary": {
+   "en": "Crushing it on skin releases pederin, which causes burning blisters a day later. Brush it off — never slap. Outbreaks near rice fields.",
+   "id": "Menghancurkannya di kulit melepaskan pederin yang menyebabkan lepuh perih sehari kemudian. Tiup atau kibaskan — jangan ditepuk. Sering mewabah dekat sawah."
+  },
+  "identify": {
+   "en": "Small ant-like beetle, orange body with black head and wing tips; drawn to lights.",
+   "id": "Kumbang kecil mirip semut, tubuh jingga dengan kepala dan ujung sayap hitam; tertarik cahaya."
+  },
+  "hazards": [
+   "contact_dermatitis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Paederus"
+ },
+ {
+  "id": "tarantulas",
+  "kingdom": "animal",
+  "group": "arthropod",
+  "sci": "Selenocosmia, Phlogiellus spp.",
+  "names": {
+   "id": "Laba-laba tarantula",
+   "en": "Tarantulas"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "meat": "edible",
+   "bite": "caution"
+  },
+  "summary": {
+   "en": "Big burrowing spiders with painful but not deadly bites. Edible roasted after singeing off the hairs.",
+   "id": "Laba-laba besar penggali liang dengan gigitan nyeri tetapi tidak mematikan. Dapat dimakan dibakar setelah bulunya dibakar habis."
+  },
+  "identify": {
+   "en": "Hairy brown spider with a leg span up to 15 cm; silk-lined burrows.",
+   "id": "Laba-laba coklat berbulu dengan rentang kaki hingga 15 cm; liang berlapis sutra."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Selenocosmia"
+ },
+ {
+  "id": "ticks-chiggers",
+  "kingdom": "animal",
+  "group": "arthropod",
+  "sci": "Ixodidae, Trombiculidae",
+  "names": {
+   "id": "Caplak & tungau",
+   "en": "Ticks & chiggers"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "savanna",
+   "secondary"
+  ],
+  "parts": {
+   "bite": "toxic"
+  },
+  "summary": {
+   "en": "Carry scrub typhus and spotted fevers. Check your body each evening; pull ticks straight out with fine tweezers.",
+   "id": "Membawa tifus semak dan demam berbintik. Periksa tubuh setiap sore; cabut caplak lurus dengan pinset halus."
+  },
+  "identify": {
+   "en": "Ticks: flat, 8-legged, swell after feeding. Chiggers: tiny red mites in grass.",
+   "id": "Caplak: pipih, berkaki 8, membengkak setelah mengisap. Tungau: tungau merah sangat kecil di rumput."
+  },
+  "hazards": [
+   "vector_borne"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Tick"
+ },
+ {
+  "id": "mosquitoes",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Anopheles, Aedes spp.",
+  "names": {
+   "id": "Nyamuk",
+   "en": "Mosquitoes"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "freshwater_swamp",
+   "secondary"
+  ],
+  "parts": {
+   "bite": "toxic"
+  },
+  "summary": {
+   "en": "Anopheles spread malaria (high in Papua, Maluku and NTT); Aedes spread dengue in towns. Nets, long sleeves and repellent at dusk and dawn.",
+   "id": "Anopheles menularkan malaria (tinggi di Papua, Maluku, dan NTT); Aedes menularkan DBD di kota. Kelambu, lengan panjang, dan losion anti nyamuk saat senja dan subuh."
+  },
+  "identify": {
+   "en": "Anopheles rests tilted head-down; Aedes is black with white stripes and bites by day.",
+   "id": "Anopheles hinggap miring dengan kepala ke bawah; Aedes hitam bergaris putih dan menggigit siang hari."
+  },
+  "hazards": [
+   "vector_borne"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Anopheles"
+ },
+ {
+  "id": "millipedes",
+  "kingdom": "animal",
+  "group": "arthropod",
+  "sci": "Diplopoda",
+  "names": {
+   "id": "Kaki seribu",
+   "en": "Millipedes"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "body": "toxic"
+  },
+  "summary": {
+   "en": "Not food. Defensive fluid stains and burns skin and can injure eyes.",
+   "id": "Bukan makanan. Cairan pertahanannya menodai dan membakar kulit serta dapat melukai mata."
+  },
+  "identify": {
+   "en": "Many-legged rounded body that curls into a spiral; slow-moving.",
+   "id": "Tubuh bulat berkaki sangat banyak yang menggulung spiral; bergerak lambat."
+  },
+  "hazards": [
+   "contact_dermatitis"
+  ],
+  "lookalikes": [
+   "scorpions-centipedes"
+  ],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Millipede"
+ },
+ {
+  "id": "leeches",
+  "kingdom": "animal",
+  "group": "worm",
+  "sci": "Haemadipsa, Hirudinaria spp.",
+  "names": {
+   "id": "Pacet & lintah",
+   "en": "Leeches"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "river_lake",
+   "freshwater_swamp"
+  ],
+  "parts": {
+   "bite": "caution"
+  },
+  "summary": {
+   "en": "Harmless but bleed a lot. Slide a fingernail under the sucker to remove — do not pull. Salt, tobacco or soap make them drop. Wash bites to avoid infection.",
+   "id": "Tidak berbahaya tetapi berdarah banyak. Selipkan kuku di bawah pengisapnya untuk melepas — jangan ditarik. Garam, tembakau, atau sabun membuatnya lepas. Cuci bekas gigitan agar tidak infeksi."
+  },
+  "identify": {
+   "en": "Land leeches looping on leaves after rain; dark water leeches in ponds.",
+   "id": "Pacet darat melompat-lompat di daun setelah hujan; lintah air gelap di kolam."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Haemadipsa"
+ },
+ {
+  "id": "earthworms",
+  "kingdom": "animal",
+  "group": "worm",
+  "sci": "Oligochaeta",
+  "names": {
+   "id": "Cacing tanah",
+   "en": "Earthworms"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
+  ],
+  "parts": {
+   "body": "edible"
+  },
+  "summary": {
+   "en": "Survival protein listed in military manuals: soak in clean water to purge, then cook thoroughly.",
+   "id": "Protein darurat dalam buku panduan militer: rendam di air bersih agar kotorannya keluar, lalu masak hingga matang."
+  },
+  "identify": {
+   "en": "Dig in moist soil after rain.",
+   "id": "Gali di tanah lembap setelah hujan."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ],
+  "wiki": "Earthworm"
+ }
+]

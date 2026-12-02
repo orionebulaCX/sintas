@@ -77,6 +77,10 @@
   "lookalikes": [],
   "sources": [
    "fm21-76"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -113,6 +117,10 @@
   "lookalikes": [],
   "sources": [
    "fm21-76"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -389,6 +397,10 @@
   ],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -430,6 +442,9 @@
   ],
   "sources": [
    "inchem"
+  ],
+  "habitats": [
+   "secondary"
   ]
  },
  {
@@ -616,6 +631,9 @@
   "lookalikes": [],
   "sources": [
    "inchem"
+  ],
+  "habitats": [
+   "secondary"
   ]
  },
  {
@@ -759,6 +777,9 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "coast"
   ]
  }
 ]

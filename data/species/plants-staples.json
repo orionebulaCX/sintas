@@ -46,6 +46,10 @@
    "anu-konzo",
    "fm21-76",
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -98,6 +102,10 @@
    "pmc-gadung",
    "bioresources-gadung",
    "purdue-famine"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -146,6 +154,10 @@
   "sources": [
    "prosea",
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -190,6 +202,10 @@
   "sources": [
    "prosea",
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -239,6 +255,10 @@
   "sources": [
    "prosea",
    "purdue-famine"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -291,6 +311,10 @@
   "sources": [
    "prosea",
    "alocasia"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
   ]
  },
  {
@@ -337,6 +361,10 @@
   ],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -384,6 +412,10 @@
   "sources": [
    "prosea",
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -428,6 +460,10 @@
   ],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -471,6 +507,10 @@
   "sources": [
    "general",
    "fm21-76"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -512,6 +552,10 @@
   "lookalikes": [],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -553,6 +597,10 @@
   "lookalikes": [],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -596,6 +644,10 @@
   "sources": [
    "purdue-famine",
    "prosea"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -640,6 +692,10 @@
   "sources": [
    "prosea",
    "general"
+  ],
+  "habitats": [
+   "freshwater_swamp",
+   "peat_swamp"
   ]
  },
  {
@@ -687,6 +743,10 @@
   "sources": [
    "prosea",
    "general"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
   ]
  },
  {
@@ -733,6 +793,10 @@
   "sources": [
    "prosea",
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -776,6 +840,9 @@
   ],
   "sources": [
    "prosea"
+  ],
+  "habitats": [
+   "mangrove"
   ]
  },
  {
@@ -822,6 +889,10 @@
   "sources": [
    "prosea",
    "general"
+  ],
+  "habitats": [
+   "savanna",
+   "coast"
   ]
  },
  {
@@ -866,6 +937,10 @@
   "sources": [
    "fm21-76",
    "general"
+  ],
+  "habitats": [
+   "coast",
+   "secondary"
   ]
  },
  {
@@ -911,6 +986,10 @@
   "sources": [
    "fm21-76",
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -952,6 +1031,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  },
  {
@@ -994,6 +1077,10 @@
   "lookalikes": [],
   "sources": [
    "general"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
   ]
  }
 ]
