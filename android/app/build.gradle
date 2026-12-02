@@ -24,6 +24,15 @@ android {
         }
     }
     signingConfigs {
+        // Shared debug key (committed on purpose): every CI build gets the same
+        // signature, so a newer test APK installs over the old one and keeps
+        // the user's notes and game progress. Play Store builds use 'release'.
+        debug {
+            storeFile = file("sintas-debug.keystore")
+            storePassword = "android"
+            keyAlias = "androiddebugkey"
+            keyPassword = "android"
+        }
         release {
             // Provided by CI secrets (see .github/workflows/android.yml). Unsigned locally if absent.
             if (envKeystore) {
@@ -35,6 +44,9 @@ android {
         }
     }
     buildTypes {
+        debug {
+            signingConfig = signingConfigs.debug
+        }
         release {
             if (envKeystore) { signingConfig = signingConfigs.release }
             minifyEnabled false

@@ -13,6 +13,8 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write   # lets the last step publish the APK as a release
     env:
       VITE_UPDATE_URL: ${{ inputs.update_url || vars.SINTAS_UPDATE_URL }}
       VITE_FEED_PROXY: ${{ vars.SINTAS_FEED_PROXY }}
@@ -67,3 +69,21 @@ jobs:
           path: |
             android/app/build/outputs/apk/**/*.apk
             android/app/build/outputs/bundle/**/*.aab
+
+      # A stable phone-friendly link (no zip):
+      # https://github.com/<owner>/sintas/releases/latest/download/sintas.apk
+      - name: Publish APK to the "android-latest" release
+        if: ${{ github.ref == 'refs/heads/main' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android/app/build/outputs/apk/debug/app-debug.apk sintas.apk
+          gh release delete android-latest --yes --cleanup-tag || true
+          gh release create android-latest sintas.apk \
+            --target "$GITHUB_SHA" --latest \
+            --title "Sintas ${SINTAS_VERSION_NAME} (build ${SINTAS_VERSION_CODE})" \
+            --notes "Android test build from ${GITHUB_SHA::7}.
+
+          Install: download sintas.apk on your phone, open it, and allow your browser to install unknown apps when Android asks. Newer builds install over this one and keep your notes and Kawan progress.
+
+          Pasang: unduh sintas.apk di HP, buka, lalu izinkan browser memasang aplikasi dari sumber tak dikenal saat diminta. Versi berikutnya bisa dipasang di atasnya tanpa menghapus catatan dan progres Kawan."

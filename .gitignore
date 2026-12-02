@@ -11,3 +11,5 @@ android/.gradle/
 android/local.properties
 *.jks
 *.keystore
+# Shared debug key so test builds update in place (not the release key).
+!android/app/sintas-debug.keystore
