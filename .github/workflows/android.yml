@@ -24,7 +24,11 @@ jobs:
         with: { node-version: 22, cache: npm }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 21 }
+      # The action's default package list still asks for the removed 'tools'
+      # package, so name the SDK packages Capacitor 8 needs explicitly.
       - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools platforms;android-36 build-tools;35.0.0'
 
       - run: npm ci
       - run: echo "SINTAS_VERSION_NAME=$(node -p "require('./package.json').version")" >> $GITHUB_ENV
