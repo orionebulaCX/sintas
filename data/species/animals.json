@@ -1,0 +1,1568 @@
+[
+ {
+  "id": "grasshoppers",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Acrididae (e.g. Valanga nigricornis)",
+  "names": {
+   "id": "Belalang",
+   "en": "Grasshoppers / locusts",
+   "alt": [
+    "Walang",
+    "Belalang kayu"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "body": "edible"
+  },
+  "summary": {
+   "en": "High-protein famine food (belalang goreng in Gunungkidul). Avoid brightly coloured or foul-smelling species.",
+   "id": "Pangan paceklik tinggi protein (belalang goreng Gunungkidul). Hindari jenis berwarna mencolok atau berbau busuk."
+  },
+  "identify": {
+   "en": "Green/brown jumping insects; easiest to catch in the cool early morning.",
+   "id": "Serangga pelompat hijau/cokelat; paling mudah ditangkap pagi hari saat masih dingin."
+  },
+  "prepare": {
+   "en": "Remove wings, legs (spiny) and head; always cook (roast, fry, boil). People allergic to shrimp may react.",
+   "id": "Buang sayap, kaki (berduri), dan kepala; selalu dimasak (bakar, goreng, rebus). Penderita alergi udang bisa bereaksi."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76",
+   "general"
+  ]
+ },
+ {
+  "id": "termite-alates",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Macrotermes, Odontotermes spp. (alates)",
+  "names": {
+   "id": "Laron",
+   "en": "Winged termites",
+   "alt": [
+    "Rayap bersayap",
+    "Siraru"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "body": "edible"
+  },
+  "summary": {
+   "en": "Swarm to lights at the start of the rainy season; fatty and nutritious.",
+   "id": "Berkerumun ke lampu di awal musim hujan; berlemak dan bergizi."
+  },
+  "identify": {
+   "en": "Soft-bodied insects with long equal wings that drop off easily.",
+   "id": "Serangga bertubuh lunak dengan sayap panjang sama besar yang mudah lepas."
+  },
+  "prepare": {
+   "en": "Trap under a lamp over a basin of water; remove wings; dry-roast or fry.",
+   "id": "Jebak dengan lampu di atas baskom air; buang sayap; sangrai atau goreng."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "crickets",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Gryllidae",
+  "names": {
+   "id": "Jangkrik",
+   "en": "Crickets",
+   "alt": [
+    "Gangsir (besar)"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "body": "edible"
+  },
+  "summary": {
+   "en": "Common, protein-rich; dig out large gangsir from burrows.",
+   "id": "Umum dan kaya protein; gangsir besar digali dari lubangnya."
+  },
+  "identify": {
+   "en": "Dark chirping insects with long antennae and jumping legs.",
+   "id": "Serangga gelap berbunyi krik dengan antena panjang dan kaki pelompat."
+  },
+  "prepare": {
+   "en": "Remove legs/wings; cook thoroughly.",
+   "id": "Buang kaki/sayap; masak matang."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "sago-grubs",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Rhynchophorus ferrugineus / bilineatus larvae",
+  "names": {
+   "id": "Ulat sagu",
+   "en": "Sago palm weevil grubs",
+   "alt": [
+    "Koo",
+    "Ulat enau"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "body": "edible"
+  },
+  "summary": {
+   "en": "Fat-rich grubs farmed in rotting sago/palm trunks in Papua, Maluku and Kalimantan; excellent energy source.",
+   "id": "Ulat kaya lemak yang dipelihara di batang sagu/palem busuk di Papua, Maluku, dan Kalimantan; sumber energi sangat baik."
+  },
+  "identify": {
+   "en": "Plump cream-white legless grubs with brown heads inside rotting palm trunks.",
+   "id": "Ulat gemuk putih krem tanpa kaki berkepala cokelat di dalam batang palem busuk."
+  },
+  "prepare": {
+   "en": "Often eaten raw locally; roasting or frying is safer.",
+   "id": "Sering dimakan mentah oleh warga; dibakar atau digoreng lebih aman."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "teak-caterpillar-pupae",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Hyblaea puera pupae",
+  "names": {
+   "id": "Kepompong ulat jati",
+   "en": "Teak defoliator pupae",
+   "alt": [
+    "Ungker",
+    "Enthung"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID"
+  ],
+  "parts": {
+   "body": "caution"
+  },
+  "summary": {
+   "en": "Seasonal delicacy in teak forests of Java; allergic reactions (itching, swelling, breathlessness) are common, especially in first-time eaters.",
+   "id": "Makanan musiman di hutan jati Jawa; reaksi alergi (gatal, bengkak, sesak) sering terjadi, terutama yang baru pertama mencoba."
+  },
+  "identify": {
+   "en": "Brown pupae in rolled teak leaves at the start of the rainy season.",
+   "id": "Kepompong cokelat di dalam gulungan daun jati di awal musim hujan."
+  },
+  "prepare": {
+   "en": "Cook thoroughly; try a small amount first; stop and seek care if lips swell or breathing changes.",
+   "id": "Masak matang; coba sedikit dulu; hentikan dan cari pertolongan bila bibir bengkak atau napas berubah."
+  },
+  "hazards": [
+   "insect_sting_anaphylaxis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "weaver-ant-brood",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Oecophylla smaragdina brood",
+  "names": {
+   "id": "Kroto",
+   "en": "Weaver ant eggs/larvae",
+   "alt": [
+    "Semut rangrang"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "brood": "edible"
+  },
+  "summary": {
+   "en": "White larvae and pupae from leaf nests; edible cooked. Adults bite and spray formic acid.",
+   "id": "Larva dan pupa putih dari sarang daun; dimakan setelah dimasak. Semut dewasa menggigit dan menyemprot asam semut."
+  },
+  "identify": {
+   "en": "Nests of leaves stitched with silk in trees; orange-red ants.",
+   "id": "Sarang daun dijahit sutra di pohon; semut merah-oranye."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "hairy-caterpillars",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Lymantriidae, Limacodidae, etc.",
+  "names": {
+   "id": "Ulat bulu",
+   "en": "Hairy and spiny caterpillars",
+   "alt": [
+    "Ulat api",
+    "Ulat gatal"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Do not eat or touch. Hairs and spines cause painful rashes, eye injury and allergic reactions.",
+   "id": "Jangan dimakan atau disentuh. Bulu dan durinya menyebabkan ruam nyeri, cedera mata, dan alergi."
+  },
+  "identify": {
+   "en": "Caterpillars with hair tufts or stinging spines; often brightly coloured.",
+   "id": "Ulat berjumbai bulu atau berduri menyengat; sering berwarna mencolok."
+  },
+  "prepare": {
+   "en": "Remove hairs from skin with sticky tape; wash; cold compress.",
+   "id": "Angkat bulu dari kulit dengan selotip; cuci; kompres dingin."
+  },
+  "hazards": [
+   "contact_dermatitis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "achatina-fulica",
+  "kingdom": "animal",
+  "group": "mollusc",
+  "sci": "Achatina (Lissachatina) fulica",
+  "names": {
+   "id": "Bekicot",
+   "en": "Giant African land snail",
+   "alt": [
+    "Siput darat"
+   ]
+  },
+  "status": "processing",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "meat": "processing"
+  },
+  "summary": {
+   "en": "Abundant protein, but carries rat lungworm, which causes meningitis. Safe only when thoroughly cooked. Wash hands after handling.",
+   "id": "Protein melimpah, tetapi membawa cacing paru tikus penyebab meningitis. Aman hanya bila dimasak sangat matang. Cuci tangan setelah memegangnya."
+  },
+  "identify": {
+   "en": "Large brown-striped conical shell up to 20 cm; on land in gardens.",
+   "id": "Cangkang kerucut besar bergaris cokelat hingga 20 cm; di darat, kebun."
+  },
+  "prepare": {
+   "en": "Boil in shell, remove meat and gut, rub off slime with salt or ash, rinse, then boil again at least 5 minutes and cook through. Never raw or half-cooked.",
+   "id": "Rebus dengan cangkangnya, ambil dagingnya dan buang isi perut, gosok lendir dengan garam atau abu, bilas, lalu rebus lagi minimal 5 menit sampai matang. Jangan mentah atau setengah matang."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "cdc-ratlungworm"
+  ]
+ },
+ {
+  "id": "pomacea-spp",
+  "kingdom": "animal",
+  "group": "mollusc",
+  "sci": "Pomacea canaliculata",
+  "names": {
+   "id": "Keong mas",
+   "en": "Golden apple snail",
+   "alt": [
+    "Keong murbai"
+   ]
+  },
+  "status": "processing",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "meat": "processing",
+   "eggs": "toxic"
+  },
+  "summary": {
+   "en": "Rice-field pest that is edible when thoroughly cooked; also a rat lungworm carrier. The pink egg clusters are not food.",
+   "id": "Hama sawah yang dapat dimakan bila dimasak sangat matang; juga pembawa cacing paru tikus. Telur merah mudanya bukan makanan."
+  },
+  "identify": {
+   "en": "Round golden-brown freshwater snail; bright pink egg masses on stems above water.",
+   "id": "Siput air tawar bulat cokelat keemasan; telur merah muda cerah di batang tanaman di atas air."
+  },
+  "prepare": {
+   "en": "Purge in clean water, boil thoroughly, remove meat, cook again.",
+   "id": "Rendam di air bersih, rebus matang, ambil dagingnya, masak lagi."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "cdc-ratlungworm"
+  ]
+ },
+ {
+  "id": "bivalves",
+  "kingdom": "animal",
+  "group": "mollusc",
+  "sci": "Bivalvia (kerang, remis, tiram)",
+  "names": {
+   "id": "Kerang",
+   "en": "Clams, mussels, oysters",
+   "alt": [
+    "Kerang darah",
+    "Remis",
+    "Tiram",
+    "Kupang"
+   ]
+  },
+  "status": "caution",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "meat": "caution"
+  },
+  "summary": {
+   "en": "Easy protein on shores, but filter feeders concentrate red-tide toxins (paralytic, no taste or smell) and sewage germs. Do not collect during red tides, discoloured water or near drains.",
+   "id": "Protein mudah di pantai, tetapi hewan penyaring mengumpulkan racun pasang merah (melumpuhkan, tanpa rasa atau bau) dan kuman limbah. Jangan ambil saat pasang merah, air berubah warna, atau dekat saluran pembuangan."
+  },
+  "identify": {
+   "en": "Two-shelled molluscs; only collect living ones that close when tapped.",
+   "id": "Moluska bercangkang dua; ambil hanya yang hidup dan menutup bila diketuk."
+  },
+  "prepare": {
+   "en": "Boil until shells open and keep boiling 3–5 minutes; discard unopened ones. Cooking does not destroy red-tide toxins.",
+   "id": "Rebus sampai cangkang terbuka lalu lanjutkan 3–5 menit; buang yang tidak terbuka. Memasak tidak menghilangkan racun pasang merah."
+  },
+  "hazards": [
+   "shellfish_paralytic",
+   "zoonosis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76",
+   "general"
+  ]
+ },
+ {
+  "id": "cone-snails",
+  "kingdom": "animal",
+  "group": "marine",
+  "sci": "Conus spp.",
+  "names": {
+   "id": "Siput kerucut",
+   "en": "Cone snails",
+   "alt": [
+    "Keong kerucut",
+    "Siput conus"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Beautiful cone-shaped shells on reefs; a harpoon-like sting can paralyse and kill. Never pick them up or keep them in pockets.",
+   "id": "Cangkang kerucut indah di terumbu; sengatnya seperti tombak dapat melumpuhkan dan membunuh. Jangan dipungut atau disimpan di saku."
+  },
+  "identify": {
+   "en": "Cone-shaped shell with a narrow slit-like opening, often patterned like tents or marble.",
+   "id": "Cangkang bentuk kerucut dengan bukaan sempit seperti celah, sering bermotif tenda atau marmer."
+  },
+  "hazards": [
+   "marine_neurotoxic_sting"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "blue-ringed-octopus",
+  "kingdom": "animal",
+  "group": "marine",
+  "sci": "Hapalochlaena spp.",
+  "names": {
+   "id": "Gurita cincin biru",
+   "en": "Blue-ringed octopus",
+   "alt": []
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Small octopus in rock pools; painless bite with tetrodotoxin can stop breathing within minutes.",
+   "id": "Gurita kecil di kolam batu; gigitan tanpa rasa sakit berisi tetrodotoksin dapat menghentikan napas dalam menit."
+  },
+  "identify": {
+   "en": "Golf-ball-sized octopus that flashes bright blue rings when disturbed.",
+   "id": "Gurita sebesar bola golf yang menampakkan cincin biru terang saat terganggu."
+  },
+  "hazards": [
+   "marine_neurotoxic_sting",
+   "tetrodotoxin"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "freshwater-fish",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Clarias, Channa, Oreochromis, Trichogaster, etc.",
+  "names": {
+   "id": "Ikan air tawar",
+   "en": "Freshwater fish",
+   "alt": [
+    "Lele",
+    "Gabus",
+    "Nila",
+    "Sepat",
+    "Mujair"
+   ]
+  },
+  "status": "edible",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "meat": "edible",
+   "organs": "caution"
+  },
+  "summary": {
+   "en": "Freshwater fish are generally safe protein when fully cooked; raw or fermented freshwater fish can carry liver flukes and Gnathostoma.",
+   "id": "Ikan air tawar umumnya protein aman bila dimasak matang; ikan air tawar mentah atau fermentasi dapat membawa cacing hati dan Gnathostoma."
+  },
+  "identify": {
+   "en": "Any common pond, river or rice-field fish.",
+   "id": "Ikan kolam, sungai, atau sawah yang umum."
+  },
+  "prepare": {
+   "en": "Gut and cook thoroughly. Avoid fish from water polluted by mining or industry. Catfish spines can sting.",
+   "id": "Buang isi perut dan masak matang. Hindari ikan dari air tercemar tambang atau industri. Duri lele/sembilang dapat menyengat."
+  },
+  "hazards": [
+   "parasites_raw",
+   "heavy_metal"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "monopterus-albus",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Monopterus albus",
+  "names": {
+   "id": "Belut",
+   "en": "Asian swamp eel",
+   "alt": [
+    "Welut",
+    "Lindung"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "AS"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Common in rice fields; nutritious but commonly infected with Gnathostoma — must be cooked through.",
+   "id": "Umum di sawah; bergizi tetapi sering terinfeksi Gnathostoma — wajib dimasak matang."
+  },
+  "identify": {
+   "en": "Snake-like smooth eel without fins, in mud of rice fields.",
+   "id": "Mirip ular, licin, tanpa sirip, di lumpur sawah."
+  },
+  "prepare": {
+   "en": "Cook thoroughly (fry or boil); never raw.",
+   "id": "Masak matang (goreng atau rebus); jangan mentah."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "pufferfish",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Tetraodontidae",
+  "names": {
+   "id": "Ikan buntal",
+   "en": "Pufferfish",
+   "alt": [
+    "Buntal pisang",
+    "Ikan bola"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Liver, ovaries, skin and often flesh contain tetrodotoxin; no antidote. Deaths occur every year in coastal Indonesia. Freshwater puffers can also be toxic.",
+   "id": "Hati, indung telur, kulit, dan sering dagingnya mengandung tetrodotoksin; tidak ada penawar. Kematian terjadi setiap tahun di pesisir Indonesia. Buntal air tawar juga bisa beracun."
+  },
+  "identify": {
+   "en": "Inflates into a ball when caught; fused beak-like teeth; scale-less or prickly skin.",
+   "id": "Menggembung seperti bola saat ditangkap; gigi menyatu seperti paruh; kulit tanpa sisik atau berduri."
+  },
+  "hazards": [
+   "tetrodotoxin"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "ciguatera-fish",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Large reef predators: Sphyraena, Epinephelus, Lutjanus, Gymnothorax",
+  "names": {
+   "id": "Ikan karang predator besar",
+   "en": "Large reef predators (ciguatera risk)",
+   "alt": [
+    "Barakuda / alu-alu",
+    "Kerapu besar",
+    "Kakap merah besar",
+    "Belut laut (moray)"
+   ]
+  },
+  "status": "caution",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "meat": "caution",
+   "organs": "toxic"
+  },
+  "summary": {
+   "en": "Big reef predators can accumulate ciguatoxin, which cooking doesn't destroy. Prefer smaller fish; never eat moray eels or the head, liver, gut or roe of large reef fish.",
+   "id": "Predator karang besar dapat menimbun ciguatoksin yang tidak hilang dengan dimasak. Pilih ikan berukuran kecil; jangan makan belut laut (moray) atau kepala, hati, isi perut, telur ikan karang besar."
+  },
+  "identify": {
+   "en": "Large reef fish (barracuda, big groupers, big red snappers, moray eels).",
+   "id": "Ikan karang besar (barakuda, kerapu besar, kakap merah besar, belut laut)."
+  },
+  "hazards": [
+   "ciguatera"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "scombroid-fish",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Euthynnus, Thunnus, Rastrelliger, Sardinella",
+  "names": {
+   "id": "Tongkol, tuna, kembung",
+   "en": "Tuna, mackerel, sardines",
+   "alt": [
+    "Cakalang",
+    "Lemuru"
+   ]
+  },
+  "status": "caution",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "meat": "caution"
+  },
+  "summary": {
+   "en": "Excellent food when fresh. Left unchilled for hours, bacteria produce histamine — cooking does not remove it. Eat immediately or salt/dry/smoke.",
+   "id": "Makanan sangat baik bila segar. Dibiarkan tanpa es berjam-jam, bakteri menghasilkan histamin — memasak tidak menghilangkannya. Makan segera atau asinkan/keringkan/asapi."
+  },
+  "identify": {
+   "en": "Dark-fleshed oceanic fish.",
+   "id": "Ikan laut berdaging gelap."
+  },
+  "hazards": [
+   "scombroid"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "lionfish",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Pterois spp.",
+  "names": {
+   "id": "Lepu ayam",
+   "en": "Lionfish",
+   "alt": [
+    "Ikan lepu",
+    "Ikan singa"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "meat": "edible",
+   "spines": "toxic"
+  },
+  "summary": {
+   "en": "Venomous spines but edible, safe white meat once spines are cut away. (Venomous ≠ poisonous.)",
+   "id": "Duri berbisa tetapi dagingnya putih, aman dimakan setelah duri dipotong. (Berbisa ≠ beracun dimakan.)"
+  },
+  "identify": {
+   "en": "Striped red-white fish with long feathery fin spines.",
+   "id": "Ikan belang merah-putih dengan sirip berduri panjang seperti bulu."
+  },
+  "prepare": {
+   "en": "Use gloves; cut off all dorsal, pelvic and anal spines before cleaning.",
+   "id": "Pakai sarung tangan; potong semua duri punggung, perut, dan dubur sebelum dibersihkan."
+  },
+  "hazards": [
+   "marine_venom_heat"
+  ],
+  "lookalikes": [
+   "stonefish"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "stonefish",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Synanceia spp.",
+  "names": {
+   "id": "Ikan batu",
+   "en": "Stonefish",
+   "alt": [
+    "Ikan lepu batu",
+    "Ikan suanggi"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "spines": "deadly"
+  },
+  "summary": {
+   "en": "Perfectly camouflaged on reef flats; stepping on its spines causes agonising pain and can be fatal. Wear shoes on reef flats and shuffle your feet.",
+   "id": "Tersamar sempurna di rataan terumbu; menginjak durinya menyebabkan nyeri luar biasa dan bisa fatal. Pakai alas kaki di rataan karang dan seret kaki saat berjalan."
+  },
+  "identify": {
+   "en": "Lumpy, rock-like, algae-covered fish lying motionless in shallow water.",
+   "id": "Ikan berbenjol mirip batu, tertutup alga, diam di air dangkal."
+  },
+  "hazards": [
+   "marine_venom_heat"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "stingrays",
+  "kingdom": "animal",
+  "group": "fish",
+  "sci": "Dasyatidae",
+  "names": {
+   "id": "Ikan pari",
+   "en": "Stingrays",
+   "alt": [
+    "Pari"
+   ]
+  },
+  "status": "caution",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "meat": "edible",
+   "spine": "toxic"
+  },
+  "summary": {
+   "en": "Edible meat; the barbed tail spine injects venom and causes deep wounds. Shuffle feet when wading.",
+   "id": "Dagingnya dapat dimakan; duri ekor bergerigi menyuntikkan bisa dan membuat luka dalam. Seret kaki saat berjalan di air."
+  },
+  "identify": {
+   "en": "Flat diamond-shaped fish with a whip-like tail carrying a serrated spine.",
+   "id": "Ikan pipih bentuk belah ketupat dengan ekor seperti cambuk berduri bergerigi."
+  },
+  "hazards": [
+   "marine_venom_heat"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "mud-crabs-shrimp",
+  "kingdom": "animal",
+  "group": "crustacean",
+  "sci": "Scylla spp., Macrobrachium, Penaeidae",
+  "names": {
+   "id": "Kepiting bakau & udang",
+   "en": "Mud crabs & shrimp",
+   "alt": [
+    "Udang galah",
+    "Rajungan"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "meat": "edible"
+  },
+  "summary": {
+   "en": "Excellent food when cooked; freshwater crabs and shrimp can carry lung flukes and rat lungworm if raw.",
+   "id": "Makanan sangat baik bila dimasak; kepiting dan udang air tawar mentah dapat membawa cacing paru dan cacing paru tikus."
+  },
+  "identify": {
+   "en": "Common market species; mud crabs are dark green-brown with large smooth claws.",
+   "id": "Jenis pasar yang umum; kepiting bakau hijau tua kecokelatan dengan capit besar licin."
+  },
+  "prepare": {
+   "en": "Boil or steam until fully cooked. Never eat dead crabs of unknown time.",
+   "id": "Rebus atau kukus sampai matang. Jangan makan kepiting yang sudah mati tidak jelas waktunya."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [
+   "xanthid-crabs"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "xanthid-crabs",
+  "kingdom": "animal",
+  "group": "crustacean",
+  "sci": "Xanthidae (Zosimus aeneus, Atergatis floridus, etc.)",
+  "names": {
+   "id": "Kepiting karang beracun",
+   "en": "Poisonous reef crabs",
+   "alt": [
+    "Kepiting batu beracun",
+    "Kepiting kembang"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Small, often colourful reef crabs with black-tipped claws contain tetrodotoxin and saxitoxin; deaths recorded in the Indo-Pacific. Cooking does not help.",
+   "id": "Kepiting karang kecil, sering berwarna-warni dengan ujung capit hitam, mengandung tetrodotoksin dan saksitoksin; ada kematian di Indo-Pasifik. Dimasak tidak membantu."
+  },
+  "identify": {
+   "en": "Smooth, rounded, often mottled or patterned shell; heavy claws with BLACK tips; on reefs and rocky shores.",
+   "id": "Cangkang licin membulat, sering belang atau bermotif; capit tebal berujung HITAM; di terumbu dan pantai berbatu."
+  },
+  "hazards": [
+   "tetrodotoxin",
+   "shellfish_paralytic"
+  ],
+  "lookalikes": [
+   "mud-crabs-shrimp"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "horseshoe-crabs",
+  "kingdom": "animal",
+  "group": "crustacean",
+  "sci": "Carcinoscorpius rotundicauda, Tachypleus spp.",
+  "names": {
+   "id": "Belangkas / mimi",
+   "en": "Horseshoe crabs",
+   "alt": [
+    "Mimi lan mintuno",
+    "Kepiting tapal kuda"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "eggs": "deadly",
+   "meat": "toxic"
+  },
+  "summary": {
+   "en": "Eggs and meat — especially of the mangrove horseshoe crab — have caused fatal tetrodotoxin poisoning in SE Asia. Also ecologically threatened.",
+   "id": "Telur dan dagingnya — terutama belangkas bakau — pernah menyebabkan keracunan tetrodotoksin fatal di Asia Tenggara. Juga terancam secara ekologis."
+  },
+  "identify": {
+   "en": "Helmet-shaped shell with a long spike tail.",
+   "id": "Cangkang bentuk helm dengan ekor panjang runcing."
+  },
+  "hazards": [
+   "tetrodotoxin"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "edible-frogs",
+  "kingdom": "animal",
+  "group": "amphibian",
+  "sci": "Fejervarya cancrivora, Hoplobatrachus rugulosus",
+  "names": {
+   "id": "Katak sawah",
+   "en": "Rice-field frogs",
+   "alt": [
+    "Kodok hijau",
+    "Swike",
+    "Katak lembu"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "legs": "edible",
+   "skin": "caution"
+  },
+  "summary": {
+   "en": "Edible after skinning and thorough cooking. Make sure it is NOT a toad (bumpy dry skin, glands behind eyes).",
+   "id": "Dapat dimakan setelah dikuliti dan dimasak matang. Pastikan BUKAN kodok buduk (kulit kering berbintil, kelenjar di belakang mata)."
+  },
+  "identify": {
+   "en": "Smooth moist skin, long powerful hind legs, pointed snout, lives in wet rice fields; no large swelling glands behind the eyes.",
+   "id": "Kulit licin lembap, kaki belakang panjang kuat, moncong runcing, hidup di sawah basah; tanpa kelenjar besar menonjol di belakang mata."
+  },
+  "prepare": {
+   "en": "Skin, gut and cook through.",
+   "id": "Kuliti, buang isi perut, dan masak matang."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [
+   "duttaphrynus-melanostictus"
+  ],
+  "sources": [
+   "toad",
+   "general"
+  ]
+ },
+ {
+  "id": "duttaphrynus-melanostictus",
+  "kingdom": "animal",
+  "group": "amphibian",
+  "sci": "Duttaphrynus melanostictus",
+  "names": {
+   "id": "Kodok buduk",
+   "en": "Asian common toad",
+   "alt": [
+    "Bangkong",
+    "Kodok puru"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA",
+   "AS"
+  ],
+  "parts": {
+   "whole": "deadly",
+   "eggs": "deadly"
+  },
+  "summary": {
+   "en": "Skin, glands, organs and eggs contain heart toxins (bufadienolides). Eating toads — even cooked — has caused deaths in SE Asia. Also dangerous to dogs.",
+   "id": "Kulit, kelenjar, organ, dan telurnya mengandung racun jantung (bufadienolida). Makan kodok buduk — walau dimasak — pernah menyebabkan kematian di Asia Tenggara. Juga berbahaya bagi anjing."
+  },
+  "identify": {
+   "en": "Dry, warty skin with black-tipped warts; large oval glands (parotoids) behind the eyes; bony ridges on the head; short legs, walks/hops slowly; near houses and lights at night.",
+   "id": "Kulit kering berbintil dengan ujung bintil hitam; kelenjar lonjong besar di belakang mata; tonjolan tulang di kepala; kaki pendek, berjalan/melompat lambat; dekat rumah dan lampu di malam hari."
+  },
+  "hazards": [
+   "cardiac_glycoside"
+  ],
+  "lookalikes": [
+   "edible-frogs"
+  ],
+  "sources": [
+   "toad"
+  ]
+ },
+ {
+  "id": "sea-turtles",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Cheloniidae (esp. Eretmochelys imbricata)",
+  "names": {
+   "id": "Penyu",
+   "en": "Sea turtles",
+   "alt": [
+    "Penyu sisik",
+    "Penyu hijau"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "meat": "toxic",
+   "eggs": "caution"
+  },
+  "summary": {
+   "en": "Protected by Indonesian law. Turtle meat (especially hawksbill) causes chelonitoxism outbreaks with high death rates, including among breastfed babies of mothers who ate it.",
+   "id": "Dilindungi undang-undang Indonesia. Daging penyu (terutama penyu sisik) menyebabkan wabah keracunan chelonitoksisme dengan angka kematian tinggi, termasuk bayi yang disusui ibu yang memakannya."
+  },
+  "identify": {
+   "en": "Marine turtles with flippers.",
+   "id": "Penyu laut bersirip dayung."
+  },
+  "hazards": [
+   "chelonitoxism"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "naja-sputatrix",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Naja sputatrix (and other Naja)",
+  "names": {
+   "id": "Kobra Jawa",
+   "en": "Javan spitting cobra",
+   "alt": [
+    "Ular sendok",
+    "Ular kobra",
+    "Ular dumung"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Common around villages, rice fields and rubbish; rears up and spreads a hood; can spit venom into eyes from 2 m.",
+   "id": "Umum di sekitar kampung, sawah, dan sampah; berdiri dan melebarkan tudung; dapat menyemprot bisa ke mata dari jarak 2 m."
+  },
+  "identify": {
+   "en": "Black, brown or yellowish snake 1–1.5 m that raises its front and flattens a hood when threatened; hisses loudly.",
+   "id": "Ular hitam, cokelat, atau kekuningan 1–1,5 m yang menegakkan tubuh depan dan melebarkan tudung saat terancam; mendesis keras."
+  },
+  "hazards": [
+   "snake_neurotoxic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "who-snakebite"
+  ]
+ },
+ {
+  "id": "bungarus-spp",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Bungarus candidus / B. fasciatus",
+  "names": {
+   "id": "Weling / welang",
+   "en": "Kraits",
+   "alt": [
+    "Ular belang",
+    "Ular welang"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Night-active; enter houses and bite people sleeping on the floor — often painless, then paralysis hours later. Sleep on a raised bed under a tucked-in mosquito net, especially in evacuation camps.",
+   "id": "Aktif malam; masuk rumah dan menggigit orang tidur di lantai — sering tidak terasa sakit, lalu lumpuh beberapa jam kemudian. Tidur di tempat tinggi dengan kelambu terselip, terutama di pengungsian."
+  },
+  "identify": {
+   "en": "Weling: black and white bands. Welang: bold black and yellow bands with a triangular ridged back. Calm by day.",
+   "id": "Weling: belang hitam-putih. Welang: belang hitam-kuning tegas, punggung bersegi tiga. Tenang di siang hari."
+  },
+  "hazards": [
+   "snake_neurotoxic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "who-snakebite"
+  ]
+ },
+ {
+  "id": "calloselasma-rhodostoma",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Calloselasma rhodostoma",
+  "names": {
+   "id": "Ular tanah",
+   "en": "Malayan pit viper",
+   "alt": [
+    "Ular bandotan bodo",
+    "Ular gibug"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Lies motionless in leaf litter and plantations; bites when stepped on. Causes swelling, blistering and bleeding.",
+   "id": "Diam tak bergerak di serasah daun dan kebun; menggigit bila terinjak. Menyebabkan bengkak, melepuh, dan perdarahan."
+  },
+  "identify": {
+   "en": "Stout reddish-brown snake with dark triangle markings along the back and a pointed upturned snout.",
+   "id": "Ular gemuk cokelat kemerahan dengan pola segitiga gelap di punggung dan moncong runcing mendongak."
+  },
+  "hazards": [
+   "snake_hemotoxic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "who-snakebite"
+  ]
+ },
+ {
+  "id": "trimeresurus-spp",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Trimeresurus (Cryptelytrops) spp.",
+  "names": {
+   "id": "Ular hijau ekor merah",
+   "en": "Green pit vipers",
+   "alt": [
+    "Ular bangkai laut",
+    "Ular hijau"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "bite": "toxic"
+  },
+  "summary": {
+   "en": "Very common in gardens and bushes; bites cause painful swelling and sometimes bleeding problems.",
+   "id": "Sangat umum di kebun dan semak; gigitannya menyebabkan bengkak nyeri dan kadang gangguan perdarahan."
+  },
+  "identify": {
+   "en": "Bright green snake with a triangular head, often a reddish tail tip; rests coiled on branches.",
+   "id": "Ular hijau cerah berkepala segitiga, sering ujung ekor kemerahan; melingkar diam di dahan."
+  },
+  "hazards": [
+   "snake_hemotoxic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "who-snakebite"
+  ]
+ },
+ {
+  "id": "sea-snakes",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Hydrophiinae, Laticauda spp.",
+  "names": {
+   "id": "Ular laut",
+   "en": "Sea snakes and sea kraits",
+   "alt": [
+    "Ular laut belang"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Usually calm, but fishermen are bitten when sorting nets; venom paralyses and destroys muscle.",
+   "id": "Biasanya tenang, tetapi nelayan sering tergigit saat memilah jaring; bisanya melumpuhkan dan merusak otot."
+  },
+  "identify": {
+   "en": "Snakes with paddle-shaped flattened tails; sea kraits are banded blue-grey and black and come ashore.",
+   "id": "Ular berekor pipih seperti dayung; ular laut belang bercincin biru keabuan dan hitam dan naik ke darat."
+  },
+  "hazards": [
+   "snake_neurotoxic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "who-snakebite"
+  ]
+ },
+ {
+  "id": "papua-elapids",
+  "kingdom": "animal",
+  "group": "reptile",
+  "sci": "Oxyuranus scutellatus, Acanthophis spp.",
+  "names": {
+   "id": "Ular berbisa Papua",
+   "en": "Papuan taipan & death adders",
+   "alt": [
+    "Taipan",
+    "Ular death adder"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Southern Papua lowlands and savannas; some of the most venomous snakes in the world. Death adders lie hidden on paths.",
+   "id": "Dataran rendah dan sabana Papua selatan; termasuk ular paling berbisa di dunia. Death adder bersembunyi di jalan setapak."
+  },
+  "identify": {
+   "en": "Taipan: long, slender, brown with paler head. Death adder: short, fat, banded, with a thin worm-like tail tip.",
+   "id": "Taipan: panjang, ramping, cokelat berkepala lebih pucat. Death adder: pendek, gemuk, berbelang, ujung ekor tipis seperti cacing."
+  },
+  "hazards": [
+   "snake_neurotoxic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "who-snakebite"
+  ]
+ },
+ {
+  "id": "box-jellyfish",
+  "kingdom": "animal",
+  "group": "marine",
+  "sci": "Chirodropidae / Carybdeidae",
+  "names": {
+   "id": "Ubur-ubur kotak",
+   "en": "Box jellyfish",
+   "alt": [
+    "Tawon laut"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "tentacles": "deadly"
+  },
+  "summary": {
+   "en": "Nearly transparent; stings can stop the heart within minutes. Carry vinegar on tropical beaches; wear long sleeves/stinger suits when swimming in season.",
+   "id": "Hampir tembus pandang; sengatannya dapat menghentikan jantung dalam beberapa menit. Bawa cuka di pantai tropis; pakai baju lengan panjang saat berenang di musimnya."
+  },
+  "identify": {
+   "en": "Cube-shaped clear bell with tentacles at each corner.",
+   "id": "Badan bening bentuk kubus dengan tentakel di tiap sudut."
+  },
+  "hazards": [
+   "box_jellyfish"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "scorpions-centipedes",
+  "kingdom": "animal",
+  "group": "arthropod",
+  "sci": "Scorpiones, Scolopendra spp.",
+  "names": {
+   "id": "Kalajengking & lipan",
+   "en": "Scorpions & centipedes",
+   "alt": [
+    "Kelabang",
+    "Ketonggeng"
+   ]
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "sting": "toxic"
+  },
+  "summary": {
+   "en": "Hide in shoes, debris and rubble after disasters. Painful but rarely life-threatening in Indonesia.",
+   "id": "Bersembunyi di sepatu, puing, dan reruntuhan setelah bencana. Nyeri tetapi jarang mengancam nyawa di Indonesia."
+  },
+  "identify": {
+   "en": "Shake out shoes, bedding and clothes; use gloves when clearing rubble.",
+   "id": "Kibas sepatu, alas tidur, dan pakaian; pakai sarung tangan saat membersihkan puing."
+  },
+  "hazards": [
+   "scorpion_centipede"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "vespa-affinis",
+  "kingdom": "animal",
+  "group": "insect",
+  "sci": "Vespa affinis and other hornets",
+  "names": {
+   "id": "Tawon vespa",
+   "en": "Hornets",
+   "alt": [
+    "Tawon ndas",
+    "Tawon endas",
+    "Tawon gung"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "AS"
+  ],
+  "parts": {
+   "sting": "deadly"
+  },
+  "summary": {
+   "en": "Nests near houses; swarm attacks have killed people in Indonesia. Do not burn or hit nests yourself — call the fire department (113).",
+   "id": "Bersarang dekat rumah; serangan kawanan pernah menewaskan orang di Indonesia. Jangan membakar atau memukul sarangnya sendiri — hubungi pemadam kebakaran (113)."
+  },
+  "identify": {
+   "en": "Large wasps with an orange-yellow band on the abdomen; football-sized papery nests in trees, roofs or bushes.",
+   "id": "Tawon besar dengan pita kuning-oranye di perut; sarang kertas sebesar bola di pohon, atap, atau semak."
+  },
+  "hazards": [
+   "insect_sting_anaphylaxis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "rats",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Rattus spp.",
+  "names": {
+   "id": "Tikus",
+   "en": "Rats",
+   "alt": [
+    "Tikus sawah",
+    "Tikus got"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "meat": "caution"
+  },
+  "summary": {
+   "en": "Rice-field rats are eaten in some regions, but rats spread leptospirosis and other diseases. Never eat rats found dead or from drains/garbage.",
+   "id": "Tikus sawah dimakan di beberapa daerah, tetapi tikus menyebarkan leptospirosis dan penyakit lain. Jangan makan tikus yang ditemukan mati atau dari got/sampah."
+  },
+  "identify": {
+   "en": "—",
+   "id": "—"
+  },
+  "prepare": {
+   "en": "Gloves for handling and skinning; cook thoroughly.",
+   "id": "Sarung tangan saat memegang dan menguliti; masak matang."
+  },
+  "hazards": [
+   "zoonosis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "cdc-lepto"
+  ]
+ },
+ {
+  "id": "wild-birds-eggs",
+  "kingdom": "animal",
+  "group": "bird",
+  "sci": "Aves",
+  "names": {
+   "id": "Burung & telur",
+   "en": "Birds and eggs",
+   "alt": [
+    "Unggas",
+    "Telur burung"
+   ]
+  },
+  "status": "caution",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "meat": "caution",
+   "eggs": "edible"
+  },
+  "summary": {
+   "en": "All bird eggs and nearly all birds are edible when cooked. Bird flu circulates in Indonesian poultry: never handle or eat sick or dead birds.",
+   "id": "Semua telur burung dan hampir semua burung dapat dimakan bila dimasak. Flu burung beredar di unggas Indonesia: jangan memegang atau memakan unggas sakit atau mati."
+  },
+  "identify": {
+   "en": "—",
+   "id": "—"
+  },
+  "prepare": {
+   "en": "Cook meat and eggs fully; wash hands after handling.",
+   "id": "Masak daging dan telur sampai matang; cuci tangan setelah memegang."
+  },
+  "hazards": [
+   "zoonosis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "bats",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Chiroptera (Pteropus, etc.)",
+  "names": {
+   "id": "Kelelawar",
+   "en": "Bats and flying foxes",
+   "alt": [
+    "Paniki",
+    "Kalong",
+    "Codot"
+   ]
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "meat": "caution"
+  },
+  "summary": {
+   "en": "Eaten in some regions, but bats carry viruses (Nipah, lyssaviruses). Avoid handling bare-handed; never eat sick bats; avoid fruit partly eaten by bats; cover palm-sap containers.",
+   "id": "Dimakan di beberapa daerah, tetapi kelelawar membawa virus (Nipah, lyssavirus). Jangan memegang tanpa pelindung; jangan makan kelelawar sakit; hindari buah bekas gigitan kelelawar; tutup wadah nira."
+  },
+  "identify": {
+   "en": "—",
+   "id": "—"
+  },
+  "hazards": [
+   "zoonosis",
+   "rabies"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "rabid-animals",
+  "kingdom": "animal",
+  "group": "mammal",
+  "sci": "Canis familiaris, cats, monkeys",
+  "names": {
+   "id": "Anjing, kucing, kera (rabies)",
+   "en": "Dogs, cats, monkeys (rabies)",
+   "alt": [
+    "Gigitan hewan penular rabies (GHPR)"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "bite": "deadly"
+  },
+  "summary": {
+   "en": "Rabies is present in many Indonesian provinces (e.g. Bali, NTT, Sulawesi, Sumatra, Kalimantan). Every bite or scratch from a dog, cat or monkey needs wound washing and medical assessment the same day.",
+   "id": "Rabies ada di banyak provinsi Indonesia (mis. Bali, NTT, Sulawesi, Sumatra, Kalimantan). Setiap gigitan atau cakaran anjing, kucing, atau kera perlu dicuci dan diperiksakan hari itu juga."
+  },
+  "identify": {
+   "en": "Danger signs in animals: unusual aggression or tameness, drooling, paralysis, biting objects.",
+   "id": "Tanda bahaya pada hewan: agresif atau jinak tidak biasa, ngiler, lumpuh, menggigit benda."
+  },
+  "hazards": [
+   "rabies"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "rabies-who"
+  ]
+ }
+]

@@ -1,0 +1,10 @@
+{
+  "appId": "id.sintas.app",
+  "appName": "Sintas",
+  "webDir": "dist",
+  "android": { "backgroundColor": "#13201A" },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "LocalNotifications": { "iconColor": "#D3304B" }
+  }
+}

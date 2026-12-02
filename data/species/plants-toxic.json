@@ -1,0 +1,1060 @@
+[
+ {
+  "id": "cerbera-manghas",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Cerbera manghas / C. odollam",
+  "names": {
+   "id": "Bintaro",
+   "en": "Sea mango / suicide tree",
+   "alt": [
+    "Bentan",
+    "Kayu gurita",
+    "Pong-pong"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA",
+   "TROP"
+  ],
+  "parts": {
+   "seed": "deadly",
+   "fruit": "deadly",
+   "sap": "toxic",
+   "leaf": "toxic"
+  },
+  "summary": {
+   "en": "One of the deadliest plants in SE Asia. Fruit looks like a small mango; a single seed kernel can stop the heart. Very common as a city shade tree and on coasts.",
+   "id": "Salah satu tumbuhan paling mematikan di Asia Tenggara. Buahnya mirip mangga kecil; satu inti biji dapat menghentikan jantung. Sangat umum sebagai pohon peneduh kota dan di pantai."
+  },
+  "identify": {
+   "en": "Glossy dark leaves crowded in spirals at branch tips; white 5-petal fragrant flowers with pink/red (manghas) or yellow (odollam) centre; egg-sized green fruits turning red to black; white milky sap.",
+   "id": "Daun hijau tua mengilap berkumpul spiral di ujung ranting; bunga putih harum 5 kelopak dengan tengah merah muda/merah (manghas) atau kuning (odollam); buah sebesar telur hijau lalu merah hingga hitam; getah putih."
+  },
+  "hazards": [
+   "cardiac_glycoside"
+  ],
+  "lookalikes": [
+   "mangifera-indica",
+   "terminalia-catappa",
+   "nypa-fruticans"
+  ],
+  "sources": [
+   "cerbera",
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "nerium-oleander",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Nerium oleander",
+  "names": {
+   "id": "Oleander",
+   "en": "Oleander",
+   "alt": [
+    "Bunga mentega"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Popular ornamental hedge; every part, including smoke from burning it and water flowers stand in, contains heart toxins. Never use stems as cooking skewers.",
+   "id": "Tanaman pagar hias populer; semua bagian, termasuk asap pembakarannya dan air rendaman bunganya, mengandung racun jantung. Jangan pakai batangnya untuk tusuk sate."
+  },
+  "identify": {
+   "en": "Shrub with narrow leathery leaves in whorls of 3; clusters of pink, red or white 5-petal flowers; long thin pods.",
+   "id": "Perdu daun sempit tebal tersusun berkarang 3; bunga bergerombol merah muda, merah, atau putih 5 kelopak; polong panjang tipis."
+  },
+  "hazards": [
+   "cardiac_glycoside"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "hk-toxicplant",
+   "inchem"
+  ]
+ },
+ {
+  "id": "cascabela-thevetia",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Cascabela thevetia (Thevetia peruviana)",
+  "names": {
+   "id": "Ginje",
+   "en": "Yellow oleander",
+   "alt": [
+    "Bunga terompet kuning"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "seed": "deadly",
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Seeds are a leading cause of fatal plant poisoning in South Asia; all parts contain heart toxins.",
+   "id": "Bijinya penyebab utama keracunan tumbuhan fatal di Asia Selatan; semua bagian mengandung racun jantung."
+  },
+  "identify": {
+   "en": "Shrub with glossy narrow leaves; yellow (sometimes orange/white) funnel flowers; triangular green fruits turning black, with a hard nut.",
+   "id": "Perdu daun sempit mengilap; bunga corong kuning (kadang oranye/putih); buah hijau segitiga menjadi hitam berisi biji keras."
+  },
+  "hazards": [
+   "cardiac_glycoside"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "hk-toxicplant",
+   "inchem"
+  ]
+ },
+ {
+  "id": "abrus-precatorius",
+  "kingdom": "plant",
+  "group": "vine",
+  "sci": "Abrus precatorius",
+  "names": {
+   "id": "Saga rambat",
+   "en": "Rosary pea / jequirity bean",
+   "alt": [
+    "Saga manis",
+    "Saga telik"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "seed": "deadly",
+   "leaf": "caution"
+  },
+  "summary": {
+   "en": "Glossy scarlet seeds with a black spot contain abrin; a single chewed seed can kill a child. Hard intact seeds may pass through, but never risk it.",
+   "id": "Biji merah mengilap berbintik hitam mengandung abrin; satu biji yang terkunyah dapat membunuh anak. Biji utuh keras mungkin lewat begitu saja, tetapi jangan pernah ambil risiko."
+  },
+  "identify": {
+   "en": "Slender climbing vine with small feathery leaves (sweet tasting); short pods with 3–6 oval seeds about 6 mm, bright red with a black patch at one end.",
+   "id": "Merambat ramping dengan daun majemuk kecil (berasa manis); polong pendek berisi 3–6 biji lonjong sekitar 6 mm, merah cerah dengan bercak hitam di satu ujung."
+  },
+  "hazards": [
+   "toxalbumin"
+  ],
+  "lookalikes": [
+   "adenanthera-pavonina"
+  ],
+  "sources": [
+   "hk-toxicplant",
+   "inchem"
+  ]
+ },
+ {
+  "id": "ricinus-communis",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Ricinus communis",
+  "names": {
+   "id": "Jarak kepyar",
+   "en": "Castor bean",
+   "alt": [
+    "Jarak kaliki",
+    "Jarak jawa"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "seed": "deadly",
+   "leaf": "toxic"
+  },
+  "summary": {
+   "en": "Mottled seeds contain ricin; chewing seeds can be fatal. Common weedy shrub on roadsides and riverbanks.",
+   "id": "Biji belang mengandung risin; mengunyah biji dapat fatal. Perdu liar umum di tepi jalan dan sungai."
+  },
+  "identify": {
+   "en": "Large star-shaped (palmate) leaves often reddish; spiky round seed capsules; seeds glossy, mottled like a tick.",
+   "id": "Daun besar menjari seperti bintang, sering kemerahan; buah bulat berduri; biji mengilap belang seperti caplak."
+  },
+  "hazards": [
+   "toxalbumin"
+  ],
+  "lookalikes": [
+   "manihot-esculenta",
+   "jatropha-curcas"
+  ],
+  "sources": [
+   "inchem",
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "jatropha-curcas",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Jatropha curcas",
+  "names": {
+   "id": "Jarak pagar",
+   "en": "Physic nut",
+   "alt": [
+    "Jarak kosta",
+    "Jarak budeg",
+    "Jarak cina"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "seed": "toxic",
+   "sap": "toxic"
+  },
+  "summary": {
+   "en": "Seeds taste pleasant and nutty, which is why children eat them — causing severe vomiting and diarrhoea within hours. Also Jatropha multifida (yodium) and J. gossypiifolia.",
+   "id": "Biji berasa enak seperti kacang, sehingga sering dimakan anak — menyebabkan muntah dan diare hebat dalam beberapa jam. Juga Jatropha multifida (yodium) dan J. gossypiifolia."
+  },
+  "identify": {
+   "en": "Living-fence shrub with heart-shaped, slightly lobed leaves; clear/milky sap; walnut-sized yellow fruits with 3 black seeds.",
+   "id": "Perdu pagar hidup, daun bentuk jantung agak bercuping; getah bening/putih; buah kuning sebesar kenari berisi 3 biji hitam."
+  },
+  "hazards": [
+   "toxalbumin",
+   "gi_irritant"
+  ],
+  "lookalikes": [
+   "aleurites-moluccanus",
+   "ricinus-communis"
+  ],
+  "sources": [
+   "jatropha",
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "datura-metel",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Datura metel",
+  "names": {
+   "id": "Kecubung",
+   "en": "Devil's trumpet / thorn apple",
+   "alt": [
+    "Kecubung wulung"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "All parts, especially seeds, cause dangerous delirium ('mabuk kecubung'), fever and coma. Often abused; deaths occur.",
+   "id": "Semua bagian, terutama biji, menyebabkan mengigau berbahaya ('mabuk kecubung'), demam, dan koma. Sering disalahgunakan; ada korban meninggal."
+  },
+  "identify": {
+   "en": "Bushy herb; large upward-facing white or purple trumpet flowers; round spiny seed capsule.",
+   "id": "Terna rimbun; bunga terompet besar putih atau ungu menghadap ke atas; buah bulat berduri."
+  },
+  "hazards": [
+   "anticholinergic"
+  ],
+  "lookalikes": [
+   "solanum-nigrum",
+   "brugmansia-suaveolens"
+  ],
+  "sources": [
+   "inchem"
+  ]
+ },
+ {
+  "id": "brugmansia-suaveolens",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Brugmansia spp.",
+  "names": {
+   "id": "Kecubung gunung",
+   "en": "Angel's trumpet",
+   "alt": [
+    "Terompet malaikat",
+    "Bunga terompet"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Highland ornamental with hanging trumpets; same toxins as kecubung.",
+   "id": "Tanaman hias dataran tinggi berbunga terompet menggantung; racunnya sama dengan kecubung."
+  },
+  "identify": {
+   "en": "Shrub/small tree; huge hanging trumpet flowers (white, yellow, pink); smooth elongated fruits.",
+   "id": "Perdu/pohon kecil; bunga terompet sangat besar menggantung (putih, kuning, merah muda); buah lonjong licin."
+  },
+  "hazards": [
+   "anticholinergic"
+  ],
+  "lookalikes": [
+   "datura-metel"
+  ],
+  "sources": [
+   "inchem"
+  ]
+ },
+ {
+  "id": "gloriosa-superba",
+  "kingdom": "plant",
+  "group": "vine",
+  "sci": "Gloriosa superba",
+  "names": {
+   "id": "Kembang sungsang",
+   "en": "Flame lily / glory lily",
+   "alt": [
+    "Mandalika"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "tuber": "deadly",
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Its finger-shaped tubers have been dug up and eaten in mistake for yams or sweet potatoes — they contain colchicine and are frequently fatal.",
+   "id": "Umbinya yang berbentuk jari pernah digali dan dimakan karena dikira uwi atau ubi jalar — mengandung kolkisin dan sering fatal."
+  },
+  "identify": {
+   "en": "Climber using tendrils at the TIPS of its lance-shaped leaves; spectacular wavy red-and-yellow flowers with petals bent backwards; V-shaped white tubers.",
+   "id": "Merambat dengan sulur di UJUNG daun lanset; bunga mencolok merah-kuning bergelombang dengan kelopak melengkung ke belakang; umbi putih bentuk V."
+  },
+  "hazards": [
+   "colchicine"
+  ],
+  "lookalikes": [
+   "dioscorea-alata",
+   "ipomoea-batatas"
+  ],
+  "sources": [
+   "inchem",
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "alocasia-macrorrhizos",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Alocasia macrorrhizos",
+  "names": {
+   "id": "Sente",
+   "en": "Giant taro / giant elephant ear",
+   "alt": [
+    "Birah",
+    "Talas sente",
+    "Kliwih"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA",
+   "TROP"
+  ],
+  "parts": {
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Taro lookalike that causes intense mouth burning and throat swelling. Some cultivated forms are eaten in the Pacific only after very long cooking — wild plants should be avoided.",
+   "id": "Mirip talas tetapi menyebabkan mulut terbakar dan tenggorokan bengkak. Sebagian bentuk budidaya dimakan di Pasifik setelah dimasak sangat lama — tanaman liar sebaiknya dihindari."
+  },
+  "identify": {
+   "en": "Very large leaves held UPRIGHT, pointing up, with the stalk attached near the notch; thick above-ground trunk-like stem.",
+   "id": "Daun sangat besar TEGAK mengarah ke atas, tangkai menempel dekat lekukan; batang tebal di atas tanah seperti batang pohon."
+  },
+  "hazards": [
+   "oxalate_raphides"
+  ],
+  "lookalikes": [
+   "colocasia-esculenta",
+   "xanthosoma-sagittifolium"
+  ],
+  "sources": [
+   "alocasia",
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "dieffenbachia",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Dieffenbachia spp.",
+  "names": {
+   "id": "Sri rejeki",
+   "en": "Dumb cane",
+   "alt": [
+    "Dieffenbachia"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "House plant; chewing causes painful swelling that can make speech impossible ('dumb cane').",
+   "id": "Tanaman hias rumah; mengunyahnya menyebabkan bengkak nyeri hingga sulit bicara."
+  },
+  "identify": {
+   "en": "Thick cane-like stem with large oval leaves blotched cream/white.",
+   "id": "Batang tebal seperti tebu dengan daun lonjong besar berbercak krem/putih."
+  },
+  "hazards": [
+   "oxalate_raphides"
+  ],
+  "lookalikes": [
+   "colocasia-esculenta"
+  ],
+  "sources": [
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "caladium-bicolor",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Caladium bicolor",
+  "names": {
+   "id": "Keladi hias",
+   "en": "Caladium / angel wings",
+   "alt": [
+    "Keladi merah"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Colourful ornamental taro relative; not food.",
+   "id": "Kerabat talas hias berwarna-warni; bukan makanan."
+  },
+  "identify": {
+   "en": "Arrow-shaped leaves splashed with red, pink or white.",
+   "id": "Daun bentuk panah bercorak merah, merah muda, atau putih."
+  },
+  "hazards": [
+   "oxalate_raphides"
+  ],
+  "lookalikes": [
+   "colocasia-esculenta"
+  ],
+  "sources": [
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "excoecaria-agallocha",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Excoecaria agallocha",
+  "names": {
+   "id": "Buta-buta",
+   "en": "Blinding tree / milky mangrove",
+   "alt": [
+    "Kayu buta",
+    "Menengan"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "sap": "toxic",
+   "smoke": "toxic"
+  },
+  "summary": {
+   "en": "Mangrove tree whose milky sap can blind; smoke from burning the wood harms eyes and lungs.",
+   "id": "Pohon mangrove yang getahnya dapat membutakan; asap pembakaran kayunya merusak mata dan paru."
+  },
+  "identify": {
+   "en": "Small mangrove tree with oval leaves turning orange-red; abundant white sap when a leaf is broken.",
+   "id": "Pohon mangrove kecil, daun lonjong menjadi oranye-merah; getah putih melimpah bila daun dipatahkan."
+  },
+  "hazards": [
+   "irritant_sap"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "euphorbia-tirucalli",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Euphorbia tirucalli (and other spurges)",
+  "names": {
+   "id": "Patah tulang",
+   "en": "Pencil tree / spurges",
+   "alt": [
+    "Kayu urip",
+    "Patikan (Euphorbia hirta)"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "sap": "toxic"
+  },
+  "summary": {
+   "en": "Pencil-like green stems full of caustic milky latex: severe eye injuries and skin burns. Many spurges share this — avoid any plant with white milky sap unless you know it.",
+   "id": "Batang hijau seperti pensil penuh getah putih kaustik: cedera mata berat dan luka bakar kulit. Banyak Euphorbia sama — hindari tumbuhan bergetah putih kecuali sudah dikenal."
+  },
+  "identify": {
+   "en": "Leafless-looking shrub of smooth green pencil-thick branches; drips white latex when broken.",
+   "id": "Perdu tampak tanpa daun dengan cabang hijau licin setebal pensil; meneteskan getah putih bila dipatahkan."
+  },
+  "hazards": [
+   "irritant_sap"
+  ],
+  "lookalikes": [
+   "portulaca-oleracea"
+  ],
+  "sources": [
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "calotropis-gigantea",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Calotropis gigantea",
+  "names": {
+   "id": "Biduri",
+   "en": "Crown flower / giant milkweed",
+   "alt": [
+    "Widuri",
+    "Rembega",
+    "Babakoan"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "sap": "toxic",
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Coastal/dry-land shrub; milky sap contains heart toxins and injures eyes.",
+   "id": "Perdu pantai/lahan kering; getah putihnya mengandung racun jantung dan melukai mata."
+  },
+  "identify": {
+   "en": "Grey-green waxy broad leaves; crown-shaped lilac or white flowers; inflated pods releasing silky seeds; white sap.",
+   "id": "Daun lebar hijau keabuan berlilin; bunga berbentuk mahkota ungu muda atau putih; polong menggembung berisi biji berbulu sutra; getah putih."
+  },
+  "hazards": [
+   "cardiac_glycoside",
+   "irritant_sap"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "antiaris-toxicaria",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Antiaris toxicaria",
+  "names": {
+   "id": "Ipuh",
+   "en": "Upas tree",
+   "alt": [
+    "Upas",
+    "Ipoh",
+    "Ancar"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "sap": "deadly",
+   "seed": "toxic"
+  },
+  "summary": {
+   "en": "Its latex was the traditional arrow poison; heart toxin. Do not cut for sap or eat its fruits.",
+   "id": "Getahnya adalah racun panah tradisional; racun jantung. Jangan disadap atau dimakan buahnya."
+  },
+  "identify": {
+   "en": "Huge buttressed forest tree; white-grey bark; latex turns brown in air; small red velvety fruits.",
+   "id": "Pohon hutan raksasa berbanir; kulit putih keabuan; getah berubah cokelat di udara; buah kecil merah beludru."
+  },
+  "hazards": [
+   "cardiac_glycoside"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "derris-elliptica",
+  "kingdom": "plant",
+  "group": "vine",
+  "sci": "Derris elliptica",
+  "names": {
+   "id": "Tuba",
+   "en": "Tuba root / derris",
+   "alt": [
+    "Akar tuba",
+    "Tuba jenu"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "root": "toxic",
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Root contains rotenone, used to stun fish. Toxic to people; never drink water from a stream recently poisoned with tuba.",
+   "id": "Akarnya mengandung rotenon untuk menuba ikan. Beracun bagi manusia; jangan minum air sungai yang baru dituba."
+  },
+  "identify": {
+   "en": "Woody climber with feathery leaves of 9–13 leaflets; pink pea-flowers; roots release milky juice smelling unpleasant.",
+   "id": "Liana berkayu dengan daun majemuk 9–13 anak daun; bunga kupu-kupu merah muda; akar bergetah putih berbau tidak sedap."
+  },
+  "hazards": [
+   "rotenone"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "cycas-rumphii",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Cycas rumphii / C. revoluta",
+  "names": {
+   "id": "Pakis haji",
+   "en": "Cycad / queen sago",
+   "alt": [
+    "Sikas",
+    "Pakis raja"
+   ]
+  },
+  "status": "toxic",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "seed": "toxic",
+   "pith": "toxic",
+   "shoot": "toxic"
+  },
+  "summary": {
+   "en": "Not true sago. Seeds and pith contain cycasin and BMAA; some cultures leach them as famine food, but poisoning still occurs and long-term eating is linked to nerve disease. Avoid.",
+   "id": "Bukan sagu sejati. Biji dan empulur mengandung sikasin dan BMAA; beberapa budaya merendamnya sebagai pangan paceklik, tetapi keracunan tetap terjadi dan konsumsi jangka panjang dikaitkan dengan penyakit saraf. Hindari."
+  },
+  "identify": {
+   "en": "Palm-like plant with stiff glossy feather leaves in a crown; orange-red egg-sized seeds clustered at the top.",
+   "id": "Mirip palem dengan daun menyirip kaku mengilap di puncak; biji oranye-merah sebesar telur bergerombol di atas."
+  },
+  "hazards": [
+   "neurotoxic_cycad"
+  ],
+  "lookalikes": [
+   "metroxylon-sagu"
+  ],
+  "sources": [
+   "cycas",
+   "purdue-famine"
+  ]
+ },
+ {
+  "id": "mucuna-pruriens",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Mucuna pruriens",
+  "names": {
+   "id": "Kara benguk",
+   "en": "Velvet bean",
+   "alt": [
+    "Koro benguk",
+    "Rawe (berbulu gatal)"
+   ]
+  },
+  "status": "processing",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "seed": "processing",
+   "pod_hairs": "toxic"
+  },
+  "summary": {
+   "en": "Protein-rich beans made into benguk tempe after long soaking; raw beans contain high L-DOPA. Wild forms have pods with intensely itchy hairs.",
+   "id": "Kacang kaya protein dibuat tempe benguk setelah direndam lama; biji mentah tinggi L-DOPA. Bentuk liar polongnya berbulu sangat gatal."
+  },
+  "identify": {
+   "en": "Vigorous climbing bean; 3 leaflets; hanging clusters of dark purple flowers; S-shaped pods covered in velvety (sometimes stinging) hairs.",
+   "id": "Kacang merambat kuat; 3 anak daun; tandan bunga ungu tua menggantung; polong bentuk S berbulu beludru (kadang menyengat)."
+  },
+  "prepare": {
+   "en": "Boil beans, dehull, then soak 2–3 days changing water often (or in running water), boil again; ferment to tempe.",
+   "id": "Rebus biji, kupas kulit, rendam 2–3 hari sambil sering ganti air (atau di air mengalir), rebus lagi; fermentasi menjadi tempe."
+  },
+  "hazards": [
+   "l_dopa"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea",
+   "purdue-famine"
+  ]
+ },
+ {
+  "id": "gluta-renghas",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Gluta renghas (and Gluta spp.)",
+  "names": {
+   "id": "Rengas",
+   "en": "Rengas tree",
+   "alt": [
+    "Ingas",
+    "Renghas"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "sap": "toxic"
+  },
+  "summary": {
+   "en": "Riverside tree with black sap that causes severe blistering rashes, even from rain dripping off leaves. Avoid sheltering under it.",
+   "id": "Pohon tepi sungai dengan getah hitam yang menyebabkan ruam melepuh parah, bahkan dari air hujan yang menetes dari daunnya. Jangan berteduh di bawahnya."
+  },
+  "identify": {
+   "en": "Riverbank tree; leathery leaves clustered at twig ends; bark exudes sap that turns black.",
+   "id": "Pohon tepi sungai; daun tebal berkumpul di ujung ranting; kulit batang mengeluarkan getah yang menghitam."
+  },
+  "hazards": [
+   "contact_dermatitis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "lantana-camara",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Lantana camara",
+  "names": {
+   "id": "Tembelekan",
+   "en": "Lantana",
+   "alt": [
+    "Saliara",
+    "Kembang telek",
+    "Cente manis"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "fruit_unripe": "toxic",
+   "leaf": "toxic",
+   "fruit_ripe": "caution"
+  },
+  "summary": {
+   "en": "Invasive shrub; green berries and leaves are toxic (liver damage in livestock, poisoning in children). Not a survival food.",
+   "id": "Perdu invasif; buah hijau dan daun beracun (kerusakan hati pada ternak, keracunan pada anak). Bukan pangan darurat."
+  },
+  "identify": {
+   "en": "Prickly square stems; rough strong-smelling leaves; flat clusters of multicoloured flowers (yellow-orange-pink); berries green turning black.",
+   "id": "Batang segi empat agak berduri; daun kasar berbau tajam; bunga bergerombol pipih berwarna-warni (kuning-oranye-merah muda); buah hijau menjadi hitam."
+  },
+  "hazards": [
+   "hepatotoxic_plant",
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "adenium-obesum",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Adenium obesum",
+  "names": {
+   "id": "Kamboja jepang",
+   "en": "Desert rose",
+   "alt": [
+    "Adenium"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "sap": "toxic",
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Potted ornamental; sap contains heart toxins.",
+   "id": "Tanaman hias pot; getahnya mengandung racun jantung."
+  },
+  "identify": {
+   "en": "Swollen fat stem base; glossy leaves at tips; pink-red trumpet flowers.",
+   "id": "Pangkal batang menggembung; daun mengilap di ujung; bunga terompet merah muda-merah."
+  },
+  "hazards": [
+   "cardiac_glycoside"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "allamanda-cathartica",
+  "kingdom": "plant",
+  "group": "vine",
+  "sci": "Allamanda cathartica",
+  "names": {
+   "id": "Alamanda",
+   "en": "Golden trumpet",
+   "alt": [
+    "Bunga terompet emas"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Ornamental vine; milky sap and seeds are strongly purgative.",
+   "id": "Tanaman hias merambat; getah dan bijinya sangat mencret."
+  },
+  "identify": {
+   "en": "Glossy leaves in whorls; large bright yellow trumpet flowers; spiny round capsules; milky sap.",
+   "id": "Daun mengilap berkarang; bunga terompet kuning cerah besar; buah bulat berduri; getah putih."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "melia-azedarach",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Melia azedarach",
+  "names": {
+   "id": "Mindi",
+   "en": "Chinaberry / bead tree",
+   "alt": [
+    "Gringging",
+    "Mindi kecil"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "fruit": "toxic",
+   "bark": "toxic",
+   "leaf": "toxic"
+  },
+  "summary": {
+   "en": "Yellow marble-like fruits have killed children and animals; nerve and gut toxins.",
+   "id": "Buah kuning seperti kelereng pernah menewaskan anak dan hewan; racun saraf dan pencernaan."
+  },
+  "identify": {
+   "en": "Tree with twice-divided toothed leaves; fragrant lilac star flowers; bunches of smooth round yellow berries staying on bare branches.",
+   "id": "Pohon berdaun majemuk ganda bergerigi; bunga bintang ungu muda harum; tandan buah bulat licin kuning yang tetap menempel di ranting gundul."
+  },
+  "hazards": [
+   "plant_neurotoxin",
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "hk-toxicplant",
+   "inchem"
+  ]
+ },
+ {
+  "id": "crinum-asiaticum",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Crinum asiaticum",
+  "names": {
+   "id": "Bakung",
+   "en": "Poison bulb / spider lily",
+   "alt": [
+    "Bakung putih"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "bulb": "toxic",
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Large bulbs resemble giant onions or leeks but contain lycorine — vomiting, diarrhoea, collapse.",
+   "id": "Umbi lapis besar mirip bawang atau daun bawang raksasa tetapi mengandung likorin — muntah, diare, lemas."
+  },
+  "identify": {
+   "en": "Rosette of long strap-like leaves from a large bulb; white spidery fragrant flowers on a thick stalk.",
+   "id": "Roset daun panjang seperti pita dari umbi lapis besar; bunga putih seperti laba-laba harum di tangkai tebal."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "gelsemium-elegans",
+  "kingdom": "plant",
+  "group": "vine",
+  "sci": "Gelsemium elegans",
+  "names": {
+   "id": "Gelsemium",
+   "en": "Heartbreak grass",
+   "alt": [
+    "断肠草 (duàncháng cǎo)"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "AS",
+   "SEA",
+   "ID"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Among the most toxic plants in Asia; a few leaves can kill within hours. Repeated deaths in South China from mistaking it for edible herbs.",
+   "id": "Salah satu tumbuhan paling beracun di Asia; beberapa helai daun dapat membunuh dalam hitungan jam. Kematian berulang di Tiongkok Selatan karena dikira tanaman herbal."
+  },
+  "identify": {
+   "en": "Twining woody vine; opposite glossy oval leaves; clusters of small yellow funnel flowers.",
+   "id": "Liana berkayu membelit; daun lonjong mengilap berhadapan; bunga corong kuning kecil bergerombol."
+  },
+  "hazards": [
+   "plant_neurotoxin"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "hk-toxicplant"
+  ]
+ }
+]

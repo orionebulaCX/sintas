@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "diplazium-esculentum",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Diplazium esculentum",
+  "names": {
+   "id": "Pakis sayur",
+   "en": "Vegetable fern",
+   "alt": [
+    "Paku sayur",
+    "Pucuk paku",
+    "Pakuk"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA",
+   "AS"
+  ],
+  "parts": {
+   "frond_young": "edible"
+  },
+  "summary": {
+   "en": "The most common wild green in wet areas; curled young fronds are cooked.",
+   "id": "Sayur liar paling umum di tempat basah; pucuk muda yang melingkar dimasak."
+  },
+  "identify": {
+   "en": "Grows along streams and wet shade; bright green feathery fronds; fiddleheads mostly smooth (not covered in dense rusty hair like bracken).",
+   "id": "Tumbuh di tepi sungai dan tempat teduh basah; daun hijau cerah menyirip halus; pucuk melingkar relatif licin (tidak berbulu cokelat lebat seperti bracken)."
+  },
+  "prepare": {
+   "en": "Blanch or boil, then stir-fry or add to soup. Eat in normal portions, not as the only food.",
+   "id": "Rebus sebentar atau rebus, lalu tumis atau masukkan ke sayur. Makan secukupnya, bukan satu-satunya makanan."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "pteridium-aquilinum"
+  ],
+  "sources": [
+   "prosea",
+   "general"
+  ]
+ },
+ {
+  "id": "ipomoea-aquatica",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Ipomoea aquatica",
+  "names": {
+   "id": "Kangkung",
+   "en": "Water spinach",
+   "alt": [
+    "Kangkung air",
+    "Kangkung darat"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA",
+   "AS"
+  ],
+  "parts": {
+   "shoot": "edible",
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Fast-growing aquatic green; cook it, because water plants can carry fluke cysts and absorb pollutants.",
+   "id": "Sayur air yang cepat tumbuh; masak matang karena tanaman air dapat membawa kista cacing dan menyerap polutan."
+  },
+  "identify": {
+   "en": "Hollow stems floating or creeping; arrow-shaped leaves; white/pale purple trumpet flowers.",
+   "id": "Batang berongga mengapung atau menjalar; daun bentuk panah; bunga terompet putih/ungu muda."
+  },
+  "prepare": {
+   "en": "Wash well, stir-fry or boil. Avoid plants from sewage or mining-polluted water.",
+   "id": "Cuci bersih, tumis atau rebus. Hindari dari air limbah atau tercemar tambang."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "limnocharis-flava",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Limnocharis flava",
+  "names": {
+   "id": "Genjer",
+   "en": "Yellow velvetleaf",
+   "alt": [
+    "Eceng",
+    "Paku rawan"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "flower": "edible"
+  },
+  "summary": {
+   "en": "Rice-field weed eaten widely in Java; young leaves and flower buds are cooked.",
+   "id": "Gulma sawah yang banyak dimakan di Jawa; daun muda dan kuncup bunga dimasak."
+  },
+  "identify": {
+   "en": "Grows in shallow water; bright green oval leaves on long triangular spongy stalks; pale yellow 3-petal flowers.",
+   "id": "Tumbuh di air dangkal; daun lonjong hijau terang bertangkai panjang segitiga berongga; bunga kuning pucat 3 kelopak."
+  },
+  "prepare": {
+   "en": "Boil or stir-fry; do not eat raw.",
+   "id": "Rebus atau tumis; jangan mentah."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "moringa-oleifera",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Moringa oleifera",
+  "names": {
+   "id": "Kelor",
+   "en": "Moringa / drumstick tree",
+   "alt": [
+    "Marungga",
+    "Murong"
+   ]
+  },
+  "status": "edible",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "pod_young": "edible",
+   "flower": "edible",
+   "seed": "caution",
+   "root": "toxic"
+  },
+  "summary": {
+   "en": "Drought-hardy 'nutrition tree': leaves rich in protein, vitamin A and calcium — excellent for malnutrition. Avoid the root (toxic alkaloids).",
+   "id": "Pohon gizi tahan kering: daun kaya protein, vitamin A, kalsium — sangat baik untuk kurang gizi. Hindari akarnya (alkaloid beracun)."
+  },
+  "identify": {
+   "en": "Small fast tree with feathery leaves of many small round leaflets; long ridged drumstick pods.",
+   "id": "Pohon kecil cepat tumbuh, daun majemuk dengan banyak anak daun kecil bulat; polong panjang beralur seperti stik."
+  },
+  "prepare": {
+   "en": "Strip leaflets, add to soup at the end, or dry and powder for storage. Young pods: boil. Seeds: a few roasted only; crushed seeds can also clarify muddy water before boiling.",
+   "id": "Petik anak daun, masukkan ke sayur di akhir, atau keringkan dan tumbuk untuk disimpan. Polong muda: rebus. Biji: sedikit saja disangrai; biji tumbuk juga bisa menjernihkan air keruh sebelum direbus."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "leucaena-leucocephala"
+  ],
+  "sources": [
+   "general",
+   "prosea"
+  ]
+ },
+ {
+  "id": "sauropus-androgynus",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Sauropus androgynus",
+  "names": {
+   "id": "Katuk",
+   "en": "Star gooseberry / sweet leaf",
+   "alt": [
+    "Babing",
+    "Simani"
+   ]
+  },
+  "status": "caution",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "leaf": "caution"
+  },
+  "summary": {
+   "en": "Common cooked vegetable (often for breastfeeding). Eating large amounts raw or as juice has caused serious, irreversible lung disease — eat cooked, in normal portions.",
+   "id": "Sayur masak yang umum (sering untuk ibu menyusui). Makan banyak mentah atau dijus pernah menyebabkan penyakit paru berat permanen — makan dimasak, porsi wajar."
+  },
+  "identify": {
+   "en": "Shrub with zig-zag green stems; two rows of small oval leaves, often with pale markings; small red-purple flowers under leaves.",
+   "id": "Perdu batang hijau zig-zag; daun kecil lonjong tersusun dua baris, sering berbercak pucat; bunga kecil merah keunguan di bawah daun."
+  },
+  "prepare": {
+   "en": "Cook (soup, stir-fry). Never juice raw leaves.",
+   "id": "Masak (sayur bening, tumis). Jangan dijus mentah."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "portulaca-oleracea",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Portulaca oleracea",
+  "names": {
+   "id": "Krokot",
+   "en": "Purslane",
+   "alt": [
+    "Gelang",
+    "Resereyan"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "whole": "edible"
+  },
+  "summary": {
+   "en": "Succulent weed found almost everywhere; edible raw or cooked; contains some oxalate — moderate amounts.",
+   "id": "Gulma sukulen yang ada hampir di mana-mana; dapat dimakan mentah atau dimasak; mengandung sedikit oksalat — makan secukupnya."
+  },
+  "identify": {
+   "en": "Low spreading plant with thick reddish stems and fleshy paddle-shaped leaves; tiny yellow flowers; NO milky sap.",
+   "id": "Tumbuh menjalar rendah, batang tebal kemerahan, daun tebal berdaging bentuk dayung; bunga kuning kecil; TIDAK bergetah putih."
+  },
+  "prepare": {
+   "en": "Wash; eat raw or stir-fry. If stems leak white sap, it is a spurge — discard.",
+   "id": "Cuci; makan mentah atau tumis. Bila batang mengeluarkan getah putih, itu patikan (Euphorbia) — buang."
+  },
+  "hazards": [
+   "soluble_oxalate"
+  ],
+  "lookalikes": [
+   "euphorbia-tirucalli"
+  ],
+  "sources": [
+   "fm21-76",
+   "general"
+  ]
+ },
+ {
+  "id": "amaranthus-spp",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Amaranthus spinosus / viridis",
+  "names": {
+   "id": "Bayam liar",
+   "en": "Wild amaranth",
+   "alt": [
+    "Bayam duri",
+    "Bayam hutan",
+    "Senggang cina"
+   ]
+  },
+  "status": "edible",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "seed": "edible"
+  },
+  "summary": {
+   "en": "Common weed; leaves and tiny seeds are nutritious. Cook leaves (oxalate, nitrate).",
+   "id": "Gulma umum; daun dan biji kecilnya bergizi. Masak daunnya (oksalat, nitrat)."
+  },
+  "identify": {
+   "en": "Erect herb with oval leaves; dense green flower spikes; spiny amaranth has pairs of sharp spines at leaf bases.",
+   "id": "Terna tegak, daun bulat telur; bulir bunga hijau rapat; bayam duri punya sepasang duri tajam di pangkal daun."
+  },
+  "prepare": {
+   "en": "Boil and discard water if eating large amounts. Seeds: winnow, toast, cook as porridge.",
+   "id": "Rebus dan buang airnya bila makan banyak. Biji: tampi, sangrai, masak jadi bubur."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76",
+   "general"
+  ]
+ },
+ {
+  "id": "centella-asiatica",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Centella asiatica",
+  "names": {
+   "id": "Pegagan",
+   "en": "Asiatic pennywort / gotu kola",
+   "alt": [
+    "Antanan",
+    "Kaki kuda"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "AS",
+   "TROP"
+  ],
+  "parts": {
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Creeping herb eaten raw as lalapan; low calories but adds vitamins.",
+   "id": "Terna menjalar dimakan mentah sebagai lalapan; rendah kalori tetapi menambah vitamin."
+  },
+  "identify": {
+   "en": "Creeper with kidney-shaped, round-toothed leaves on long stalks, rooting at nodes in damp ground.",
+   "id": "Menjalar, daun bentuk ginjal bergerigi tumpul bertangkai panjang, berakar di buku-buku di tanah lembap."
+  },
+  "prepare": {
+   "en": "Wash well (snails and slugs live in damp places); eat raw or cooked.",
+   "id": "Cuci bersih (siput hidup di tempat lembap); makan mentah atau dimasak."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "cosmos-caudatus",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Cosmos caudatus",
+  "names": {
+   "id": "Kenikir",
+   "en": "King's salad",
+   "alt": [
+    "Ulam raja"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "shoot": "edible"
+  },
+  "summary": {
+   "en": "Aromatic garden herb; young shoots eaten raw or blanched.",
+   "id": "Tanaman aromatik pekarangan; pucuk muda dimakan mentah atau direbus sebentar."
+  },
+  "identify": {
+   "en": "Herb with finely divided feathery leaves and pink/purple daisy flowers; strong resinous smell.",
+   "id": "Terna dengan daun terbelah halus seperti bulu, bunga mirip aster merah muda/ungu; bau khas tajam."
+  },
+  "prepare": {
+   "en": "Blanch for urap or eat raw.",
+   "id": "Rebus sebentar untuk urap atau makan mentah."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "gnetum-gnemon",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Gnetum gnemon",
+  "names": {
+   "id": "Melinjo",
+   "en": "Gnetum / melinjo",
+   "alt": [
+    "Tangkil",
+    "Belinjo",
+    "So (daun)"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "flower": "edible",
+   "seed": "edible",
+   "fruit_skin": "edible"
+  },
+  "summary": {
+   "en": "Leaves (daun so), catkins, fruit skins and seeds are all food. High in purines — people with gout should limit.",
+   "id": "Daun (so), bunga, kulit buah, dan biji semuanya pangan. Tinggi purin — penderita asam urat batasi."
+  },
+  "identify": {
+   "en": "Straight tree with glossy opposite oval leaves; seeds in clusters turning yellow-orange to red.",
+   "id": "Pohon lurus berdaun lonjong mengilap berhadapan; biji bergerombol menguning-oranye hingga merah."
+  },
+  "prepare": {
+   "en": "Cook leaves in soups; boil or roast seeds; flatten into emping.",
+   "id": "Masak daun untuk sayur; rebus atau sangrai biji; pipihkan jadi emping."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "bamboo-shoots",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Bambusa / Dendrocalamus / Gigantochloa spp.",
+  "names": {
+   "id": "Rebung",
+   "en": "Bamboo shoots",
+   "alt": [
+    "Iwung",
+    "Tunas bambu"
+   ]
+  },
+  "status": "processing",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "AS",
+   "TROP"
+  ],
+  "parts": {
+   "shoot": "processing"
+  },
+  "summary": {
+   "en": "Abundant in wet season; raw shoots release cyanide. Safe after peeling and boiling.",
+   "id": "Melimpah di musim hujan; rebung mentah melepas sianida. Aman setelah dikupas dan direbus."
+  },
+  "identify": {
+   "en": "Cone-shaped young shoots emerging from bamboo clumps, wrapped in hairy sheaths (hairs irritate skin).",
+   "id": "Tunas kerucut yang muncul dari rumpun bambu, terbungkus pelepah berbulu (bulunya gatal)."
+  },
+  "prepare": {
+   "en": "Strip sheaths (gloves), slice thin, boil uncovered 20+ minutes in plenty of water, discard water; boil again if still bitter.",
+   "id": "Kupas pelepah (pakai sarung tangan), iris tipis, rebus tanpa tutup 20 menit lebih dengan banyak air, buang airnya; rebus ulang bila masih pahit."
+  },
+  "hazards": [
+   "cyanogenic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general",
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "crassocephalum-crepidioides",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Crassocephalum crepidioides",
+  "names": {
+   "id": "Sintrong",
+   "en": "Redflower ragleaf / fireweed",
+   "alt": [
+    "Jambrong",
+    "Jonggrang"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "leaf": "caution"
+  },
+  "summary": {
+   "en": "Common weed eaten as lalapan/cooked; contains liver-toxic pyrrolizidine alkaloids — fine occasionally, not as a daily staple.",
+   "id": "Gulma umum dimakan sebagai lalapan/dimasak; mengandung alkaloid pirolizidin perusak hati — sesekali boleh, bukan makanan harian."
+  },
+  "identify": {
+   "en": "Soft herb to 1 m; toothed leaves; drooping orange-red tassel flowers; fluffy white seed heads.",
+   "id": "Terna lunak hingga 1 m; daun bergerigi; bunga oranye-merah menunduk seperti jumbai; kepala biji putih berbulu."
+  },
+  "prepare": {
+   "en": "Cook; limit amounts; avoid in pregnancy and for young children.",
+   "id": "Masak; batasi jumlah; hindari untuk ibu hamil dan anak kecil."
+  },
+  "hazards": [
+   "pyrrolizidine"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "talinum-paniculatum",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Talinum paniculatum",
+  "names": {
+   "id": "Som jawa",
+   "en": "Jewels of Opar",
+   "alt": [
+    "Ginseng jawa",
+    "Kolesom"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "root": "edible"
+  },
+  "summary": {
+   "en": "Easy-to-grow succulent green; leaves cooked or raw.",
+   "id": "Sayuran sukulen mudah ditanam; daun dimasak atau mentah."
+  },
+  "identify": {
+   "en": "Fleshy oval leaves; airy sprays of tiny pink flowers and round orange-red seed capsules.",
+   "id": "Daun lonjong tebal berdaging; malai bunga kecil merah muda dan buah bulat oranye-merah."
+  },
+  "prepare": {
+   "en": "Stir-fry or add to soup.",
+   "id": "Tumis atau masukkan ke sayur."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "basella-alba",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Basella alba",
+  "names": {
+   "id": "Gendola",
+   "en": "Malabar spinach",
+   "alt": [
+    "Remayong"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "AS",
+   "TROP"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "shoot": "edible"
+  },
+  "summary": {
+   "en": "Climbing spinach thriving in heat and rain; mucilaginous leaves.",
+   "id": "Bayam merambat yang subur di panas dan hujan; daun berlendir."
+  },
+  "identify": {
+   "en": "Twining vine with thick glossy heart-shaped leaves, green or red stems; small dark purple berries.",
+   "id": "Merambat, daun tebal mengilap bentuk jantung, batang hijau atau merah; buah buni kecil ungu tua."
+  },
+  "prepare": {
+   "en": "Cook as spinach.",
+   "id": "Masak seperti bayam."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "leucaena-leucocephala",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Leucaena leucocephala",
+  "names": {
+   "id": "Lamtoro",
+   "en": "White leadtree / ipil-ipil",
+   "alt": [
+    "Petai cina",
+    "Kemlandingan",
+    "Pete selong"
+   ]
+  },
+  "status": "caution",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "seed_young": "caution",
+   "leaf": "caution"
+  },
+  "summary": {
+   "en": "Young seeds are eaten in small amounts (botok, lalapan). Contains mimosine — large or prolonged intake causes hair loss.",
+   "id": "Biji muda dimakan sedikit (botok, lalapan). Mengandung mimosin — konsumsi banyak atau lama menyebabkan rambut rontok."
+  },
+  "identify": {
+   "en": "Small tree with feathery twice-divided leaves; white pom-pom flowers; flat brown pods in clusters.",
+   "id": "Pohon kecil, daun majemuk menyirip ganda halus; bunga bulat putih seperti bola; polong pipih cokelat bergerombol."
+  },
+  "prepare": {
+   "en": "Use small amounts of young green seeds; cook or ferment (tempe lamtoro).",
+   "id": "Gunakan sedikit biji muda; masak atau fermentasi (tempe lamtoro)."
+  },
+  "hazards": [
+   "mimosine"
+  ],
+  "lookalikes": [
+   "moringa-oleifera"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "sesbania-grandiflora",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Sesbania grandiflora",
+  "names": {
+   "id": "Turi",
+   "en": "Agati / hummingbird tree",
+   "alt": [
+    "Toroy"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA",
+   "AS"
+  ],
+  "parts": {
+   "flower": "edible",
+   "leaf": "edible",
+   "pod_young": "edible"
+  },
+  "summary": {
+   "en": "Large white or red flowers, young leaves and pods are cooked vegetables (pecel).",
+   "id": "Bunga besar putih atau merah, daun muda, dan polong muda dimasak sebagai sayur (pecel)."
+  },
+  "identify": {
+   "en": "Fast, short-lived tree; feathery leaves; big curved banana-shaped flowers; long thin pods.",
+   "id": "Pohon cepat tumbuh berumur pendek; daun menyirip; bunga besar melengkung seperti pisang; polong panjang tipis."
+  },
+  "prepare": {
+   "en": "Remove the bitter centre of flowers; blanch or steam.",
+   "id": "Buang bagian tengah bunga yang pahit; rebus sebentar atau kukus."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "physalis-angulata",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Physalis angulata",
+  "names": {
+   "id": "Ciplukan",
+   "en": "Cutleaf groundcherry",
+   "alt": [
+    "Ceplukan",
+    "Keceplokan",
+    "Leletop"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit_ripe": "edible",
+   "fruit_unripe": "toxic",
+   "leaf": "toxic"
+  },
+  "summary": {
+   "en": "Ripe golden berries inside papery husks are sweet and safe; green berries and leaves contain nightshade toxins.",
+   "id": "Buah kuning matang di dalam kelopak kertas manis dan aman; buah hijau dan daun mengandung racun golongan terung."
+  },
+  "identify": {
+   "en": "Small herb; lantern-like papery husk around a round berry that turns yellow-orange when ripe.",
+   "id": "Terna kecil; kelopak tipis seperti lampion membungkus buah bulat yang menguning saat matang."
+  },
+  "prepare": {
+   "en": "Eat only fully ripe yellow berries; discard husk.",
+   "id": "Makan hanya buah kuning yang benar-benar matang; buang kelopaknya."
+  },
+  "hazards": [
+   "solanine"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "solanum-nigrum",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Solanum nigrum / americanum",
+  "names": {
+   "id": "Leunca",
+   "en": "Black nightshade",
+   "alt": [
+    "Ranti",
+    "Anti"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "fruit": "caution",
+   "leaf": "caution"
+  },
+  "summary": {
+   "en": "Cultivated leunca berries are eaten raw in West Java and cooked leaves widely, but wild nightshades vary in toxin levels. Unknown wild plants: eat only fully ripe black berries and cooked leaves; stop if bitter.",
+   "id": "Buah leunca budidaya dimakan mentah di Jawa Barat dan daunnya dimasak, tetapi terung-terungan liar kadar racunnya bervariasi. Tanaman liar: makan hanya buah hitam matang dan daun yang dimasak; hentikan bila pahit."
+  },
+  "identify": {
+   "en": "Branching herb; oval leaves; small white star flowers with yellow centre; clusters of pea-sized berries (green → black).",
+   "id": "Terna bercabang; daun bulat telur; bunga bintang kecil putih bertengah kuning; buah sebesar kacang polong bergerombol (hijau → hitam)."
+  },
+  "prepare": {
+   "en": "Boil leaves and discard water.",
+   "id": "Rebus daun dan buang airnya."
+  },
+  "hazards": [
+   "solanine"
+  ],
+  "lookalikes": [
+   "datura-metel"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "solanum-torvum",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Solanum torvum",
+  "names": {
+   "id": "Takokak",
+   "en": "Turkey berry",
+   "alt": [
+    "Cepoka",
+    "Terung pipit",
+    "Pokak"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Pea-sized green fruit eaten raw (lalapan) or cooked in sambal and curries.",
+   "id": "Buah hijau sebesar kelereng kecil dimakan mentah (lalapan) atau dimasak dalam sambal dan sayur."
+  },
+  "identify": {
+   "en": "Prickly shrub; large lobed hairy leaves; white star flowers; clusters of round green berries.",
+   "id": "Perdu berduri; daun besar bercuping berbulu; bunga bintang putih; buah bulat hijau bergerombol."
+  },
+  "prepare": {
+   "en": "Eat green fruits raw or cooked. Do not confuse with other wild Solanum species with yellow or orange fruits.",
+   "id": "Makan buah hijau mentah atau dimasak. Jangan tertukar dengan Solanum liar lain yang buahnya kuning atau oranye."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "solanum-nigrum"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "typha-spp",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Typha angustifolia / latifolia",
+  "names": {
+   "id": "Lembang",
+   "en": "Cattail / bulrush",
+   "alt": [
+    "Ekor kucing",
+    "Obor-obor",
+    "Purun"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "rhizome": "edible",
+   "shoot": "edible",
+   "pollen": "edible"
+  },
+  "summary": {
+   "en": "Classic survival plant of marshes worldwide: starchy rhizomes, tender shoot cores, pollen as flour. Avoid polluted water.",
+   "id": "Tumbuhan bertahan hidup klasik di rawa seluruh dunia: rimpang berpati, hati pucuk lunak, serbuk sari sebagai tepung. Hindari air tercemar."
+  },
+  "identify": {
+   "en": "Tall grass-like leaves in standing water; brown sausage-shaped flower spike on a stiff stalk.",
+   "id": "Daun tinggi seperti rumput di genangan air; bunga cokelat bentuk sosis di tangkai kaku."
+  },
+  "prepare": {
+   "en": "Peel shoots and eat the white core cooked. Crush rhizomes in water to release starch; settle and cook.",
+   "id": "Kupas pucuk dan makan hati putihnya yang dimasak. Remas rimpang di air untuk mengeluarkan pati; endapkan dan masak."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "nelumbo-nucifera",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Nelumbo nucifera",
+  "names": {
+   "id": "Teratai (lotus)",
+   "en": "Sacred lotus",
+   "alt": [
+    "Seroja",
+    "Padma"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "AS"
+  ],
+  "parts": {
+   "rhizome": "edible",
+   "seed": "edible",
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Rhizomes and seeds are starchy and nutritious; cook because pond plants can carry flukes.",
+   "id": "Rimpang dan biji berpati dan bergizi; masak karena tanaman kolam dapat membawa cacing."
+  },
+  "identify": {
+   "en": "Round water-repellent leaves held above water; large pink/white flowers; shower-head seed pods.",
+   "id": "Daun bulat anti-air menjulang di atas air; bunga besar merah muda/putih; polong biji seperti kepala pancuran."
+  },
+  "prepare": {
+   "en": "Boil rhizome slices; boil or roast seeds (remove bitter green germ).",
+   "id": "Rebus irisan rimpang; rebus atau sangrai biji (buang lembaga hijau yang pahit)."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "nymphaea-spp",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Nymphaea spp.",
+  "names": {
+   "id": "Tunjung",
+   "en": "Water lily",
+   "alt": [
+    "Teratai kecil",
+    "Bunga bakung air"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "seed": "edible",
+   "rhizome": "edible",
+   "stalk": "edible"
+  },
+  "summary": {
+   "en": "Seeds and rhizomes are cooked starch foods; flower stalks are a vegetable in parts of SE Asia.",
+   "id": "Biji dan rimpang adalah pangan berpati yang dimasak; tangkai bunga dijadikan sayur di sebagian Asia Tenggara."
+  },
+  "identify": {
+   "en": "Floating round leaves with a deep slit; flowers on or near the water surface.",
+   "id": "Daun bulat mengapung dengan celah dalam; bunga di atau dekat permukaan air."
+  },
+  "prepare": {
+   "en": "Boil or roast; never raw from stagnant water.",
+   "id": "Rebus atau bakar; jangan mentah dari air tergenang."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "seaweeds",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Eucheuma, Gracilaria, Caulerpa, Ulva spp.",
+  "names": {
+   "id": "Rumput laut",
+   "en": "Edible seaweeds",
+   "alt": [
+    "Latoh",
+    "Anggur laut",
+    "Agar-agar"
+   ]
+  },
+  "status": "caution",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "whole": "caution"
+  },
+  "summary": {
+   "en": "Most firm green, red and brown seaweeds attached to rocks are edible and rich in minerals. Avoid slimy blue-green mats (cyanobacteria), seaweed near sewage, and raw Gracilaria (rare serious poisonings).",
+   "id": "Sebagian besar rumput laut hijau, merah, dan cokelat yang kokoh menempel di batu dapat dimakan dan kaya mineral. Hindari lapisan berlendir hijau-biru (sianobakteri), rumput laut dekat limbah, dan Gracilaria mentah (pernah menyebabkan keracunan serius)."
+  },
+  "identify": {
+   "en": "Collect living seaweed attached to rocks or farms, not rotting washed-up piles.",
+   "id": "Ambil rumput laut hidup yang menempel di batu atau budidaya, bukan tumpukan busuk di pantai."
+  },
+  "prepare": {
+   "en": "Rinse in fresh water; boil or blanch. Large amounts of brown kelp can give too much iodine.",
+   "id": "Bilas air tawar; rebus atau seduh. Rumput laut cokelat dalam jumlah besar dapat kelebihan yodium."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76",
+   "general"
+  ]
+ }
+]

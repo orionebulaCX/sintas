@@ -1,0 +1,113 @@
+import { useMemo, useState, useEffect } from 'react';
+import { data } from '../lib/data';
+import { search, norm } from '../lib/search';
+import { useStore } from '../lib/store';
+import { go, href, type Route } from '../router';
+import { Icon, Pill, Famine, statusOrder, subOrder } from '../components';
+import { L, t, groupLabel, statusShort, getLang } from '../i18n';
+import type { Species, Substance } from '../types';
+import { GuideList } from './Guides';
+
+export default function IndexPage({ route }: { route: Route }) {
+  const d = useStore(data);
+  const qp = route.query;
+  const [q, setQ] = useState(qp.get('q') || '');
+  useEffect(() => setQ(qp.get('q') || ''), [qp.get('q')]);
+  const tab = qp.get('tab') === 'subs' ? 'subs' : qp.get('tab') === 'guides' ? 'guides' : 'living';
+  const st = new Set((qp.get('st') || '').split(',').filter(Boolean));
+  const k = qp.get('k') || '';
+  const reg = qp.get('reg') || '';
+  const sort = qp.get('sort') || 'az';
+  const lang = getLang();
+
+  const set = (patch: Record<string, string | undefined>) => {
+    const next: Record<string, string | undefined> = { q: q || undefined, tab, st: [...st].join(','), k, reg, sort, ...patch };
+    go('index', next, true);
+  };
+  const toggleSt = (s: string) => { const n = new Set(st); n.has(s) ? n.delete(s) : n.add(s); set({ st: [...n].join(',') }); };
+
+  const items = useMemo(() => {
+    if (q.trim()) return search(q).map((h) => ({ kind: h.kind, item: h.item })) as ({ kind: 'species'; item: Species } | { kind: 'substance'; item: Substance })[];
+    if (tab === 'subs') {
+      return [...d.substances.values()]
+        .filter((s) => !st.size || st.has(s.status))
+        .sort((a, b) => subOrder.indexOf(b.status) - subOrder.indexOf(a.status) || L(a.names).localeCompare(L(b.names)))
+        .map((item) => ({ kind: 'substance' as const, item }));
+    }
+    const name = (s: Species) => norm(lang === 'id' ? s.names.id : s.names.en);
+    return [...d.species.values()]
+      .filter((s) => (!st.size || st.has(s.status)) && (!k || s.kingdom === k) && (!reg || s.regions.includes(reg)))
+      .sort((a, b) => (sort === 'famine' ? b.famine - a.famine : 0) || name(a).localeCompare(name(b)))
+      .map((item) => ({ kind: 'species' as const, item }));
+  }, [d, q, tab, qp.toString(), lang]);
+
+  return (
+    <>
+      <div className="sticky">
+        <form className="search" role="search" onSubmit={(e) => { e.preventDefault(); set({ q: q || undefined }); (document.activeElement as HTMLElement)?.blur(); }}>
+          <Icon.search />
+          <label className="sr" htmlFor="idx-q">{t('heroQ')}</label>
+          <input id="idx-q" type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder={t('searchPh')} autoComplete="off" enterKeyHint="search" />
+        </form>
+      </div>
+
+      {!q.trim() && (
+        <>
+          <div className="seg" role="group">
+            <button aria-pressed={tab === 'living'} onClick={() => set({ tab: 'living', st: '' })}>{t('living')}</button>
+            <button aria-pressed={tab === 'subs'} onClick={() => set({ tab: 'subs', st: '' })}>{t('substances')}</button>
+            <button aria-pressed={tab === 'guides'} onClick={() => set({ tab: 'guides', st: '' })}>{t('guides')}</button>
+          </div>
+          {tab === 'guides' && <GuideList embedded />}
+          {tab !== 'guides' && <div className="chips" role="group" aria-label="status">
+            {(tab === 'subs' ? subOrder : statusOrder).map((s) => (
+              <button key={s} className={`chip c-${s}`} aria-pressed={st.has(s)} onClick={() => toggleSt(s)}><span className="dot" />{L(statusShort[s])}</button>
+            ))}
+          </div>}
+          {tab === 'living' && (
+            <div className="chips">
+              {[['', t('all')], ['plant', t('plants')], ['fungus', t('fungi')], ['animal', t('animals')]].map(([v, lbl]) => (
+                <button key={v} className="chip" aria-pressed={k === v} onClick={() => set({ k: v })}>{lbl}</button>
+              ))}
+              <button className="chip" aria-pressed={reg === 'ID'} onClick={() => set({ reg: reg === 'ID' ? '' : 'ID' })}>{t('regionID')}</button>
+              <button className="chip" aria-pressed={sort === 'famine'} onClick={() => set({ sort: sort === 'famine' ? 'az' : 'famine' })}>{t('sortFamine')}</button>
+            </div>
+          )}
+        </>
+      )}
+
+      {(tab !== 'guides' || q.trim()) && <p className="count" aria-live="polite">{items.length} {t('results')}</p>}
+      {!items.length && (tab !== 'guides' || q.trim()) && <p className="muted">{t('noResults')}</p>}
+      <ul className="list" hidden={tab === 'guides' && !q.trim()}>
+        {items.map((h) =>
+          h.kind === 'species' ? (
+            <li key={'s' + h.item.id}>
+              <a className={`row c-${h.item.status}`} href={href('s/' + h.item.id)}>
+                <span className="bar" />
+                <span>
+                  <span className="t">{lang === 'id' ? h.item.names.id : h.item.names.en}</span>
+                  <span className="s"><i>{h.item.sci}</i> — {L(groupLabel[h.item.group])}</span>
+                </span>
+                <span style={{ textAlign: 'right' }}>
+                  <Pill status={h.item.status} />
+                  {h.item.famine > 0 && <div style={{ marginTop: 6 }}><Famine value={h.item.famine} /></div>}
+                </span>
+              </a>
+            </li>
+          ) : (
+            <li key={'x' + h.item.id}>
+              <a className={`row c-${h.item.status}`} href={href('x/' + h.item.id)}>
+                <span className="bar" />
+                <span>
+                  <span className="t">{L(h.item.names)}</span>
+                  <span className="s">{t('substances')}</span>
+                </span>
+                <Pill status={h.item.status} />
+              </a>
+            </li>
+          ),
+        )}
+      </ul>
+    </>
+  );
+}

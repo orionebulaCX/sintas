@@ -1,0 +1,623 @@
+[
+ {
+  "id": "boiled-water",
+  "category": "water",
+  "status": "safe",
+  "names": {
+   "en": "Boiled water",
+   "id": "Air rebus"
+  },
+  "summary": {
+   "en": "The most reliable way to kill germs in water. Does not remove chemicals, salt or heavy metals.",
+   "id": "Cara paling andal membunuh kuman dalam air. Tidak menghilangkan bahan kimia, garam, atau logam berat."
+  },
+  "use": {
+   "en": "Let cloudy water settle and filter through cloth first. Bring to a rolling boil for 1 minute (3 minutes above 2,000 m). Cool covered; store in clean covered containers.",
+   "id": "Endapkan air keruh dan saring dengan kain dulu. Didihkan bergolak 1 menit (3 menit di atas 2.000 m). Dinginkan tertutup; simpan di wadah bersih tertutup."
+  },
+  "hazards": [],
+  "sources": [
+   "who-boil",
+   "cdc-water"
+  ]
+ },
+ {
+  "id": "ors-oralit",
+  "category": "medical",
+  "status": "safe",
+  "names": {
+   "en": "Oral rehydration solution (ORS)",
+   "id": "Oralit (cairan rehidrasi)"
+  },
+  "summary": {
+   "en": "Life-saving for diarrhoea, vomiting and heat illness. Use sachets when available; home recipe otherwise.",
+   "id": "Menyelamatkan nyawa saat diare, muntah, dan sakit akibat panas. Gunakan sachet bila ada; bila tidak, resep rumahan."
+  },
+  "use": {
+   "en": "Home recipe: 1 litre of safe water + 6 level teaspoons sugar + ½ level teaspoon salt; stir until dissolved. Give small frequent sips; use within 24 hours. Children with diarrhoea: also give zinc tablets if available and keep breastfeeding.",
+   "id": "Resep rumahan: 1 liter air matang + 6 sendok teh peres gula + ½ sendok teh peres garam; aduk sampai larut. Beri sedikit-sedikit tapi sering; habiskan dalam 24 jam. Anak diare: beri juga tablet zinc bila ada dan tetap menyusui."
+  },
+  "hazards": [],
+  "sources": [
+   "who-ors"
+  ]
+ },
+ {
+  "id": "coconut-water",
+  "category": "water",
+  "status": "safe",
+  "names": {
+   "en": "Young coconut water",
+   "id": "Air kelapa muda"
+  },
+  "summary": {
+   "en": "Sterile inside an unopened nut; good short-term hydration. Not a full replacement for ORS in severe dehydration.",
+   "id": "Steril di dalam buah yang belum dibuka; baik untuk hidrasi jangka pendek. Bukan pengganti penuh oralit pada dehidrasi berat."
+  },
+  "use": {
+   "en": "Open with a clean blade and drink promptly.",
+   "id": "Buka dengan pisau bersih dan segera minum."
+  },
+  "hazards": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "bleach-disinfection",
+  "category": "water",
+  "status": "caution",
+  "names": {
+   "en": "Household bleach for water disinfection",
+   "id": "Pemutih (klorin) untuk disinfeksi air"
+  },
+  "summary": {
+   "en": "Plain unscented bleach (sodium hypochlorite ~5–8%) disinfects clear water when dosed correctly. Concentrated bleach is corrosive.",
+   "id": "Pemutih biasa tanpa pewangi (natrium hipoklorit ~5–8%) mendisinfeksi air jernih bila takarannya tepat. Pemutih pekat bersifat korosif."
+  },
+  "use": {
+   "en": "Check the label: plain, unscented. Add 2 drops per litre of clear water (4 drops if cloudy or very cold), mix, wait 30 minutes. A faint chlorine smell should remain; if not, repeat and wait 15 more minutes. Never mix bleach with other cleaners.",
+   "id": "Periksa label: polos, tanpa pewangi. Tambahkan 2 tetes per liter air jernih (4 tetes bila keruh atau sangat dingin), aduk, tunggu 30 menit. Harus tersisa sedikit bau klorin; bila tidak, ulangi dan tunggu 15 menit lagi. Jangan mencampur pemutih dengan pembersih lain."
+  },
+  "hazards": [
+   "corrosive"
+  ],
+  "sources": [
+   "cdc-water"
+  ]
+ },
+ {
+  "id": "vinegar",
+  "category": "household",
+  "status": "safe",
+  "names": {
+   "en": "Vinegar",
+   "id": "Cuka dapur"
+  },
+  "summary": {
+   "en": "First aid for box jellyfish stings (stops undischarged stinging cells); food preservation (pickling).",
+   "id": "Pertolongan pertama sengatan ubur-ubur kotak (menghentikan sel penyengat yang belum pecah); pengawetan makanan (acar)."
+  },
+  "use": {
+   "en": "Pour over tentacles for 30+ seconds. Do not drink concentrated acetic acid (cuka biang/ 25% or more) — it is corrosive.",
+   "id": "Siram tentakel minimal 30 detik. Jangan minum cuka biang/pekat (25% atau lebih) — bersifat korosif."
+  },
+  "hazards": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "salt",
+  "category": "food",
+  "status": "safe",
+  "names": {
+   "en": "Salt",
+   "id": "Garam"
+  },
+  "summary": {
+   "en": "Essential for preserving fish/meat, making ORS and replacing sweat losses. Too much without water is harmful.",
+   "id": "Penting untuk mengawetkan ikan/daging, membuat oralit, dan mengganti garam yang hilang lewat keringat. Terlalu banyak tanpa air berbahaya."
+  },
+  "use": {
+   "en": "Store in sealed containers; iodised salt also prevents goitre.",
+   "id": "Simpan di wadah tertutup; garam beryodium juga mencegah gondok."
+  },
+  "hazards": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "honey",
+  "category": "food",
+  "status": "caution",
+  "names": {
+   "en": "Honey",
+   "id": "Madu"
+  },
+  "summary": {
+   "en": "Long-lasting energy food and wound dressing — but NEVER give honey to babies under 1 year (infant botulism).",
+   "id": "Pangan energi tahan lama dan pembalut luka — tetapi JANGAN beri madu pada bayi di bawah 1 tahun (botulisme bayi)."
+  },
+  "use": {
+   "en": "Store sealed; crystallised honey is still good.",
+   "id": "Simpan tertutup; madu yang mengkristal tetap baik."
+  },
+  "hazards": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "activated-charcoal",
+  "category": "medical",
+  "status": "caution",
+  "names": {
+   "en": "Activated charcoal",
+   "id": "Arang aktif (norit)"
+  },
+  "summary": {
+   "en": "Can bind some swallowed poisons but only helps if given early and is useless for corrosives, fuels, alcohols, iron and lithium. Never give to a drowsy person (choking/aspiration). Ordinary cooking charcoal is NOT a substitute.",
+   "id": "Dapat mengikat sebagian racun yang tertelan tetapi hanya membantu bila diberikan dini dan tidak berguna untuk bahan korosif, bahan bakar, alkohol, besi, dan litium. Jangan beri pada orang yang mengantuk (tersedak). Arang masak biasa BUKAN penggantinya."
+  },
+  "use": {
+   "en": "Use only on advice from a doctor or poison centre (Halo BPOM 1500533).",
+   "id": "Gunakan hanya atas saran dokter atau sentra informasi keracunan (Halo BPOM 1500533)."
+  },
+  "hazards": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "ash-lye",
+  "category": "household",
+  "status": "caution",
+  "names": {
+   "en": "Wood ash / ash water (lye)",
+   "id": "Abu dapur / air abu"
+  },
+  "summary": {
+   "en": "Traditional helper for detoxifying gadung and processing foods; also useful for cleaning. Concentrated ash water is caustic to eyes and skin.",
+   "id": "Bahan tradisional untuk menghilangkan racun gadung dan mengolah makanan; juga untuk membersihkan. Air abu pekat bersifat kaustik bagi mata dan kulit."
+  },
+  "use": {
+   "en": "Use clean ash from untreated wood only (not from plastic, painted wood or oleander). Rinse foods thoroughly afterwards.",
+   "id": "Gunakan abu bersih dari kayu biasa (bukan dari plastik, kayu cat, atau oleander). Bilas makanan sampai bersih setelahnya."
+  },
+  "hazards": [
+   "corrosive"
+  ],
+  "sources": [
+   "pmc-gadung"
+  ]
+ },
+ {
+  "id": "slaked-lime",
+  "category": "household",
+  "status": "caution",
+  "names": {
+   "en": "Slaked lime (calcium hydroxide)",
+   "id": "Kapur sirih"
+  },
+  "summary": {
+   "en": "Used in cooking (crisping) and betel chewing; caustic — causes eye burns and mouth injuries in children.",
+   "id": "Dipakai memasak (agar renyah) dan menyirih; kaustik — menyebabkan luka bakar mata dan mulut pada anak."
+  },
+  "use": {
+   "en": "Keep out of reach of children. Eye contact: flush with water 20 minutes.",
+   "id": "Jauhkan dari anak. Kena mata: bilas air 20 menit."
+  },
+  "hazards": [
+   "corrosive"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "potassium-permanganate",
+  "category": "household",
+  "status": "caution",
+  "names": {
+   "en": "Potassium permanganate",
+   "id": "Kalium permanganat (PK)"
+  },
+  "summary": {
+   "en": "Very dilute (light pink) solution washes wounds and vegetables; crystals or strong solutions burn and are toxic if swallowed.",
+   "id": "Larutan sangat encer (merah muda pucat) untuk mencuci luka dan sayuran; kristal atau larutan pekat membakar dan beracun bila tertelan."
+  },
+  "use": {
+   "en": "Dissolve fully; use only pale pink solution; never let crystals touch skin or eyes.",
+   "id": "Larutkan sempurna; pakai hanya larutan merah muda pucat; jangan biarkan kristal menyentuh kulit atau mata."
+  },
+  "hazards": [
+   "corrosive"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "seawater",
+  "category": "water",
+  "status": "toxic",
+  "names": {
+   "en": "Seawater (for drinking)",
+   "id": "Air laut (untuk diminum)"
+  },
+  "summary": {
+   "en": "Drinking seawater speeds up dehydration and kidney failure. Never drink it, even mixed. Desalinate by distillation (solar still or boiling with condensation).",
+   "id": "Minum air laut mempercepat dehidrasi dan gagal ginjal. Jangan diminum, walau dicampur. Tawarkan dengan penyulingan (penyuling tenaga surya atau perebusan dengan pengembunan)."
+  },
+  "use": {
+   "en": "Distil: boil seawater and collect the steam on a cool lid/cloth, letting drips run into a clean container.",
+   "id": "Suling: rebus air laut dan tampung uapnya pada tutup/kain dingin, alirkan tetesannya ke wadah bersih."
+  },
+  "hazards": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "urine",
+  "category": "water",
+  "status": "toxic",
+  "names": {
+   "en": "Urine (for drinking)",
+   "id": "Urine (untuk diminum)"
+  },
+  "summary": {
+   "en": "A survival myth: urine contains salts and waste that worsen dehydration. Do not drink it; it can be distilled like seawater.",
+   "id": "Mitos bertahan hidup: urine mengandung garam dan zat buangan yang memperparah dehidrasi. Jangan diminum; dapat disuling seperti air laut."
+  },
+  "use": {
+   "en": "—",
+   "id": "—"
+  },
+  "hazards": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "floodwater",
+  "category": "water",
+  "status": "toxic",
+  "names": {
+   "en": "Floodwater",
+   "id": "Air banjir"
+  },
+  "summary": {
+   "en": "Contains sewage, rat urine (leptospirosis), fuel and chemicals; hides open drains and electric hazards.",
+   "id": "Mengandung limbah, urine tikus (leptospirosis), bahan bakar, dan bahan kimia; menyembunyikan selokan terbuka dan bahaya listrik."
+  },
+  "use": {
+   "en": "Never drink, cook with or wash dishes in it. Wear boots; cover wounds; wash skin with soap after contact.",
+   "id": "Jangan diminum, untuk memasak, atau mencuci piring. Pakai sepatu bot; tutup luka; cuci kulit dengan sabun setelah kontak."
+  },
+  "hazards": [
+   "zoonosis"
+  ],
+  "sources": [
+   "cdc-lepto"
+  ]
+ },
+ {
+  "id": "methanol",
+  "category": "chemical",
+  "status": "deadly",
+  "names": {
+   "en": "Methanol (bootleg 'oplosan' liquor, spirits, thinner)",
+   "id": "Metanol (miras oplosan, spiritus, tiner)"
+  },
+  "summary": {
+   "en": "Cheap illegal liquor mixed with methanol kills and blinds dozens of people in Indonesia every year. Methyl alcohol is also in spiritus fuel, thinner and some counterfeit hand sanitizers.",
+   "id": "Miras ilegal murah yang dicampur metanol menewaskan dan membutakan puluhan orang di Indonesia setiap tahun. Metanol juga ada di spiritus, tiner, dan sebagian hand sanitizer palsu."
+  },
+  "use": {
+   "en": "Never drink unlabelled or homemade spirits. Never store fuels in drink bottles.",
+   "id": "Jangan minum minuman keras tanpa label atau buatan rumahan. Jangan simpan bahan bakar di botol minuman."
+  },
+  "hazards": [
+   "methanol"
+  ],
+  "sources": [
+   "msf-methanol"
+  ]
+ },
+ {
+  "id": "carbon-monoxide",
+  "category": "gas",
+  "status": "deadly",
+  "names": {
+   "en": "Carbon monoxide",
+   "id": "Karbon monoksida (CO)"
+  },
+  "summary": {
+   "en": "A leading cause of post-disaster deaths: generators, charcoal stoves and engines used indoors or in tents.",
+   "id": "Penyebab utama kematian pascabencana: genset, tungku arang, dan mesin yang dipakai di dalam ruangan atau tenda."
+  },
+  "use": {
+   "en": "Run generators outdoors, at least 6 m from doors and windows, exhaust pointing away.",
+   "id": "Nyalakan genset di luar, minimal 6 m dari pintu dan jendela, knalpot mengarah menjauh."
+  },
+  "hazards": [
+   "carbon_monoxide"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "volcanic-gas",
+  "category": "gas",
+  "status": "deadly",
+  "names": {
+   "en": "Volcanic gases (CO₂, H₂S, SO₂)",
+   "id": "Gas vulkanik (CO₂, H₂S, SO₂)"
+  },
+  "summary": {
+   "en": "Heavy CO₂ collects invisibly in hollows and valleys near craters — in 1979 it killed 149 people on the Dieng Plateau. Rotten-egg smell (H₂S) can vanish at deadly levels.",
+   "id": "CO₂ yang berat berkumpul tak terlihat di cekungan dan lembah dekat kawah — pada 1979 menewaskan 149 orang di Dataran Tinggi Dieng. Bau telur busuk (H₂S) dapat hilang pada kadar mematikan."
+  },
+  "use": {
+   "en": "Obey crater closures; avoid low ground near vents, especially at night and in still air; do not rush into a hollow to rescue a collapsed person without breathing protection.",
+   "id": "Patuhi penutupan kawah; hindari dataran rendah dekat lubang gas, terutama malam hari dan saat angin tenang; jangan terburu-buru masuk cekungan menolong orang yang pingsan tanpa pelindung napas."
+  },
+  "hazards": [
+   "carbon_monoxide"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "volcanic-ash",
+  "category": "environment",
+  "status": "caution",
+  "names": {
+   "en": "Volcanic ash",
+   "id": "Abu vulkanik"
+  },
+  "summary": {
+   "en": "Abrasive glass particles that irritate lungs and eyes, contaminate water tanks and collapse roofs when wet.",
+   "id": "Partikel kaca kasar yang mengiritasi paru dan mata, mencemari tandon air, dan meruntuhkan atap saat basah."
+  },
+  "use": {
+   "en": "Wear N95/KN95 masks and goggles; cover water tanks; disconnect rainwater downpipes; clear roofs carefully (wear harness); wash produce.",
+   "id": "Pakai masker N95/KN95 dan kacamata pelindung; tutup tandon air; lepas pipa talang air hujan; bersihkan atap dengan hati-hati (pakai tali pengaman); cuci hasil kebun."
+  },
+  "hazards": [
+   "smoke_ash"
+  ],
+  "sources": [
+   "ivhhn"
+  ]
+ },
+ {
+  "id": "haze-smoke",
+  "category": "environment",
+  "status": "caution",
+  "names": {
+   "en": "Forest-fire haze and smoke",
+   "id": "Kabut asap kebakaran hutan"
+  },
+  "summary": {
+   "en": "Fine particles (PM2.5) from peat and forest fires cause respiratory illness; children, elderly and pregnant women are most at risk.",
+   "id": "Partikel halus (PM2.5) dari kebakaran gambut dan hutan menyebabkan ISPA; anak, lansia, dan ibu hamil paling berisiko."
+  },
+  "use": {
+   "en": "Stay indoors; create a 'clean room' with a fan and wet cloth or a DIY box-fan filter; wear N95 outdoors.",
+   "id": "Tetap di dalam rumah; buat 'ruang bersih' dengan kipas dan kain basah atau filter kipas buatan sendiri; pakai N95 di luar."
+  },
+  "hazards": [
+   "smoke_ash"
+  ],
+  "sources": [
+   "ivhhn"
+  ]
+ },
+ {
+  "id": "fuels",
+  "category": "chemical",
+  "status": "toxic",
+  "names": {
+   "en": "Kerosene, petrol, diesel",
+   "id": "Minyak tanah, bensin, solar"
+  },
+  "summary": {
+   "en": "Children swallowing fuel from drink bottles is a common emergency; fuel in the lungs causes chemical pneumonia.",
+   "id": "Anak meminum bahan bakar dari botol minuman adalah kejadian darurat yang umum; bahan bakar di paru menyebabkan radang paru kimia."
+  },
+  "use": {
+   "en": "Store in labelled containers out of reach; never siphon by mouth.",
+   "id": "Simpan di wadah berlabel, jauh dari jangkauan anak; jangan menyedot dengan mulut."
+  },
+  "hazards": [
+   "hydrocarbon"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "cleaner-mixtures",
+  "category": "chemical",
+  "status": "toxic",
+  "names": {
+   "en": "Mixed cleaning products",
+   "id": "Campuran pembersih rumah"
+  },
+  "summary": {
+   "en": "Bleach + ammonia (some glass/toilet cleaners) makes chloramine gas; bleach + acid (porcelain/toilet cleaners, vinegar) makes chlorine gas.",
+   "id": "Pemutih + amonia (sebagian pembersih kaca/kloset) menghasilkan gas kloramin; pemutih + asam (pembersih porselen/kloset, cuka) menghasilkan gas klorin."
+  },
+  "use": {
+   "en": "Use one product at a time, with ventilation. If exposed: fresh air, rinse eyes, seek care for breathing problems.",
+   "id": "Gunakan satu produk pada satu waktu, dengan ventilasi. Bila terpapar: udara segar, bilas mata, ke fasilitas kesehatan bila sesak."
+  },
+  "hazards": [
+   "corrosive"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "insecticides",
+  "category": "chemical",
+  "status": "deadly",
+  "names": {
+   "en": "Insecticides (organophosphate, carbamate)",
+   "id": "Insektisida (organofosfat, karbamat)"
+  },
+  "summary": {
+   "en": "Farm insecticides are among the most common causes of fatal poisoning in rural Asia, including accidental drinking from re-used bottles.",
+   "id": "Insektisida pertanian termasuk penyebab keracunan fatal paling umum di pedesaan Asia, termasuk tidak sengaja terminum dari botol bekas."
+  },
+  "use": {
+   "en": "Keep in original containers, locked away; never re-use containers for food or water; wash after spraying.",
+   "id": "Simpan di wadah asli, terkunci; jangan pakai ulang wadahnya untuk makanan atau air; cuci badan setelah menyemprot."
+  },
+  "hazards": [
+   "organophosphate"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "paraquat",
+  "category": "chemical",
+  "status": "deadly",
+  "names": {
+   "en": "Paraquat herbicide",
+   "id": "Herbisida parakuat"
+  },
+  "summary": {
+   "en": "A mouthful can be fatal days later from lung scarring; there is no antidote. Treat any ingestion as an emergency even if the person feels fine.",
+   "id": "Satu teguk dapat fatal beberapa hari kemudian karena paru-paru rusak; tidak ada penawar. Anggap setiap kasus tertelan sebagai darurat walau korban merasa baik."
+  },
+  "use": {
+   "en": "Go to hospital immediately; do not give oxygen unless medically directed; bring the container.",
+   "id": "Segera ke RS; jangan beri oksigen kecuali atas arahan tenaga medis; bawa kemasannya."
+  },
+  "hazards": [
+   "corrosive"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "rat-poison",
+  "category": "chemical",
+  "status": "toxic",
+  "names": {
+   "en": "Rat poison (anticoagulant)",
+   "id": "Racun tikus (antikoagulan)"
+  },
+  "summary": {
+   "en": "Causes delayed bleeding days later (gums, urine, bruises). Children commonly eat baits.",
+   "id": "Menyebabkan perdarahan tertunda beberapa hari kemudian (gusi, urine, memar). Anak sering memakan umpannya."
+  },
+  "use": {
+   "en": "Seek medical care with the packet — vitamin K is the hospital antidote.",
+   "id": "Ke fasilitas kesehatan dengan kemasannya — vitamin K adalah penawar di RS."
+  },
+  "hazards": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "mercury",
+  "category": "chemical",
+  "status": "toxic",
+  "names": {
+   "en": "Mercury (gold mining)",
+   "id": "Merkuri / air raksa (tambang emas)"
+  },
+  "summary": {
+   "en": "Burning mercury-gold amalgam releases toxic vapour; downstream fish and water accumulate methylmercury.",
+   "id": "Membakar amalgam emas-merkuri melepas uap beracun; ikan dan air di hilir menimbun metilmerkuri."
+  },
+  "use": {
+   "en": "Avoid burning amalgam indoors; avoid fish/water downstream of artisanal mines, especially for pregnant women and children.",
+   "id": "Jangan membakar amalgam di dalam rumah; hindari ikan/air di hilir tambang rakyat, terutama ibu hamil dan anak."
+  },
+  "hazards": [
+   "heavy_metal"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "mouldy-grains",
+  "category": "food",
+  "status": "toxic",
+  "names": {
+   "en": "Mouldy grains, peanuts and corn",
+   "id": "Biji-bijian, kacang tanah, jagung berjamur"
+  },
+  "summary": {
+   "en": "Aflatoxin moulds grow on damp-stored food; heat does not destroy the toxin.",
+   "id": "Kapang aflatoksin tumbuh pada makanan yang disimpan lembap; panas tidak menghancurkan racunnya."
+  },
+  "use": {
+   "en": "Sort and discard discoloured, mouldy or shrivelled kernels; dry and store high and dry.",
+   "id": "Sortir dan buang biji berubah warna, berjamur, atau keriput; keringkan dan simpan di tempat tinggi dan kering."
+  },
+  "hazards": [
+   "aflatoxin"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "damaged-cans",
+  "category": "food",
+  "status": "deadly",
+  "names": {
+   "en": "Bulging, leaking or damaged canned food",
+   "id": "Kaleng makanan menggembung, bocor, atau rusak"
+  },
+  "summary": {
+   "en": "Can contain botulinum toxin: double vision, drooping eyelids, slurred speech, difficulty swallowing, descending paralysis. Do not taste to check.",
+   "id": "Dapat mengandung racun botulinum: penglihatan ganda, kelopak mata turun, bicara pelo, sulit menelan, lumpuh dari atas ke bawah. Jangan dicicipi untuk mengecek."
+  },
+  "use": {
+   "en": "Discard bulging, rusted-through, leaking or spurting cans. Symptoms after eating home-canned/fermented food: hospital immediately (antitoxin, breathing support).",
+   "id": "Buang kaleng menggembung, berkarat tembus, bocor, atau menyembur. Gejala setelah makan makanan kaleng/fermentasi rumahan: segera ke RS (antitoksin, bantuan napas)."
+  },
+  "hazards": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "paracetamol",
+  "category": "medical",
+  "status": "caution",
+  "names": {
+   "en": "Paracetamol (acetaminophen)",
+   "id": "Parasetamol"
+  },
+  "summary": {
+   "en": "Safe at correct doses; overdose silently destroys the liver over 1–3 days. Many cold/flu products also contain it.",
+   "id": "Aman pada dosis benar; overdosis diam-diam merusak hati dalam 1–3 hari. Banyak obat flu juga mengandungnya."
+  },
+  "use": {
+   "en": "Adults: do not exceed the maximum daily dose on the label. Any suspected overdose — even if well — needs hospital care (antidote works best within 8 hours).",
+   "id": "Dewasa: jangan melebihi dosis maksimum harian pada label. Dugaan overdosis — walau tampak sehat — perlu ke RS (penawar paling efektif dalam 8 jam)."
+  },
+  "hazards": [],
+  "sources": [
+   "general"
+  ]
+ }
+]

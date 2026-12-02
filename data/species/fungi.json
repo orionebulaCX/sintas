@@ -1,0 +1,501 @@
+[
+ {
+  "id": "auricularia-spp",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Auricularia spp.",
+  "names": {
+   "id": "Jamur kuping",
+   "en": "Wood ear / jelly ear",
+   "alt": [
+    "Jamur kuping tikus",
+    "Supa lember"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "whole": "edible"
+  },
+  "summary": {
+   "en": "One of the safest wild mushrooms to recognise: rubbery, ear-shaped, no gills. Cook before eating.",
+   "id": "Salah satu jamur liar paling mudah dan aman dikenali: kenyal, bentuk telinga, tanpa bilah. Masak sebelum dimakan."
+  },
+  "identify": {
+   "en": "Brown, translucent, rubbery ear-shaped cups on dead wood; smooth or slightly veined underside; no gills, no stem.",
+   "id": "Mangkuk cokelat bening kenyal bentuk telinga di kayu mati; bagian bawah licin atau sedikit berurat; tanpa bilah, tanpa tangkai."
+  },
+  "prepare": {
+   "en": "Wash, boil 5+ minutes, then cook.",
+   "id": "Cuci, rebus 5 menit lebih, lalu masak."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "jamur-ipb",
+   "general"
+  ]
+ },
+ {
+  "id": "pleurotus-spp",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Pleurotus spp.",
+  "names": {
+   "id": "Jamur tiram",
+   "en": "Oyster mushroom",
+   "alt": [
+    "Supa tiram"
+   ]
+  },
+  "status": "caution",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "whole": "caution"
+  },
+  "summary": {
+   "en": "Widely farmed; wild ones grow in shelves on dead wood. Several look-alike shelf fungi exist — eat wild ones only with experienced confirmation.",
+   "id": "Banyak dibudidayakan; yang liar tumbuh bertingkat di kayu mati. Ada beberapa jamur rak yang mirip — makan yang liar hanya bila dipastikan orang berpengalaman."
+  },
+  "identify": {
+   "en": "Fan-shaped white/grey caps on wood; gills running down onto a short off-centre stem; white spore print; mild smell.",
+   "id": "Tudung bentuk kipas putih/abu-abu di kayu; bilah memanjang turun ke tangkai pendek di pinggir; cetak spora putih; bau lembut."
+  },
+  "hazards": [
+   "mushroom_gi"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "jamur-ipb"
+  ]
+ },
+ {
+  "id": "volvariella-volvacea",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Volvariella volvacea",
+  "names": {
+   "id": "Jamur merang",
+   "en": "Paddy straw mushroom",
+   "alt": [
+    "Supa jerami",
+    "Jamur jerami"
+   ]
+  },
+  "status": "caution",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "AS"
+  ],
+  "parts": {
+   "whole": "caution"
+  },
+  "summary": {
+   "en": "Popular and safe when farmed. Wild collecting is dangerous: the young 'egg' stage looks almost identical to deadly Amanita eggs.",
+   "id": "Populer dan aman bila hasil budidaya. Mengambil yang liar berbahaya: tahap 'telur' mudanya hampir sama dengan telur Amanita yang mematikan."
+  },
+  "identify": {
+   "en": "Grows on rice straw; grey-brown cap; pink gills at maturity and PINK spore print; cup (volva) at base, no ring on stem. Amanita: WHITE gills, white spore print, often a ring.",
+   "id": "Tumbuh di jerami; tudung abu-cokelat; bilah merah muda saat dewasa dan cetak spora MERAH MUDA; cawan (volva) di pangkal, tanpa cincin. Amanita: bilah PUTIH, spora putih, sering bercincin."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "amanita-deadly"
+  ],
+  "sources": [
+   "jamur-ipb",
+   "msd-mushroom"
+  ]
+ },
+ {
+  "id": "termitomyces-spp",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Termitomyces spp.",
+  "names": {
+   "id": "Jamur rayap",
+   "en": "Termite mushroom",
+   "alt": [
+    "Jamur barat",
+    "Supa bulan",
+    "Jamur so",
+    "Jamur tahun"
+   ]
+  },
+  "status": "caution",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA",
+   "TROP"
+  ],
+  "parts": {
+   "whole": "caution"
+  },
+  "summary": {
+   "en": "Prized wild mushroom appearing after rains; its long rooting stem connects to a termite nest. Several toxic species grow nearby at the same time.",
+   "id": "Jamur liar unggulan yang muncul setelah hujan; tangkainya yang panjang berakar menembus ke sarang rayap. Beberapa jamur beracun tumbuh di sekitarnya pada saat yang sama."
+  },
+  "identify": {
+   "en": "Cap with a pointed central nipple (perforatorium); white-pink gills; long stem continuing deep into soil as a 'root' to a termite comb. Dig to confirm the root.",
+   "id": "Tudung dengan tonjolan runcing di tengah; bilah putih-merah muda; tangkai panjang berlanjut jauh ke tanah seperti 'akar' ke sarang rayap. Gali untuk memastikan akarnya."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "amanita-deadly",
+   "chlorophyllum-molybdites"
+  ],
+  "sources": [
+   "jamur-ipb"
+  ]
+ },
+ {
+  "id": "schizophyllum-commune",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Schizophyllum commune",
+  "names": {
+   "id": "Jamur gerigit",
+   "en": "Split gill",
+   "alt": [
+    "Kulat kukur",
+    "Supa jarum"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "whole": "edible"
+  },
+  "summary": {
+   "en": "Small, tough, very common on dead wood; eaten in Kalimantan and Sumatra when cooked long.",
+   "id": "Kecil, alot, sangat umum di kayu mati; dimakan di Kalimantan dan Sumatra setelah dimasak lama."
+  },
+  "identify": {
+   "en": "Small white hairy fans on wood; underside has 'gills' that are split down the middle.",
+   "id": "Kipas putih kecil berbulu di kayu; bagian bawah ber'bilah' yang terbelah di tengah."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "jamur-ipb"
+  ]
+ },
+ {
+  "id": "puffballs",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Calvatia / Lycoperdon spp.",
+  "names": {
+   "id": "Jamur bola",
+   "en": "Puffballs",
+   "alt": [
+    "Jamur kentut"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "GL"
+  ],
+  "parts": {
+   "whole": "caution"
+  },
+  "summary": {
+   "en": "Only edible while pure white, soft and uniform inside. Always slice top to bottom: an outline of a cap and gills means a deadly Amanita egg; dark purple-black interior means a poisonous earthball.",
+   "id": "Hanya bisa dimakan saat dalamnya putih bersih, lunak, dan seragam. Selalu belah dari atas ke bawah: bila tampak bayangan tudung dan bilah berarti telur Amanita mematikan; isi ungu kehitaman berarti jamur bola beracun (Scleroderma)."
+  },
+  "identify": {
+   "en": "Round white ball without gills or stem, interior like marshmallow.",
+   "id": "Bola putih bulat tanpa bilah atau tangkai, isi seperti marshmallow."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "scleroderma-spp",
+   "amanita-deadly"
+  ],
+  "sources": [
+   "msd-mushroom"
+  ]
+ },
+ {
+  "id": "amanita-deadly",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Amanita phalloides, A. exitialis, A. virosa group",
+  "names": {
+   "id": "Amanita mematikan",
+   "en": "Death cap / destroying angels",
+   "alt": [
+    "Jamur tudung kematian",
+    "白毒伞 (A. exitialis)"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "GL",
+   "AS",
+   "ID"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Cause of most mushroom deaths worldwide. Half a cap can kill an adult. Taste is pleasant; symptoms start 6–24 hours later, when the liver is already being destroyed.",
+   "id": "Penyebab sebagian besar kematian karena jamur di dunia. Setengah tudung dapat membunuh orang dewasa. Rasanya enak; gejala muncul 6–24 jam kemudian, saat hati sudah mulai rusak."
+  },
+  "identify": {
+   "en": "White gills; white spore print; usually a skirt-like ring on the stem; a cup-like sac (volva) at the buried base — dig up the whole mushroom to see it. Caps white, green-olive or yellowish.",
+   "id": "Bilah putih; cetak spora putih; biasanya ada cincin seperti rok di tangkai; kantong seperti cawan (volva) di pangkal yang terpendam — gali seluruh jamur untuk melihatnya. Tudung putih, hijau zaitun, atau kekuningan."
+  },
+  "hazards": [
+   "amatoxin"
+  ],
+  "lookalikes": [
+   "volvariella-volvacea",
+   "termitomyces-spp",
+   "puffballs"
+  ],
+  "sources": [
+   "msd-mushroom",
+   "jamur-ipb"
+  ]
+ },
+ {
+  "id": "lepiota-small",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Lepiota spp. (small)",
+  "names": {
+   "id": "Lepiota kecil",
+   "en": "Small Lepiota / dapperlings",
+   "alt": []
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "GL",
+   "ID"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Small brown-scaled parasol mushrooms on lawns and gardens; several contain the same amatoxins as death caps.",
+   "id": "Jamur payung kecil bersisik cokelat di halaman dan kebun; beberapa mengandung amatoksin yang sama dengan Amanita."
+  },
+  "identify": {
+   "en": "Cap under 7 cm with brown scales on a white background; white free gills; ring on stem.",
+   "id": "Tudung kurang dari 7 cm bersisik cokelat di dasar putih; bilah putih bebas; cincin di tangkai."
+  },
+  "hazards": [
+   "amatoxin"
+  ],
+  "lookalikes": [
+   "chlorophyllum-molybdites"
+  ],
+  "sources": [
+   "msd-mushroom",
+   "jamur-ipb"
+  ]
+ },
+ {
+  "id": "chlorophyllum-molybdites",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Chlorophyllum molybdites",
+  "names": {
+   "id": "Jamur payung hijau",
+   "en": "Green-spored parasol / false parasol",
+   "alt": [
+    "Jamur payung"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "GL",
+   "TROP"
+  ],
+  "parts": {
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Very common on Indonesian lawns after rain and a frequent cause of household poisonings: severe vomiting and diarrhoea.",
+   "id": "Sangat umum di halaman Indonesia setelah hujan dan sering menjadi penyebab keracunan rumah tangga: muntah dan diare hebat."
+  },
+  "identify": {
+   "en": "Large white cap (to 30 cm) with brownish scales; gills white turning GREENISH grey with age; greenish spore print; often in rings.",
+   "id": "Tudung putih besar (hingga 30 cm) bersisik kecokelatan; bilah putih berubah keHIJAUan abu-abu saat tua; cetak spora kehijauan; sering membentuk lingkaran."
+  },
+  "hazards": [
+   "mushroom_gi"
+  ],
+  "lookalikes": [
+   "termitomyces-spp",
+   "lepiota-small"
+  ],
+  "sources": [
+   "jamur-ipb"
+  ]
+ },
+ {
+  "id": "inocybe-spp",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Inocybe spp.",
+  "names": {
+   "id": "Jamur Inocybe",
+   "en": "Fibrecaps",
+   "alt": []
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "GL",
+   "ID"
+  ],
+  "parts": {
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Small brown mushrooms causing sweating-salivation syndrome; recorded in Indonesian poisoning cases.",
+   "id": "Jamur cokelat kecil yang menyebabkan sindrom keringat-air liur; tercatat dalam kasus keracunan di Indonesia."
+  },
+  "identify": {
+   "en": "Small brown conical cap with silky radial fibres, often split at the edge; brown spore print; spermatic smell.",
+   "id": "Tudung kerucut kecil cokelat berserat sutra memancar, tepi sering retak; cetak spora cokelat; bau khas apek."
+  },
+  "hazards": [
+   "mushroom_muscarinic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "jamur-ipb"
+  ]
+ },
+ {
+  "id": "scleroderma-spp",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Scleroderma spp.",
+  "names": {
+   "id": "Jamur bola beracun",
+   "en": "Earthballs",
+   "alt": []
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "GL",
+   "ID"
+  ],
+  "parts": {
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Puffball lookalike with thick skin and a dark interior; causes gut poisoning, recorded in Indonesia.",
+   "id": "Mirip jamur bola tetapi berkulit tebal dan bagian dalam gelap; menyebabkan keracunan pencernaan, tercatat di Indonesia."
+  },
+  "identify": {
+   "en": "Hard, warty yellowish-brown ball; inside firm and purple-black (white only when very young), marbled.",
+   "id": "Bola keras berkutil kuning kecokelatan; dalamnya padat ungu kehitaman (putih hanya saat sangat muda), bercorak marmer."
+  },
+  "hazards": [
+   "mushroom_gi"
+  ],
+  "lookalikes": [
+   "puffballs"
+  ],
+  "sources": [
+   "jamur-ipb"
+  ]
+ },
+ {
+  "id": "podostroma-cornu-damae",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Trichoderma (Podostroma) cornu-damae",
+  "names": {
+   "id": "Jamur jari api",
+   "en": "Poison fire coral",
+   "alt": []
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "AS",
+   "ID"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Red-orange finger-like fungus; even handling may irritate skin. Fatal multi-organ poisoning in East Asia; also reported in Indonesia.",
+   "id": "Jamur merah-oranye seperti jari; menyentuhnya pun dapat mengiritasi kulit. Keracunan multi-organ fatal di Asia Timur; juga dilaporkan di Indonesia."
+  },
+  "identify": {
+   "en": "Bright red-orange finger or antler-shaped clusters growing from soil or rotten wood.",
+   "id": "Gerombolan merah-oranye cerah seperti jari atau tanduk rusa tumbuh dari tanah atau kayu busuk."
+  },
+  "hazards": [
+   "trichothecene"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "jamur-ipb"
+  ]
+ },
+ {
+  "id": "psilocybe-panaeolus",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Psilocybe / Panaeolus spp.",
+  "names": {
+   "id": "Jamur tahi sapi",
+   "en": "Dung-loving 'magic' mushrooms",
+   "alt": [
+    "Jamur letong"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "GL",
+   "ID"
+  ],
+  "parts": {
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Grow on cattle dung after rain; cause hallucinations and panic; illegal narcotics in Indonesia. Can be confused with edible species.",
+   "id": "Tumbuh di kotoran sapi setelah hujan; menyebabkan halusinasi dan panik; narkotika ilegal di Indonesia. Dapat tertukar dengan jamur pangan."
+  },
+  "identify": {
+   "en": "Small brownish caps on slender stems in dung or manured grass; some bruise blue.",
+   "id": "Tudung kecil kecokelatan bertangkai ramping di kotoran atau rumput berpupuk; sebagian berubah biru bila memar."
+  },
+  "hazards": [
+   "hallucinogen"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "jamur-ipb"
+  ]
+ }
+]

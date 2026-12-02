@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#13201A"/>
+  <g transform="translate(76 76) scale(0.703)">
+    <clipPath id="leaf"><path d="M118 394C118 230 214 132 400 112c-6 186-110 284-282 282z"/></clipPath>
+    <g clip-path="url(#leaf)"><rect width="512" height="512" fill="#5BBF84"/><path d="M100 420 420 100 520 520z" fill="#D3304B"/></g>
+    <path d="M118 394 300 212" stroke="#13201A" stroke-width="14" stroke-linecap="round"/>
+  </g>
+</svg>

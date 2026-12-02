@@ -1,0 +1,1066 @@
+[
+ {
+  "id": "mangifera-indica",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Mangifera indica",
+  "names": {
+   "id": "Mangga",
+   "en": "Mango",
+   "alt": [
+    "Pelem",
+    "Poh"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf_young": "edible",
+   "sap": "caution"
+  },
+  "summary": {
+   "en": "Ripe and green fruit edible; young red leaves eaten as lalapan. Sap and skin can cause rashes around the mouth in sensitive people.",
+   "id": "Buah matang dan muda dapat dimakan; daun muda kemerahan dimakan sebagai lalapan. Getah dan kulit dapat menyebabkan ruam di sekitar mulut pada orang sensitif."
+  },
+  "identify": {
+   "en": "Dense evergreen tree; long narrow leathery leaves smelling of resin when crushed.",
+   "id": "Pohon rimbun selalu hijau; daun panjang sempit berkulit, beraroma getah bila diremas."
+  },
+  "hazards": [
+   "contact_dermatitis"
+  ],
+  "lookalikes": [
+   "cerbera-manghas"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "syzygium-cumini",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Syzygium cumini",
+  "names": {
+   "id": "Jamblang",
+   "en": "Java plum",
+   "alt": [
+    "Duwet",
+    "Juwet",
+    "Jambolan"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Purple-black astringent fruits; dry-season fruiting helps in lean months.",
+   "id": "Buah ungu-hitam sepat; berbuah di musim kemarau, membantu di bulan paceklik."
+  },
+  "identify": {
+   "en": "Tree with glossy opposite leaves smelling of turpentine; olive-sized dark purple fruits staining the tongue.",
+   "id": "Pohon berdaun mengilap berhadapan beraroma terpentin; buah ungu tua sebesar zaitun, mewarnai lidah."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "psidium-guajava",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Psidium guajava",
+  "names": {
+   "id": "Jambu biji",
+   "en": "Guava",
+   "alt": [
+    "Jambu klutuk",
+    "Jambu batu",
+    "Jambu siki"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Very high in vitamin C; grows wild along roads and clearings. Young leaf tea is a traditional remedy for diarrhoea (still give ORS).",
+   "id": "Sangat tinggi vitamin C; tumbuh liar di tepi jalan dan lahan terbuka. Teh pucuk daun adalah obat tradisional diare (tetap beri oralit)."
+  },
+  "identify": {
+   "en": "Small tree with smooth peeling coppery bark; leaves with prominent parallel veins; round fruits with many hard seeds.",
+   "id": "Pohon kecil berkulit batang licin mengelupas kecokelatan; daun dengan tulang daun sejajar menonjol; buah bulat berbiji keras banyak."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "carica-papaya",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Carica papaya",
+  "names": {
+   "id": "Pepaya",
+   "en": "Papaya",
+   "alt": [
+    "Gedang (Sunda)",
+    "Kates",
+    "Kalikih"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit_ripe": "edible",
+   "fruit_unripe": "edible",
+   "leaf": "edible",
+   "flower": "edible",
+   "latex": "caution"
+  },
+  "summary": {
+   "en": "Fruits within a year of planting; ripe fruit, green fruit (cooked), bitter leaves and flowers (boiled) are all food. Latex from green fruit irritates and is traditionally avoided in pregnancy.",
+   "id": "Berbuah dalam setahun; buah matang, buah muda (dimasak), daun dan bunga yang pahit (direbus) semuanya pangan. Getah buah muda mengiritasi dan secara tradisional dihindari ibu hamil."
+  },
+  "identify": {
+   "en": "Unbranched soft trunk with umbrella of large deeply lobed leaves on long hollow stalks.",
+   "id": "Batang lunak tidak bercabang dengan payung daun besar bercuping dalam bertangkai panjang berongga."
+  },
+  "prepare": {
+   "en": "Boil leaves/flowers and discard water to reduce bitterness. Cook green fruit.",
+   "id": "Rebus daun/bunga dan buang airnya untuk mengurangi pahit. Masak buah muda."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "annona-muricata",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Annona muricata",
+  "names": {
+   "id": "Sirsak",
+   "en": "Soursop",
+   "alt": [
+    "Nangka belanda",
+    "Durian belanda"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit_ripe": "edible",
+   "seed": "toxic"
+  },
+  "summary": {
+   "en": "Ripe pulp is edible; the black seeds contain nerve toxins — spit them out. Avoid heavy long-term use of leaf/fruit products.",
+   "id": "Daging buah matang dapat dimakan; biji hitamnya mengandung racun saraf — buang. Hindari konsumsi produk daun/buah berlebihan jangka panjang."
+  },
+  "identify": {
+   "en": "Small tree; large green heart-shaped fruit covered in soft curved spines; white fibrous pulp with black seeds.",
+   "id": "Pohon kecil; buah hijau besar bentuk jantung berduri lunak melengkung; daging putih berserat dengan biji hitam."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "tamarindus-indica",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Tamarindus indica",
+  "names": {
+   "id": "Asam jawa",
+   "en": "Tamarind",
+   "alt": [
+    "Asam",
+    "Celagi",
+    "Bak mee"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "pod_pulp": "edible",
+   "leaf_young": "edible",
+   "seed": "processing"
+  },
+  "summary": {
+   "en": "Drought-hardy tree; sour pulp keeps for a long time, young leaves are edible, roasted seeds are famine food.",
+   "id": "Pohon tahan kering; daging buah asam awet lama, daun muda dapat dimakan, biji sangrai adalah pangan paceklik."
+  },
+  "identify": {
+   "en": "Large tree with fine feathery leaves; brown curved bean pods with sticky brown pulp.",
+   "id": "Pohon besar daun menyirip halus; polong cokelat melengkung berisi daging cokelat lengket."
+  },
+  "prepare": {
+   "en": "Seeds: roast, soak to remove the skin, then boil.",
+   "id": "Biji: sangrai, rendam untuk mengupas kulitnya, lalu rebus."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "purdue-famine",
+   "general"
+  ]
+ },
+ {
+  "id": "averrhoa-bilimbi",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Averrhoa bilimbi",
+  "names": {
+   "id": "Belimbing wuluh",
+   "en": "Bilimbi",
+   "alt": [
+    "Belimbing sayur",
+    "Blimbing buluh"
+   ]
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit": "caution"
+  },
+  "summary": {
+   "en": "Very sour cooking fruit. Extremely high in oxalate — concentrated juice has caused kidney failure. Use only as seasoning.",
+   "id": "Buah masak sangat asam. Sangat tinggi oksalat — jus pekatnya pernah menyebabkan gagal ginjal. Gunakan hanya sebagai bumbu."
+  },
+  "identify": {
+   "en": "Small tree with clusters of green cucumber-like fruits growing straight from trunk.",
+   "id": "Pohon kecil, buah hijau mirip timun kecil bergerombol langsung di batang."
+  },
+  "hazards": [
+   "soluble_oxalate"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "averrhoa-carambola",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Averrhoa carambola",
+  "names": {
+   "id": "Belimbing",
+   "en": "Star fruit",
+   "alt": [
+    "Belimbing manis",
+    "Blimbing"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit": "caution"
+  },
+  "summary": {
+   "en": "Safe for most people in normal amounts. People with kidney disease must NOT eat it — it contains a nerve toxin they cannot clear (hiccups, confusion, seizures).",
+   "id": "Aman bagi kebanyakan orang dalam jumlah wajar. Penderita penyakit ginjal TIDAK boleh memakannya — mengandung racun saraf yang tidak dapat dibuang (cegukan, bingung, kejang)."
+  },
+  "identify": {
+   "en": "Ridged fruit that is star-shaped in cross-section.",
+   "id": "Buah bergerigi yang berbentuk bintang bila dipotong melintang."
+  },
+  "hazards": [
+   "soluble_oxalate"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "salacca-zalacca",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Salacca zalacca",
+  "names": {
+   "id": "Salak",
+   "en": "Snake fruit",
+   "alt": []
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Edible fruit of a very spiny stemless palm.",
+   "id": "Buah dari palem tanpa batang yang sangat berduri."
+  },
+  "identify": {
+   "en": "Clusters of brown scaly fruits at the base of a fiercely spiny palm.",
+   "id": "Tandan buah bersisik cokelat di pangkal palem yang sangat berduri."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "nephelium-lappaceum",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Nephelium lappaceum",
+  "names": {
+   "id": "Rambutan",
+   "en": "Rambutan",
+   "alt": []
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "seed": "caution"
+  },
+  "summary": {
+   "en": "Sweet fruit; do not eat the raw seed (bitter, can upset the stomach).",
+   "id": "Buah manis; jangan makan bijinya mentah (pahit, dapat mengganggu perut)."
+  },
+  "identify": {
+   "en": "Red or yellow fruit covered in soft hair-like spines.",
+   "id": "Buah merah atau kuning tertutup rambut lunak."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "pometia-pinnata",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Pometia pinnata",
+  "names": {
+   "id": "Matoa",
+   "en": "Taun tree / Pacific lychee",
+   "alt": [
+    "Kasai",
+    "Leungsir"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "seed": "processing"
+  },
+  "summary": {
+   "en": "Forest fruit of Papua and Maluku with lychee-like flesh; seeds eaten roasted.",
+   "id": "Buah hutan Papua dan Maluku berdaging mirip leci; biji dimakan setelah disangrai."
+  },
+  "identify": {
+   "en": "Tall forest tree; large compound leaves, young leaves red; round green-to-purple fruits.",
+   "id": "Pohon hutan tinggi; daun majemuk besar, daun muda merah; buah bulat hijau hingga ungu."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "pandanus-conoideus",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Pandanus conoideus",
+  "names": {
+   "id": "Buah merah",
+   "en": "Red pandanus",
+   "alt": [
+    "Kuansu",
+    "Tawi"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID"
+  ],
+  "parts": {
+   "fruit": "processing"
+  },
+  "summary": {
+   "en": "High-energy oily fruit of the Papuan highlands; cooked and pressed into a red sauce.",
+   "id": "Buah berminyak tinggi energi dari pegunungan Papua; dimasak dan diperas menjadi saus merah."
+  },
+  "identify": {
+   "en": "Screw-pine with stilt roots and long spiny-edged leaves; club-shaped red fruit up to 1 m.",
+   "id": "Pandan dengan akar tunjang dan daun panjang bertepi duri; buah merah bentuk gada hingga 1 m."
+  },
+  "prepare": {
+   "en": "Cut, steam or boil, knead with water, discard seeds; eat the oily red paste.",
+   "id": "Potong, kukus atau rebus, remas dengan air, buang bijinya; makan pasta merah berminyak."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "canarium-indicum",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Canarium indicum",
+  "names": {
+   "id": "Kenari",
+   "en": "Canarium nut / galip",
+   "alt": [
+    "Kanari"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID"
+  ],
+  "parts": {
+   "nut": "edible"
+  },
+  "summary": {
+   "en": "Fat- and protein-rich nut of eastern Indonesia; stores well in the shell.",
+   "id": "Kacang kaya lemak dan protein dari Indonesia timur; awet disimpan dalam cangkang."
+  },
+  "identify": {
+   "en": "Tall buttressed tree; olive-like fruits with an extremely hard 3-sided stone.",
+   "id": "Pohon tinggi berbanir; buah mirip zaitun dengan tempurung segitiga sangat keras."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "aleurites-moluccanus"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "terminalia-catappa",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Terminalia catappa",
+  "names": {
+   "id": "Ketapang",
+   "en": "Tropical almond / sea almond",
+   "alt": [
+    "Katapang"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "nut": "edible",
+   "fruit_ripe": "edible"
+  },
+  "summary": {
+   "en": "Common beach and street tree; the small kernel tastes like almond, raw or roasted.",
+   "id": "Pohon pantai dan peneduh jalan yang umum; inti bijinya kecil rasa almond, mentah atau sangrai."
+  },
+  "identify": {
+   "en": "Tiered horizontal branches; large paddle-shaped leaves turning red before falling; flattened oval fruits with a corky husk.",
+   "id": "Cabang bertingkat mendatar; daun besar bentuk dayung memerah sebelum gugur; buah lonjong pipih bersabut gabus."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "cerbera-manghas"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "aleurites-moluccanus",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Aleurites moluccanus",
+  "names": {
+   "id": "Kemiri",
+   "en": "Candlenut",
+   "alt": [
+    "Muncang",
+    "Buah keras"
+   ]
+  },
+  "status": "processing",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA",
+   "TROP"
+  ],
+  "parts": {
+   "nut": "processing"
+  },
+  "summary": {
+   "en": "Cooking spice — mildly toxic and strongly purgative when raw. Roast or cook; use small amounts.",
+   "id": "Bumbu dapur — agak beracun dan sangat mencret bila mentah. Sangrai atau masak; pakai sedikit."
+  },
+  "identify": {
+   "en": "Tree with pale silvery-green maple-like leaves; round green fruits containing 1–2 hard wrinkled nuts.",
+   "id": "Pohon berdaun hijau keperakan mirip maple; buah bulat hijau berisi 1–2 biji keras berkerut."
+  },
+  "prepare": {
+   "en": "Roast or cook thoroughly; a few nuts per dish, not a snack.",
+   "id": "Sangrai atau masak matang; beberapa butir per masakan, bukan camilan."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [
+   "canarium-indicum",
+   "jatropha-curcas"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "parkia-speciosa",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Parkia speciosa",
+  "names": {
+   "id": "Petai",
+   "en": "Stink bean / bitter bean",
+   "alt": [
+    "Pete",
+    "Peuteuy"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "seed": "edible"
+  },
+  "summary": {
+   "en": "Edible raw or cooked; strong smell. Not the same as jengkol, which can harm kidneys.",
+   "id": "Dapat dimakan mentah atau dimasak; berbau tajam. Berbeda dengan jengkol yang dapat merusak ginjal."
+  },
+  "identify": {
+   "en": "Tall tree; long twisted flat green pods with bulging seeds.",
+   "id": "Pohon tinggi; polong hijau pipih panjang terpilin dengan biji menonjol."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "archidendron-pauciflorum"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "archidendron-pauciflorum",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Archidendron pauciflorum (A. jiringa)",
+  "names": {
+   "id": "Jengkol",
+   "en": "Djenkol bean",
+   "alt": [
+    "Jering",
+    "Jaring"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "seed": "caution"
+  },
+  "summary": {
+   "en": "Popular but can cause djenkolism — sudden kidney blockage with severe pain and bloody or no urine. Risk is unpredictable; worse when dehydrated, raw, or in large amounts.",
+   "id": "Populer tetapi dapat menyebabkan jengkolan — sumbatan ginjal mendadak dengan nyeri hebat dan kencing berdarah atau tidak bisa kencing. Risiko tidak dapat diprediksi; lebih tinggi bila kurang minum, mentah, atau banyak."
+  },
+  "identify": {
+   "en": "Tree with large dark purple-brown spiral pods; big flattened round seeds.",
+   "id": "Pohon dengan polong besar ungu kecokelatan melingkar; biji besar bulat pipih."
+  },
+  "prepare": {
+   "en": "If eaten at all: boil well, eat small amounts, drink plenty of water. Avoid during drought, water shortage or illness.",
+   "id": "Bila tetap dimakan: rebus matang, makan sedikit, minum banyak air. Hindari saat kemarau, kekurangan air, atau sakit."
+  },
+  "hazards": [
+   "djenkolism"
+  ],
+  "lookalikes": [
+   "parkia-speciosa"
+  ],
+  "sources": [
+   "djenkol"
+  ]
+ },
+ {
+  "id": "pangium-edule",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Pangium edule",
+  "names": {
+   "id": "Kluwek",
+   "en": "Football fruit / keluak",
+   "alt": [
+    "Picung",
+    "Pucung",
+    "Kepayang",
+    "Pangi"
+   ]
+  },
+  "status": "processing",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "seed": "processing",
+   "fruit": "toxic",
+   "leaf": "processing"
+  },
+  "summary": {
+   "en": "Raw seeds and fruit contain deadly hydrogen cyanide. Traditional processing makes the black rawon spice and a famine food.",
+   "id": "Biji dan buah mentah mengandung sianida mematikan. Pengolahan tradisional menjadikannya bumbu rawon hitam dan pangan paceklik."
+  },
+  "identify": {
+   "en": "Tall tree with large heart-shaped leaves; heavy brown rugby-ball fruits containing many large wrinkled seeds.",
+   "id": "Pohon tinggi berdaun besar bentuk jantung; buah cokelat berat seperti bola rugbi berisi banyak biji besar berkerut."
+  },
+  "prepare": {
+   "en": "Traditional: boil seeds, then bury in ash/banana leaves and soil for about 40 days, or slice kernels and soak in running water for several days after boiling. Only use fully processed black kernels from a trusted source. Young leaves: boil and discard water.",
+   "id": "Tradisional: rebus biji, lalu pendam dalam abu/daun pisang dan tanah sekitar 40 hari, atau iris daging biji dan rendam di air mengalir beberapa hari setelah direbus. Gunakan hanya kluwek hitam yang sudah diolah dari sumber terpercaya. Daun muda: rebus dan buang airnya."
+  },
+  "hazards": [
+   "cyanogenic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "keluak"
+  ]
+ },
+ {
+  "id": "ziziphus-mauritiana",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Ziziphus mauritiana",
+  "names": {
+   "id": "Bidara",
+   "en": "Indian jujube",
+   "alt": [
+    "Widara",
+    "Kom",
+    "Dara"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf_young": "edible"
+  },
+  "summary": {
+   "en": "Thorny drought-tolerant tree; small apple-like fruits.",
+   "id": "Pohon berduri tahan kering; buah kecil mirip apel."
+  },
+  "identify": {
+   "en": "Zig-zag thorny branches; oval leaves with 3 veins from base, whitish underneath; small green-to-brown fruits.",
+   "id": "Cabang zig-zag berduri; daun lonjong dengan 3 tulang dari pangkal, bawah keputihan; buah kecil hijau hingga cokelat."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "passiflora-foetida",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Passiflora foetida",
+  "names": {
+   "id": "Rambusa",
+   "en": "Stinking passionflower",
+   "alt": [
+    "Markisa hutan",
+    "Buah tikus",
+    "Permot"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit_ripe": "edible",
+   "fruit_unripe": "toxic",
+   "leaf": "toxic"
+  },
+  "summary": {
+   "en": "Ripe yellow-orange fruits are sweet; green fruits and leaves contain cyanide-releasing compounds.",
+   "id": "Buah kuning-oranye matang manis; buah hijau dan daun mengandung senyawa pelepas sianida."
+  },
+  "identify": {
+   "en": "Smelly hairy vine with 3-lobed leaves; fruit enclosed in a lacy net-like cage of bracts.",
+   "id": "Merambat berbulu berbau, daun bercuping 3; buah terbungkus jaring seperti renda."
+  },
+  "hazards": [
+   "cyanogenic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "melastoma-malabathricum",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Melastoma malabathricum",
+  "names": {
+   "id": "Senggani",
+   "en": "Malabar melastome",
+   "alt": [
+    "Harendong",
+    "Kluruk",
+    "Keduduk"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "fruit_ripe": "edible"
+  },
+  "summary": {
+   "en": "Ripe fruits split to reveal sweet purple-black pulp that stains the mouth.",
+   "id": "Buah matang merekah memperlihatkan daging ungu-hitam manis yang mewarnai mulut."
+  },
+  "identify": {
+   "en": "Shrub with rough leaves having 3–5 strong parallel veins; showy pink-purple 5-petal flowers.",
+   "id": "Perdu berdaun kasar dengan 3–5 tulang daun sejajar yang jelas; bunga ungu-merah muda 5 kelopak mencolok."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "rubus-spp",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Rubus spp.",
+  "names": {
+   "id": "Arbei hutan",
+   "en": "Wild raspberry / bramble",
+   "alt": [
+    "Murbei hutan",
+    "Hareues",
+    "Rubus"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Aggregate berries (many small bubbles) on thorny canes, common in highlands; no dangerous members.",
+   "id": "Buah majemuk (banyak butir kecil) pada batang berduri, umum di dataran tinggi; tidak ada anggota yang berbahaya."
+  },
+  "identify": {
+   "en": "Thorny arching canes; berry made of many tiny juicy drupelets.",
+   "id": "Batang berduri melengkung; buah terdiri dari banyak butiran kecil berair."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "spondias-pinnata",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Spondias pinnata",
+  "names": {
+   "id": "Kedondong hutan",
+   "en": "Hog plum",
+   "alt": [
+    "Kedondong cina",
+    "Kloncing"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "AS"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf_young": "edible"
+  },
+  "summary": {
+   "en": "Sour fruits and young leaves are eaten.",
+   "id": "Buah asam dan daun muda dapat dimakan."
+  },
+  "identify": {
+   "en": "Tree with feathery compound leaves; oval green-yellow fruits with a fibrous spiny stone.",
+   "id": "Pohon berdaun majemuk menyirip; buah lonjong hijau-kuning berbiji berserat berduri."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "morinda-citrifolia",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Morinda citrifolia",
+  "names": {
+   "id": "Mengkudu",
+   "en": "Noni",
+   "alt": [
+    "Pace",
+    "Cangkudu",
+    "Bengkudu"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Strong-smelling fruit and cooked young leaves are famine foods. Rare liver injury reported with concentrated juice — moderate use.",
+   "id": "Buah berbau tajam dan daun muda yang dimasak adalah pangan paceklik. Pernah dilaporkan kerusakan hati langka pada jus pekat — konsumsi sedang."
+  },
+  "identify": {
+   "en": "Small tree with large glossy leaves; lumpy pale green-white fruit smelling like cheese when ripe.",
+   "id": "Pohon kecil berdaun besar mengilap; buah benjol hijau pucat-putih berbau keju saat matang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "purdue-famine"
+  ]
+ },
+ {
+  "id": "antidesma-bunius",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Antidesma bunius",
+  "names": {
+   "id": "Buni",
+   "en": "Bignay",
+   "alt": [
+    "Huni",
+    "Wuni"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf_young": "edible"
+  },
+  "summary": {
+   "en": "Grape-like clusters of small sour berries ripening unevenly (white, red, black).",
+   "id": "Tandan seperti anggur berisi buah kecil asam yang matang tidak serentak (putih, merah, hitam)."
+  },
+  "identify": {
+   "en": "Tree with glossy leathery leaves; long hanging strings of small round berries.",
+   "id": "Pohon berdaun mengilap berkulit; untaian panjang buah bulat kecil menjuntai."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "adenanthera-pavonina",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Adenanthera pavonina",
+  "names": {
+   "id": "Saga pohon",
+   "en": "Red sandalwood tree / coral bean tree",
+   "alt": []
+  },
+  "status": "processing",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "seed": "processing",
+   "leaf_young": "processing"
+  },
+  "summary": {
+   "en": "Shiny all-red heart-shaped seeds are eaten after roasting or boiling. DANGER: do not confuse with rosary pea (saga rambat) — red WITH a black spot, deadly.",
+   "id": "Biji merah seluruhnya bentuk jantung mengilap dimakan setelah disangrai atau direbus. BAHAYA: jangan tertukar dengan saga rambat — merah DENGAN bintik hitam, mematikan."
+  },
+  "identify": {
+   "en": "Tree with twice-feathered leaves; long curling pods that twist open; seeds entirely red, about 8–9 mm, lens/heart-shaped.",
+   "id": "Pohon berdaun menyirip ganda; polong panjang yang memuntir saat membuka; biji merah seluruhnya, sekitar 8–9 mm, bentuk lensa/jantung."
+  },
+  "prepare": {
+   "en": "Roast or boil thoroughly. If unsure about any red seed, do not eat it.",
+   "id": "Sangrai atau rebus matang. Bila ragu tentang biji merah apa pun, jangan dimakan."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [
+   "abrus-precatorius"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "anacardium-occidentale",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Anacardium occidentale",
+  "names": {
+   "id": "Jambu mete",
+   "en": "Cashew",
+   "alt": [
+    "Jambu monyet",
+    "Jambu mede"
+   ]
+  },
+  "status": "processing",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit_apple": "edible",
+   "nut": "processing",
+   "shell": "toxic"
+  },
+  "summary": {
+   "en": "The juicy cashew apple is edible. The raw nut shell contains a caustic oil that burns skin and mouth; nuts must be roasted/steamed in the shell first.",
+   "id": "Buah semu yang berair dapat dimakan. Kulit biji mentah mengandung minyak kaustik yang membakar kulit dan mulut; biji harus disangrai/dikukus bersama kulitnya dulu."
+  },
+  "identify": {
+   "en": "Spreading tree; red or yellow pear-shaped 'apple' with a kidney-shaped nut hanging below.",
+   "id": "Pohon melebar; buah semu merah atau kuning bentuk pir dengan biji bentuk ginjal menggantung di bawahnya."
+  },
+  "prepare": {
+   "en": "Roast nuts in the shell outdoors (fumes irritate eyes and lungs), crack with gloves, then roast kernels again.",
+   "id": "Sangrai biji berkulit di luar ruangan (asapnya mengiritasi mata dan paru), pecahkan memakai sarung tangan, lalu sangrai lagi intinya."
+  },
+  "hazards": [
+   "contact_dermatitis"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ }
+]

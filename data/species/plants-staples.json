@@ -1,0 +1,999 @@
+[
+ {
+  "id": "manihot-esculenta",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Manihot esculenta",
+  "names": {
+   "id": "Singkong",
+   "en": "Cassava",
+   "alt": [
+    "Ubi kayu",
+    "Ketela pohon",
+    "Telo",
+    "Kasbi"
+   ]
+  },
+  "status": "processing",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "SEA",
+   "TROP"
+  ],
+  "parts": {
+   "root": "processing",
+   "leaf": "processing",
+   "stem": "toxic"
+  },
+  "summary": {
+   "en": "Major famine staple, but every part contains cyanide-releasing compounds. Bitter varieties are dangerous unless soaked, fermented or dried and cooked; sweet varieties need peeling and thorough cooking.",
+   "id": "Pangan pokok utama saat paceklik, tetapi semua bagiannya mengandung senyawa pelepas sianida. Varietas pahit berbahaya kecuali direndam, difermentasi atau dikeringkan lalu dimasak; varietas manis perlu dikupas dan dimasak matang."
+  },
+  "identify": {
+   "en": "Woody shrub 1–3 m with knobby stems; hand-shaped leaves split into 5–9 narrow lobes, often on red stalks; clusters of long brown roots with white flesh.",
+   "id": "Perdu berkayu 1–3 m dengan batang berbuku; daun menjari terbelah 5–9 cuping sempit, sering bertangkai merah; umbi akar panjang bergerombol, kulit cokelat, daging putih."
+  },
+  "prepare": {
+   "en": "Peel thickly (cyanide is concentrated in the peel). Bitter types: soak sliced roots 3+ days changing water, or ferment, then sun-dry (gaplek/tiwul) and cook. Flour: use the wetting method — add water to the original flour level, spread under 1 cm thick, leave 5 h in shade or 2 h in sun, then cook. Leaves: pound, then boil uncovered 15+ minutes and discard the water. Never eat raw; never drink soaking water. Eat with protein (beans, fish, eggs) to protect against konzo.",
+   "id": "Kupas tebal (sianida terkumpul di kulit). Jenis pahit: rendam irisan 3 hari lebih sambil ganti air, atau fermentasi, lalu jemur (gaplek/tiwul) dan masak. Tepung: metode pembasahan — tambah air sampai setinggi tepung semula, ratakan setebal kurang dari 1 cm, diamkan 5 jam di tempat teduh atau 2 jam di bawah matahari, lalu masak. Daun: tumbuk, rebus tanpa tutup 15 menit lebih, buang airnya. Jangan dimakan mentah; jangan minum air rendaman. Makan bersama protein (kacang, ikan, telur) untuk mencegah konzo."
+  },
+  "hazards": [
+   "cyanogenic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "anu-konzo",
+   "fm21-76",
+   "general"
+  ]
+ },
+ {
+  "id": "dioscorea-hispida",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Dioscorea hispida",
+  "names": {
+   "id": "Gadung",
+   "en": "Asiatic bitter yam",
+   "alt": [
+    "Ondo",
+    "Sekapa",
+    "Nami",
+    "Intoxicating yam"
+   ]
+  },
+  "status": "processing",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA",
+   "AS"
+  ],
+  "parts": {
+   "tuber": "processing",
+   "leaf": "toxic"
+  },
+  "summary": {
+   "en": "Classic Indonesian famine tuber. Raw tuber contains dioscorine and cyanogenic compounds that cause 'mabuk gadung' and can kill. Safe only after multi-day detoxification.",
+   "id": "Umbi paceklik klasik Indonesia. Umbi mentah mengandung dioskorin dan senyawa sianogenik yang menyebabkan 'mabuk gadung' dan dapat mematikan. Aman hanya setelah detoksifikasi berhari-hari."
+  },
+  "identify": {
+   "en": "Climbing vine with prickly stems; leaves made of 3 leaflets (trifoliate); large lumpy tuber covered in fine root hairs, flesh cream to yellowish.",
+   "id": "Tumbuhan merambat berbatang berduri; daun majemuk 3 anak daun; umbi besar berbenjol dengan rambut akar halus, daging krem hingga kekuningan."
+  },
+  "prepare": {
+   "en": "Peel, slice thin. Rub slices with kitchen ash (and salt), press/stack overnight, then soak in running water (stream) for 3–7 days, or in salt water for at least 5 days, until there is no bitterness or burning taste. Sun-dry into chips, then steam or boil before eating. If any slice still tastes bitter or burns the mouth, stop.",
+   "id": "Kupas, iris tipis. Lumuri irisan dengan abu dapur (dan garam), tumpuk/tekan semalam, lalu rendam di air mengalir (sungai) 3–7 hari, atau air garam minimal 5 hari, sampai tidak pahit dan tidak panas di mulut. Jemur menjadi keripik, lalu kukus atau rebus sebelum dimakan. Bila masih terasa pahit atau panas di mulut, hentikan."
+  },
+  "hazards": [
+   "yam_alkaloid",
+   "cyanogenic"
+  ],
+  "lookalikes": [
+   "dioscorea-alata",
+   "dioscorea-esculenta"
+  ],
+  "sources": [
+   "pmc-gadung",
+   "bioresources-gadung",
+   "purdue-famine"
+  ]
+ },
+ {
+  "id": "dioscorea-alata",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Dioscorea alata",
+  "names": {
+   "id": "Uwi",
+   "en": "Greater yam / purple yam",
+   "alt": [
+    "Ubi kelapa",
+    "Ubi ungu",
+    "Huwi"
+   ]
+  },
+  "status": "edible",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "SEA",
+   "TROP"
+  ],
+  "parts": {
+   "tuber": "edible",
+   "bulbil": "edible"
+  },
+  "summary": {
+   "en": "Cultivated yam with high yields; edible when cooked. Raw flesh can itch the mouth.",
+   "id": "Uwi budidaya berproduksi tinggi; aman bila dimasak. Daging mentah dapat membuat mulut gatal."
+  },
+  "identify": {
+   "en": "Vine with winged, four-angled stems; simple heart-shaped leaves usually in opposite pairs; may carry small aerial bulbils; tuber flesh white to purple.",
+   "id": "Tumbuhan merambat dengan batang bersayap/bersegi empat; daun tunggal berbentuk jantung, biasanya berhadapan; kadang ada umbi gantung kecil; daging umbi putih sampai ungu."
+  },
+  "prepare": {
+   "en": "Peel (gloves help against itching), boil, steam or roast until soft.",
+   "id": "Kupas (sarung tangan mencegah gatal), rebus, kukus, atau bakar sampai empuk."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "dioscorea-hispida",
+   "dioscorea-bulbifera",
+   "gloriosa-superba"
+  ],
+  "sources": [
+   "prosea",
+   "general"
+  ]
+ },
+ {
+  "id": "dioscorea-esculenta",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Dioscorea esculenta",
+  "names": {
+   "id": "Gembili",
+   "en": "Lesser yam",
+   "alt": [
+    "Ubi aung",
+    "Kombili"
+   ]
+  },
+  "status": "edible",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "SEA",
+   "TROP"
+  ],
+  "parts": {
+   "tuber": "edible"
+  },
+  "summary": {
+   "en": "Small, sweet cultivated yam; edible cooked. Good storage tuber.",
+   "id": "Umbi budidaya kecil dan manis; aman dimasak. Tahan disimpan."
+  },
+  "identify": {
+   "en": "Vine with spiny lower stem, simple heart-shaped leaves (not 3 leaflets); many small oval tubers in a cluster.",
+   "id": "Tumbuhan merambat dengan batang bawah berduri, daun tunggal bentuk jantung (bukan 3 anak daun); banyak umbi kecil lonjong bergerombol."
+  },
+  "prepare": {
+   "en": "Boil or steam whole, then peel.",
+   "id": "Rebus atau kukus utuh, lalu kupas."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "dioscorea-hispida"
+  ],
+  "sources": [
+   "prosea",
+   "general"
+  ]
+ },
+ {
+  "id": "dioscorea-bulbifera",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Dioscorea bulbifera",
+  "names": {
+   "id": "Gembolo",
+   "en": "Air potato",
+   "alt": [
+    "Ubi atas",
+    "Uwi katak",
+    "Ubi gantung"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA",
+   "TROP"
+  ],
+  "parts": {
+   "bulbil": "caution",
+   "tuber": "caution"
+  },
+  "summary": {
+   "en": "Some cultivated forms are eaten after cooking, but wild bitter forms contain liver-damaging compounds. Treat wild plants as toxic.",
+   "id": "Sebagian bentuk budidaya dimakan setelah dimasak, tetapi bentuk liar yang pahit mengandung senyawa perusak hati. Anggap tanaman liar beracun."
+  },
+  "identify": {
+   "en": "Vine with heart-shaped leaves having curved parallel veins; potato-like aerial bulbils hang from leaf joints.",
+   "id": "Merambat, daun bentuk jantung dengan tulang daun melengkung sejajar; umbi gantung mirip kentang di ketiak daun."
+  },
+  "prepare": {
+   "en": "Only known edible (non-bitter) forms: peel, slice, boil in 2–3 changes of water. Discard anything bitter.",
+   "id": "Hanya bentuk yang dikenal aman (tidak pahit): kupas, iris, rebus dengan 2–3 kali ganti air. Buang yang pahit."
+  },
+  "hazards": [
+   "hepatotoxic_plant",
+   "gi_irritant"
+  ],
+  "lookalikes": [
+   "dioscorea-alata"
+  ],
+  "sources": [
+   "prosea",
+   "purdue-famine"
+  ]
+ },
+ {
+  "id": "colocasia-esculenta",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Colocasia esculenta",
+  "names": {
+   "id": "Talas",
+   "en": "Taro",
+   "alt": [
+    "Keladi",
+    "Lompong (tangkai)",
+    "Bentul"
+   ]
+  },
+  "status": "processing",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "SEA",
+   "TROP"
+  ],
+  "parts": {
+   "corm": "processing",
+   "leaf": "processing",
+   "stalk": "processing"
+  },
+  "summary": {
+   "en": "Staple corm and leafy green, but raw tissue is full of irritating oxalate needles. Must be cooked thoroughly.",
+   "id": "Umbi pokok dan sayuran daun, tetapi jaringan mentahnya penuh jarum oksalat yang menyengat. Wajib dimasak sampai benar-benar matang."
+  },
+  "identify": {
+   "en": "Large heart/arrow leaves that are PELTATE — the stalk joins the leaf blade inside, away from the notch; leaves droop, shed water in beads; brown corm with rings.",
+   "id": "Daun besar bentuk jantung yang PERISAI — tangkai menempel di dalam helai daun, bukan di lekukan; daun menjuntai, air menggelinding; umbi cokelat bercincin."
+  },
+  "prepare": {
+   "en": "Peel with gloves. Boil or steam corms 30+ minutes until completely soft. Leaves and stalks: cook long (45+ min), add tamarind; if mouth tingles, cook longer.",
+   "id": "Kupas memakai sarung tangan. Rebus atau kukus umbi 30 menit lebih sampai sangat empuk. Daun dan tangkai: masak lama (45 menit lebih), tambah asam jawa; bila mulut gatal, masak lebih lama."
+  },
+  "hazards": [
+   "oxalate_raphides"
+  ],
+  "lookalikes": [
+   "alocasia-macrorrhizos",
+   "xanthosoma-sagittifolium",
+   "caladium-bicolor",
+   "dieffenbachia"
+  ],
+  "sources": [
+   "prosea",
+   "alocasia"
+  ]
+ },
+ {
+  "id": "xanthosoma-sagittifolium",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Xanthosoma sagittifolium",
+  "names": {
+   "id": "Kimpul",
+   "en": "Tannia / arrowleaf elephant ear",
+   "alt": [
+    "Talas belitung",
+    "Bentul"
+   ]
+  },
+  "status": "processing",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "corm": "processing",
+   "leaf": "processing"
+  },
+  "summary": {
+   "en": "Hardy taro-like crop; cormels are a staple when well cooked. Raw tissue irritates.",
+   "id": "Tanaman mirip talas yang tahan banting; anak umbi adalah pangan pokok bila dimasak matang. Mentah menyengat."
+  },
+  "identify": {
+   "en": "Arrow-shaped leaves with the stalk attached AT the notch (not peltate) and a distinct vein running around the leaf edge.",
+   "id": "Daun bentuk panah dengan tangkai menempel DI lekukan (bukan perisai) dan tulang daun jelas menyusuri tepi daun."
+  },
+  "prepare": {
+   "en": "Peel; boil or steam until fully soft. Young leaves: boil well, discard water.",
+   "id": "Kupas; rebus atau kukus sampai empuk. Daun muda: rebus matang, buang airnya."
+  },
+  "hazards": [
+   "oxalate_raphides"
+  ],
+  "lookalikes": [
+   "colocasia-esculenta",
+   "alocasia-macrorrhizos"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "amorphophallus-paeoniifolius",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Amorphophallus paeoniifolius",
+  "names": {
+   "id": "Suweg",
+   "en": "Elephant foot yam",
+   "alt": [
+    "Walur",
+    "Acung"
+   ]
+  },
+  "status": "processing",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA",
+   "AS"
+  ],
+  "parts": {
+   "corm": "processing",
+   "leaf": "processing"
+  },
+  "summary": {
+   "en": "Large flat corm traditionally eaten in lean seasons; very itchy raw — needs careful cooking.",
+   "id": "Umbi besar pipih yang biasa dimakan saat paceklik; sangat gatal bila mentah — perlu dimasak dengan benar."
+  },
+  "identify": {
+   "en": "A single umbrella-like, deeply divided leaf on a thick mottled (spotted green-white) stalk; huge foul-smelling flower appears before leaves.",
+   "id": "Satu daun seperti payung yang terbelah-belah di atas tangkai tebal belang (bintik hijau-putih); bunga besar berbau busuk muncul sebelum daun."
+  },
+  "prepare": {
+   "en": "Peel with gloves, cut, soak in salted or ash water a few hours, then boil with tamarind; discard water and boil again until no tingling.",
+   "id": "Kupas memakai sarung tangan, potong, rendam di air garam atau air abu beberapa jam, lalu rebus dengan asam jawa; buang air, rebus lagi sampai tidak gatal."
+  },
+  "hazards": [
+   "oxalate_raphides"
+  ],
+  "lookalikes": [
+   "amorphophallus-muelleri"
+  ],
+  "sources": [
+   "prosea",
+   "general"
+  ]
+ },
+ {
+  "id": "amorphophallus-muelleri",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Amorphophallus muelleri",
+  "names": {
+   "id": "Porang",
+   "en": "Konjac (Muellers)",
+   "alt": [
+    "Iles-iles",
+    "Iles kuning"
+   ]
+  },
+  "status": "processing",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "corm": "processing"
+  },
+  "summary": {
+   "en": "Glucomannan-rich corm used for flour and shirataki; extremely itchy raw, low calories but very filling.",
+   "id": "Umbi kaya glukomanan untuk tepung dan shirataki; sangat gatal bila mentah, rendah kalori tetapi mengenyangkan."
+  },
+  "identify": {
+   "en": "Like suweg but smaller, with dark bulbils (katak) where leaf segments branch; corm flesh yellowish.",
+   "id": "Mirip suweg tapi lebih kecil, ada umbi katak gelap di percabangan daun; daging umbi kekuningan."
+  },
+  "prepare": {
+   "en": "Slice thin, soak in salted water, wash, dry; grind to flour; cook flour thoroughly with plenty of water. Drink a lot — glucomannan swells.",
+   "id": "Iris tipis, rendam air garam, cuci, keringkan; giling jadi tepung; masak tepung dengan banyak air. Minum banyak — glukomanan mengembang."
+  },
+  "hazards": [
+   "oxalate_raphides"
+  ],
+  "lookalikes": [
+   "amorphophallus-paeoniifolius"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "ipomoea-batatas",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Ipomoea batatas",
+  "names": {
+   "id": "Ubi jalar",
+   "en": "Sweet potato",
+   "alt": [
+    "Ketela rambat",
+    "Hipere",
+    "Telo"
+   ]
+  },
+  "status": "edible",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "GL"
+  ],
+  "parts": {
+   "tuber": "edible",
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "One of the best survival crops: fast-growing from cuttings, tubers and leaves both nutritious. Discard tubers with black, bitter spots (mould toxins).",
+   "id": "Salah satu tanaman bertahan hidup terbaik: cepat tumbuh dari stek, umbi dan daun bergizi. Buang umbi berbintik hitam dan pahit (racun kapang)."
+  },
+  "identify": {
+   "en": "Creeping vine with heart-shaped or lobed leaves, milky sap, morning-glory-like pale purple flowers.",
+   "id": "Merambat di tanah, daun bentuk jantung atau bercuping, bergetah putih, bunga ungu muda seperti kangkung."
+  },
+  "prepare": {
+   "en": "Boil, steam or roast tubers. Leaves and shoots: boil or stir-fry. Plant 20–30 cm stem cuttings to grow more food in 3–4 months.",
+   "id": "Rebus, kukus, atau bakar umbi. Daun dan pucuk: rebus atau tumis. Tanam stek batang 20–30 cm untuk panen 3–4 bulan."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general",
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "maranta-arundinacea",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Maranta arundinacea",
+  "names": {
+   "id": "Garut",
+   "en": "Arrowroot",
+   "alt": [
+    "Irut",
+    "Larut",
+    "Patat sagu"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "rhizome": "edible"
+  },
+  "summary": {
+   "en": "Shade-tolerant rhizome yielding fine, easily digested starch; good for children and the sick.",
+   "id": "Rimpang tahan naungan, menghasilkan pati halus mudah dicerna; baik untuk anak dan orang sakit."
+  },
+  "identify": {
+   "en": "Herb ~1 m with lance-shaped leaves on sheathing stalks; white, scaly, finger-like rhizomes.",
+   "id": "Terna ~1 m, daun lanset bertangkai berpelepah; rimpang putih bersisik seperti jari."
+  },
+  "prepare": {
+   "en": "Boil rhizomes, or grate, wash in water, let starch settle, pour off water, dry the starch.",
+   "id": "Rebus rimpang, atau parut, cuci di air, endapkan pati, buang air, keringkan patinya."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "canna-indica",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Canna indica (edulis)",
+  "names": {
+   "id": "Ganyong",
+   "en": "Edible canna / Queensland arrowroot",
+   "alt": [
+    "Senitra",
+    "Pacing"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "rhizome": "edible",
+   "shoot": "edible"
+  },
+  "summary": {
+   "en": "Hardy rhizome crop, often half-wild near villages; starchy and safe when cooked.",
+   "id": "Tanaman rimpang tahan banting, sering setengah liar di kampung; berpati dan aman dimasak."
+  },
+  "identify": {
+   "en": "Tall herb with broad banana-like leaves (often purple-tinged) and red/orange flowers; hard round seeds; large knobbly rhizomes.",
+   "id": "Terna tinggi, daun lebar mirip pisang (sering keunguan), bunga merah/oranye; biji bulat keras; rimpang besar berbuku."
+  },
+  "prepare": {
+   "en": "Boil or roast rhizomes; or extract starch by grating and settling.",
+   "id": "Rebus atau bakar rimpang; atau ambil patinya dengan diparut dan diendapkan."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "tacca-leontopetaloides",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Tacca leontopetaloides",
+  "names": {
+   "id": "Taka",
+   "en": "Polynesian arrowroot",
+   "alt": [
+    "Kecondang",
+    "Gadung tikus"
+   ]
+  },
+  "status": "processing",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "tuber": "processing"
+  },
+  "summary": {
+   "en": "Coastal/island tuber; bitter and irritant raw, but its washed starch is a traditional emergency food.",
+   "id": "Umbi daerah pantai/pulau; pahit dan mengiritasi bila mentah, tetapi patinya yang dicuci adalah pangan darurat tradisional."
+  },
+  "identify": {
+   "en": "Deeply divided umbrella-shaped leaves; tall flower stalk with long whisker-like bracts; round tuber.",
+   "id": "Daun bentuk payung terbelah dalam; tangkai bunga tinggi dengan daun pelindung panjang seperti kumis; umbi bulat."
+  },
+  "prepare": {
+   "en": "Grate, mix with plenty of water, let starch settle, pour off; repeat 4–5 times until the water is no longer bitter. Dry and cook the starch.",
+   "id": "Parut, campur air banyak, endapkan pati, buang air; ulangi 4–5 kali sampai air tidak pahit. Keringkan dan masak patinya."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "purdue-famine",
+   "prosea"
+  ]
+ },
+ {
+  "id": "metroxylon-sagu",
+  "kingdom": "plant",
+  "group": "palm",
+  "sci": "Metroxylon sagu",
+  "names": {
+   "id": "Sagu",
+   "en": "Sago palm",
+   "alt": [
+    "Rumbia",
+    "Kirai"
+   ]
+  },
+  "status": "processing",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "pith": "processing",
+   "shoot": "edible"
+  },
+  "summary": {
+   "en": "One trunk yields hundreds of kilograms of starch — the staple of Papua and Maluku. Swamp palm; harvest just before flowering.",
+   "id": "Satu batang menghasilkan ratusan kilogram pati — pangan pokok Papua dan Maluku. Palem rawa; panen menjelang berbunga."
+  },
+  "identify": {
+   "en": "Clumping swamp palm, trunk to 10 m, huge feather leaves with spiny stalks (on many forms).",
+   "id": "Palem rawa berumpun, batang hingga 10 m, daun menyirip besar, pelepah berduri (pada banyak jenis)."
+  },
+  "prepare": {
+   "en": "Fell trunk, split, rasp the pith into fibre. Knead fibre in water over a cloth or sieve; collect the milky water; let starch settle; pour off water; dry or cook (papeda). Not the same as ornamental 'sago' cycads, which are toxic.",
+   "id": "Tebang, belah, pangkur empulurnya. Remas empulur di air di atas kain atau saringan; tampung air santan pati; endapkan; buang air; keringkan atau masak (papeda). Berbeda dengan 'pakis haji' hias yang beracun."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "cycas-rumphii"
+  ],
+  "sources": [
+   "prosea",
+   "general"
+  ]
+ },
+ {
+  "id": "arenga-pinnata",
+  "kingdom": "plant",
+  "group": "palm",
+  "sci": "Arenga pinnata",
+  "names": {
+   "id": "Aren",
+   "en": "Sugar palm",
+   "alt": [
+    "Enau",
+    "Kawung",
+    "Kolang-kaling (biji)"
+   ]
+  },
+  "status": "caution",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "sap": "edible",
+   "pith": "processing",
+   "seed_unripe": "processing",
+   "fruit_pulp": "toxic"
+  },
+  "summary": {
+   "en": "Sap (nira) gives sugar and calories; trunk pith yields sago-type starch; boiled young seeds are kolang-kaling. The juicy fruit flesh contains oxalate needles — burns skin and mouth.",
+   "id": "Nira menghasilkan gula dan kalori; empulur batang menghasilkan pati seperti sagu; biji muda direbus menjadi kolang-kaling. Daging buahnya mengandung jarum oksalat — membuat kulit dan mulut panas gatal."
+  },
+  "identify": {
+   "en": "Single-trunk palm covered in black hairy fibres (ijuk); dark green feather leaves; long hanging bunches of green round fruits.",
+   "id": "Palem batang tunggal tertutup serat hitam (ijuk); daun menyirip hijau tua; tandan buah bulat hijau panjang menjuntai."
+  },
+  "prepare": {
+   "en": "Kolang-kaling: wear gloves, boil whole fruits 1–2 hours, crack and take out seeds, soak in water several days changing it. Sap: collect in covered containers (bats can contaminate open containers) and boil within hours.",
+   "id": "Kolang-kaling: pakai sarung tangan, rebus buah utuh 1–2 jam, belah dan ambil bijinya, rendam di air beberapa hari sambil diganti. Nira: tampung di wadah tertutup (kelelawar dapat mencemari wadah terbuka) dan rebus dalam beberapa jam."
+  },
+  "hazards": [
+   "oxalate_raphides"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea",
+   "general"
+  ]
+ },
+ {
+  "id": "pachyrhizus-erosus",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Pachyrhizus erosus",
+  "names": {
+   "id": "Bengkuang",
+   "en": "Yam bean / jicama",
+   "alt": [
+    "Besusu",
+    "Sinkamas"
+   ]
+  },
+  "status": "caution",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "tuber": "edible",
+   "seed": "toxic",
+   "pod_mature": "toxic",
+   "leaf": "toxic"
+  },
+  "summary": {
+   "en": "The crisp root is safe raw and hydrating. Seeds, mature pods and leaves contain rotenone — do not eat.",
+   "id": "Umbinya renyah, aman dimakan mentah dan berair. Biji, polong tua, dan daun mengandung rotenon — jangan dimakan."
+  },
+  "identify": {
+   "en": "Climbing bean vine with 3 leaflets; pale purple pea flowers; turnip-shaped tuber with tan skin and white flesh.",
+   "id": "Kacang merambat dengan 3 anak daun; bunga kupu-kupu ungu muda; umbi bulat pipih, kulit cokelat muda, daging putih."
+  },
+  "prepare": {
+   "en": "Peel tuber; eat raw or cooked.",
+   "id": "Kupas umbi; makan mentah atau dimasak."
+  },
+  "hazards": [
+   "rotenone"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea",
+   "general"
+  ]
+ },
+ {
+  "id": "nypa-fruticans",
+  "kingdom": "plant",
+  "group": "palm",
+  "sci": "Nypa fruticans",
+  "names": {
+   "id": "Nipah",
+   "en": "Nipa palm",
+   "alt": [
+    "Daon",
+    "Buah atap"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "parts": {
+   "seed_unripe": "edible",
+   "sap": "edible"
+  },
+  "summary": {
+   "en": "Mangrove-edge palm: jelly-like young seeds are edible raw; flower-stalk sap makes sugar.",
+   "id": "Palem tepi mangrove: biji muda seperti jeli dapat dimakan mentah; nira tangkai bunga dibuat gula."
+  },
+  "identify": {
+   "en": "Trunkless palm growing in brackish mud; leaves rise straight from the ground; ball-shaped cluster of brown woody fruits.",
+   "id": "Palem tanpa batang di lumpur payau; daun tumbuh langsung dari tanah; buah cokelat berkayu tersusun bulat seperti bola."
+  },
+  "prepare": {
+   "en": "Split young fruits, scoop the translucent white seed flesh. Boil sap before drinking if stored.",
+   "id": "Belah buah muda, ambil daging biji putih bening. Rebus nira bila disimpan."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "cerbera-manghas"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "borassus-flabellifer",
+  "kingdom": "plant",
+  "group": "palm",
+  "sci": "Borassus flabellifer",
+  "names": {
+   "id": "Lontar",
+   "en": "Palmyra palm",
+   "alt": [
+    "Siwalan",
+    "Tal",
+    "Koli"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA",
+   "AS"
+  ],
+  "parts": {
+   "sap": "edible",
+   "seed_unripe": "edible",
+   "fruit_ripe": "edible",
+   "seedling": "edible"
+  },
+  "summary": {
+   "en": "Dry-zone life-saver (NTT, Madura): sap (legen) is a calorie source in drought; young seeds and germinated seedlings are food.",
+   "id": "Penyelamat daerah kering (NTT, Madura): nira (legen) sumber kalori saat kemarau; biji muda dan kecambah dapat dimakan."
+  },
+  "identify": {
+   "en": "Tall single trunk with a round crown of stiff fan-shaped leaves; large round dark fruits with 3 seeds.",
+   "id": "Batang tunggal tinggi dengan tajuk bulat daun kipas kaku; buah bulat besar gelap berisi 3 biji."
+  },
+  "prepare": {
+   "en": "Young fruits: cut open for jelly seeds. Ripe pulp: cook. Germinated seedlings: boil or roast.",
+   "id": "Buah muda: belah untuk biji bening. Daging buah tua: dimasak. Kecambah: rebus atau bakar."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea",
+   "general"
+  ]
+ },
+ {
+  "id": "cocos-nucifera",
+  "kingdom": "plant",
+  "group": "palm",
+  "sci": "Cocos nucifera",
+  "names": {
+   "id": "Kelapa",
+   "en": "Coconut palm",
+   "alt": [
+    "Nyiur",
+    "Krambil"
+   ]
+  },
+  "status": "edible",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "water": "edible",
+   "meat": "edible",
+   "sap": "edible",
+   "heart": "edible"
+  },
+  "summary": {
+   "en": "Water from an unopened young coconut is sterile drinking fluid; mature meat is high-calorie fat; palm heart is edible (but kills the palm).",
+   "id": "Air kelapa muda yang belum terbuka steril untuk diminum; daging kelapa tua tinggi kalori; umbut dapat dimakan (tetapi mematikan pohon)."
+  },
+  "identify": {
+   "en": "Unmistakable.",
+   "id": "Mudah dikenali."
+  },
+  "prepare": {
+   "en": "Drink young coconut water soon after opening. Large amounts of mature-nut oil/meat can loosen the bowels.",
+   "id": "Minum air kelapa muda segera setelah dibuka. Daging/minyak kelapa tua dalam jumlah besar dapat mencret."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76",
+   "general"
+  ]
+ },
+ {
+  "id": "musa-spp",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Musa spp.",
+  "names": {
+   "id": "Pisang",
+   "en": "Banana / plantain",
+   "alt": [
+    "Jantung pisang",
+    "Bonggol pisang",
+    "Pisang klutuk"
+   ]
+  },
+  "status": "edible",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "flower": "edible",
+   "stem_core": "edible",
+   "corm": "processing"
+  },
+  "summary": {
+   "en": "Fruit, flower bud (jantung) and inner trunk core are all food; leaves wrap and cook food. Wild seedy bananas are edible too.",
+   "id": "Buah, jantung, dan hati batang semuanya pangan; daun untuk membungkus dan memasak. Pisang biji (klutuk) juga dapat dimakan."
+  },
+  "identify": {
+   "en": "Unmistakable giant herb.",
+   "id": "Terna raksasa yang mudah dikenali."
+  },
+  "prepare": {
+   "en": "Unripe/cooking bananas: boil. Flower bud: remove tough outer bracts and stamens, boil, discard water (bitter sap). Corm (bonggol): slice, soak, boil well.",
+   "id": "Pisang mentah/olahan: rebus. Jantung: buang kelopak luar dan putik keras, rebus, buang air (getah pahit). Bonggol: iris, rendam, rebus sampai matang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76",
+   "general"
+  ]
+ },
+ {
+  "id": "artocarpus-altilis",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Artocarpus altilis",
+  "names": {
+   "id": "Sukun",
+   "en": "Breadfruit",
+   "alt": [
+    "Kluwih (berbiji)",
+    "Timbul"
+   ]
+  },
+  "status": "edible",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "seed": "edible"
+  },
+  "summary": {
+   "en": "Very productive starchy tree fruit; dried slices store for months. Seeded form (kluwih) is cooked as vegetable; seeds boiled.",
+   "id": "Buah pohon berpati sangat produktif; irisan kering tahan berbulan-bulan. Bentuk berbiji (kluwih) dimasak sebagai sayur; bijinya direbus."
+  },
+  "identify": {
+   "en": "Tree with very large, deeply lobed glossy leaves; round green fruit with bumpy skin; white latex.",
+   "id": "Pohon dengan daun sangat besar bercuping dalam dan mengilap; buah bulat hijau kulit berbintil; getah putih."
+  },
+  "prepare": {
+   "en": "Boil, steam, roast or fry. Slice and sun-dry for storage.",
+   "id": "Rebus, kukus, bakar, atau goreng. Iris dan jemur untuk disimpan."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "artocarpus-heterophyllus",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Artocarpus heterophyllus",
+  "names": {
+   "id": "Nangka",
+   "en": "Jackfruit",
+   "alt": [
+    "Gori (muda)",
+    "Beton (biji)"
+   ]
+  },
+  "status": "edible",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "TROP"
+  ],
+  "parts": {
+   "fruit_ripe": "edible",
+   "fruit_unripe": "edible",
+   "seed": "processing"
+  },
+  "summary": {
+   "en": "Huge fruits: young fruit is a vegetable (gudeg), ripe pulp is sweet, seeds are protein-rich once cooked.",
+   "id": "Buah sangat besar: nangka muda untuk sayur (gudeg), buah matang manis, biji kaya protein setelah dimasak."
+  },
+  "identify": {
+   "en": "Tree with oval leathery leaves; enormous green spiky fruits growing directly from trunk; sticky white latex.",
+   "id": "Pohon berdaun bulat telur berkulit; buah hijau berduri tumpul sangat besar tumbuh di batang; getah putih lengket."
+  },
+  "prepare": {
+   "en": "Oil your hands/knife against latex. Seeds: boil or roast — not raw.",
+   "id": "Olesi tangan/pisau dengan minyak agar getah tidak lengket. Biji: rebus atau bakar — jangan mentah."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ }
+]

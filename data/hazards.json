@@ -1,0 +1,1359 @@
+{
+ "_about": "Toxin / hazard profiles (toxidromes). Species and substances reference these keys. Bilingual: en + id. First-aid text is field first aid only; always seek medical care.",
+ "items": [
+  {
+   "key": "cyanogenic",
+   "severity": "deadly",
+   "name": {
+    "en": "Cyanide-releasing compounds (cyanogenic glycosides)",
+    "id": "Senyawa pelepas sianida (glikosida sianogenik)"
+   },
+   "onset": {
+    "en": "Minutes to a few hours after eating",
+    "id": "Beberapa menit hingga beberapa jam setelah makan"
+   },
+   "symptoms": {
+    "en": "Headache, dizziness, nausea, vomiting, fast breathing then breathlessness, confusion, weakness, seizures, collapse. Chronic low intake on a poor diet causes konzo (sudden permanent leg paralysis) and goitre.",
+    "id": "Sakit kepala, pusing, mual, muntah, napas cepat lalu sesak, bingung, lemas, kejang, pingsan. Asupan rendah jangka panjang pada gizi buruk menyebabkan konzo (lumpuh kaki permanen mendadak) dan gondok."
+   },
+   "firstAid": {
+    "en": [
+     "Call 112 / 119 immediately — this can kill within hours.",
+     "Move the person to fresh air; keep them still and warm.",
+     "Do NOT induce vomiting. Rinse the mouth if conscious.",
+     "If unconscious but breathing: recovery position. If not breathing: start CPR (avoid mouth-to-mouth if vomit present — use compressions-only).",
+     "Bring the food/plant sample to the clinic. Hospitals have specific antidotes."
+    ],
+    "id": [
+     "Segera hubungi 112 / 119 — bisa mematikan dalam hitungan jam.",
+     "Bawa ke udara segar; jaga tetap tenang dan hangat.",
+     "JANGAN memaksa muntah. Kumur bila sadar.",
+     "Bila pingsan tapi bernapas: posisi pemulihan (miring). Bila tidak bernapas: lakukan RJP (pijat jantung saja bila ada muntahan).",
+     "Bawa sampel makanan/tumbuhan ke fasilitas kesehatan. Rumah sakit punya penawar khusus."
+    ]
+   }
+  },
+  {
+   "key": "yam_alkaloid",
+   "severity": "deadly",
+   "name": {
+    "en": "Dioscorine (wild yam alkaloid)",
+    "id": "Dioskorin (alkaloid umbi liar)"
+   },
+   "onset": {
+    "en": "30 minutes to a few hours",
+    "id": "30 menit hingga beberapa jam"
+   },
+   "symptoms": {
+    "en": "Burning/itching mouth and throat, nausea, vomiting, dizziness, drowsiness, blurred vision, breathing difficulty, convulsions in severe cases.",
+    "id": "Mulut dan tenggorokan panas/gatal, mual, muntah, pusing ('mabuk gadung'), mengantuk, pandangan kabur, sesak napas, kejang pada kasus berat."
+   },
+   "firstAid": {
+    "en": [
+     "Stop eating; call 112 / 119.",
+     "Do NOT induce vomiting; rinse mouth.",
+     "Watch breathing closely; recovery position if drowsy.",
+     "Get to a clinic — supportive care is effective if early."
+    ],
+    "id": [
+     "Hentikan makan; hubungi 112 / 119.",
+     "JANGAN memaksa muntah; kumur.",
+     "Awasi pernapasan; posisi pemulihan bila mengantuk berat.",
+     "Segera ke puskesmas/RS — penanganan dini efektif."
+    ]
+   }
+  },
+  {
+   "key": "cardiac_glycoside",
+   "severity": "deadly",
+   "name": {
+    "en": "Cardiac glycosides (heart toxins)",
+    "id": "Glikosida jantung (racun jantung)"
+   },
+   "onset": {
+    "en": "30 minutes to 6 hours; death can occur within hours",
+    "id": "30 menit hingga 6 jam; kematian bisa terjadi dalam beberapa jam"
+   },
+   "symptoms": {
+    "en": "Nausea, repeated vomiting, abdominal pain, dizziness, very slow or irregular pulse, low blood pressure, fainting, cardiac arrest.",
+    "id": "Mual, muntah berulang, nyeri perut, pusing, nadi sangat lambat atau tidak teratur, tekanan darah turun, pingsan, henti jantung."
+   },
+   "firstAid": {
+    "en": [
+     "Medical emergency — call 112 / 119 and transport immediately even if the person feels fine.",
+     "Do NOT induce vomiting.",
+     "Keep the person lying down and still; check pulse every few minutes.",
+     "If pulse and breathing stop: CPR.",
+     "Hospitals can use heart monitoring and digoxin antibodies (DigiFab)."
+    ],
+    "id": [
+     "Gawat darurat — hubungi 112 / 119 dan segera bawa ke RS walau korban merasa baik.",
+     "JANGAN memaksa muntah.",
+     "Baringkan dan jangan banyak bergerak; periksa nadi tiap beberapa menit.",
+     "Bila nadi dan napas berhenti: RJP.",
+     "RS dapat memantau jantung dan memberi antibodi digoksin."
+    ]
+   }
+  },
+  {
+   "key": "oxalate_raphides",
+   "severity": "toxic",
+   "name": {
+    "en": "Needle-shaped calcium oxalate crystals",
+    "id": "Kristal kalsium oksalat berbentuk jarum"
+   },
+   "onset": {
+    "en": "Immediate (seconds) on chewing or contact",
+    "id": "Langsung (hitungan detik) saat dikunyah atau tersentuh"
+   },
+   "symptoms": {
+    "en": "Intense burning and stinging of lips, tongue and throat, drooling, swelling of mouth/tongue, hoarse voice, difficulty swallowing; rarely airway swelling. Sap in eyes: severe pain, possible eye damage.",
+    "id": "Rasa terbakar dan menusuk di bibir, lidah, tenggorokan, ngiler, bengkak mulut/lidah, suara serak, sulit menelan; jarang: saluran napas membengkak. Getah ke mata: sangat nyeri, dapat merusak mata."
+   },
+   "firstAid": {
+    "en": [
+     "Spit out, rinse mouth repeatedly with cool water; sip cold water or milk.",
+     "If tongue/throat swelling or breathing difficulty: call 112 / 119 immediately.",
+     "Eyes: flush with clean water for at least 15 minutes and seek care.",
+     "Skin: wash with soap and water."
+    ],
+    "id": [
+     "Ludahkan, kumur berulang dengan air dingin; minum sedikit-sedikit air dingin atau susu.",
+     "Bila lidah/tenggorokan bengkak atau sesak: segera hubungi 112 / 119.",
+     "Mata: bilas air bersih minimal 15 menit lalu ke fasilitas kesehatan.",
+     "Kulit: cuci dengan sabun dan air."
+    ]
+   }
+  },
+  {
+   "key": "soluble_oxalate",
+   "severity": "toxic",
+   "name": {
+    "en": "High soluble oxalate (kidney risk)",
+    "id": "Oksalat terlarut tinggi (risiko ginjal)"
+   },
+   "onset": {
+    "en": "Hours to 2 days",
+    "id": "Beberapa jam hingga 2 hari"
+   },
+   "symptoms": {
+    "en": "Nausea, vomiting, back/flank pain, reduced urine, signs of acute kidney injury. People with kidney disease are at much higher risk.",
+    "id": "Mual, muntah, nyeri pinggang, kencing berkurang, tanda gagal ginjal akut. Penderita penyakit ginjal jauh lebih berisiko."
+   },
+   "firstAid": {
+    "en": [
+     "Stop eating; drink plenty of safe water if able.",
+     "Seek medical care if urine decreases or flank pain appears.",
+     "People with kidney disease: go to hospital promptly."
+    ],
+    "id": [
+     "Hentikan konsumsi; minum cukup air bersih bila mampu.",
+     "Ke fasilitas kesehatan bila kencing berkurang atau nyeri pinggang.",
+     "Penderita penyakit ginjal: segera ke RS."
+    ]
+   }
+  },
+  {
+   "key": "toxalbumin",
+   "severity": "deadly",
+   "name": {
+    "en": "Toxalbumins (ricin, abrin, curcin)",
+    "id": "Toksalbumin (risin, abrin, kursin)"
+   },
+   "onset": {
+    "en": "1–24 hours; can be delayed",
+    "id": "1–24 jam; bisa tertunda"
+   },
+   "symptoms": {
+    "en": "Burning mouth, severe vomiting and diarrhoea (may be bloody), dehydration, abdominal pain, drowsiness, seizures; liver/kidney failure in severe cases. Children are especially vulnerable.",
+    "id": "Mulut panas, muntah dan diare hebat (bisa berdarah), dehidrasi, nyeri perut, mengantuk, kejang; gagal hati/ginjal pada kasus berat. Anak-anak sangat rentan."
+   },
+   "firstAid": {
+    "en": [
+     "Call 112 / 119 — any chewed seed is an emergency.",
+     "Do NOT induce vomiting.",
+     "Give small sips of ORS (oralit) to replace fluids if conscious and not vomiting constantly.",
+     "Go to hospital; bring seeds."
+    ],
+    "id": [
+     "Hubungi 112 / 119 — biji yang terkunyah adalah keadaan darurat.",
+     "JANGAN memaksa muntah.",
+     "Beri oralit sedikit-sedikit bila sadar dan tidak muntah terus.",
+     "Bawa ke RS beserta bijinya."
+    ]
+   }
+  },
+  {
+   "key": "anticholinergic",
+   "severity": "deadly",
+   "name": {
+    "en": "Anticholinergic alkaloids (atropine, scopolamine)",
+    "id": "Alkaloid antikolinergik (atropin, skopolamin)"
+   },
+   "onset": {
+    "en": "30 minutes to 4 hours; can last days",
+    "id": "30 menit hingga 4 jam; bisa berlangsung berhari-hari"
+   },
+   "symptoms": {
+    "en": "'Hot as a hare, dry as a bone, red as a beet, blind as a bat, mad as a hatter': fever, dry mouth and skin, flushing, wide pupils, blurred vision, fast heart, confusion, hallucinations, agitation, urinary retention, seizures, coma.",
+    "id": "Panas, kulit dan mulut kering, wajah merah, pupil melebar, pandangan kabur, jantung berdebar, bingung, halusinasi, gelisah/mengamuk, sulit kencing, kejang, koma ('mabuk kecubung')."
+   },
+   "firstAid": {
+    "en": [
+     "Call 112 / 119.",
+     "Keep the person in a calm, cool, dim place; prevent injury and falls.",
+     "Do NOT induce vomiting; do not leave them alone.",
+     "Cool the body if feverish. Hospital care is needed."
+    ],
+    "id": [
+     "Hubungi 112 / 119.",
+     "Tempatkan di ruang tenang, sejuk, redup; cegah cedera dan jatuh.",
+     "JANGAN memaksa muntah; jangan ditinggal sendirian.",
+     "Dinginkan tubuh bila demam. Perlu perawatan RS."
+    ]
+   }
+  },
+  {
+   "key": "colchicine",
+   "severity": "deadly",
+   "name": {
+    "en": "Colchicine",
+    "id": "Kolkisin"
+   },
+   "onset": {
+    "en": "2–12 hours; organ failure over 1–3 days",
+    "id": "2–12 jam; gagal organ dalam 1–3 hari"
+   },
+   "symptoms": {
+    "en": "Burning mouth, severe vomiting and diarrhoea, dehydration, then multi-organ failure, low blood counts, hair loss in survivors.",
+    "id": "Mulut terbakar, muntah dan diare hebat, dehidrasi, kemudian gagal multi-organ, sel darah turun, rambut rontok pada yang selamat."
+   },
+   "firstAid": {
+    "en": [
+     "Medical emergency — call 112 / 119 even if symptoms seem mild.",
+     "Do NOT induce vomiting; give ORS sips if conscious.",
+     "Hospital admission and monitoring for several days is required."
+    ],
+    "id": [
+     "Gawat darurat — hubungi 112 / 119 walau gejala tampak ringan.",
+     "JANGAN memaksa muntah; beri oralit sedikit-sedikit bila sadar.",
+     "Perlu rawat inap dan pemantauan beberapa hari."
+    ]
+   }
+  },
+  {
+   "key": "amatoxin",
+   "severity": "deadly",
+   "name": {
+    "en": "Amatoxins (deadly mushroom toxins)",
+    "id": "Amatoksin (racun jamur mematikan)"
+   },
+   "onset": {
+    "en": "Deceptively late: 6–24 hours, then false recovery, then liver failure on day 3–5",
+    "id": "Menipu karena terlambat: 6–24 jam, lalu seolah membaik, lalu gagal hati hari ke-3–5"
+   },
+   "symptoms": {
+    "en": "Severe watery diarrhoea, vomiting, abdominal cramps starting many hours after the meal; apparent improvement; then jaundice, bleeding, confusion, liver and kidney failure. Cooking, drying and freezing do NOT destroy the toxin.",
+    "id": "Diare cair hebat, muntah, kram perut mulai berjam-jam setelah makan; tampak membaik; lalu kuning, perdarahan, bingung, gagal hati dan ginjal. Dimasak, dikeringkan, dibekukan TIDAK menghancurkan racunnya."
+   },
+   "firstAid": {
+    "en": [
+     "If wild mushrooms were eaten and symptoms began 6+ hours later, treat as life-threatening: go to hospital now.",
+     "Everyone who ate the dish must go, even without symptoms.",
+     "Keep leftovers or a whole specimen for identification.",
+     "Give ORS for fluid loss; do not give alcohol or paracetamol."
+    ],
+    "id": [
+     "Bila makan jamur liar dan gejala muncul 6 jam atau lebih kemudian, anggap mengancam nyawa: segera ke RS.",
+     "Semua yang ikut makan wajib ke RS walau belum bergejala.",
+     "Simpan sisa masakan atau jamur utuh untuk identifikasi.",
+     "Beri oralit untuk cairan; jangan beri alkohol atau parasetamol."
+    ]
+   }
+  },
+  {
+   "key": "mushroom_gi",
+   "severity": "toxic",
+   "name": {
+    "en": "Gastrointestinal mushroom poisoning",
+    "id": "Keracunan jamur pencernaan"
+   },
+   "onset": {
+    "en": "30 minutes to 4 hours",
+    "id": "30 menit hingga 4 jam"
+   },
+   "symptoms": {
+    "en": "Nausea, vomiting, cramps, diarrhoea; dehydration can be severe in children and elderly. If onset is after 6 hours, suspect amatoxin instead.",
+    "id": "Mual, muntah, kram, diare; dehidrasi bisa berat pada anak dan lansia. Bila gejala muncul setelah 6 jam, curigai amatoksin."
+   },
+   "firstAid": {
+    "en": [
+     "Give ORS frequently in small sips.",
+     "Seek care if vomiting is persistent, there is blood, or the person is a child/elderly.",
+     "Keep a specimen for identification."
+    ],
+    "id": [
+     "Beri oralit sering, sedikit-sedikit.",
+     "Ke fasilitas kesehatan bila muntah terus, ada darah, atau korban anak/lansia.",
+     "Simpan sampel jamur untuk identifikasi."
+    ]
+   }
+  },
+  {
+   "key": "mushroom_muscarinic",
+   "severity": "toxic",
+   "name": {
+    "en": "Muscarine (sweating mushroom syndrome)",
+    "id": "Muskarin (sindrom keringat jamur)"
+   },
+   "onset": {
+    "en": "15 minutes to 2 hours",
+    "id": "15 menit hingga 2 jam"
+   },
+   "symptoms": {
+    "en": "Heavy sweating, drooling, tears, small pupils, slow pulse, vomiting, diarrhoea, wheezing.",
+    "id": "Keringat berlebihan, air liur dan air mata banyak, pupil mengecil, nadi lambat, muntah, diare, napas berbunyi."
+   },
+   "firstAid": {
+    "en": [
+     "Seek medical care — atropine is an effective hospital treatment.",
+     "Give ORS; keep warm; monitor breathing."
+    ],
+    "id": [
+     "Ke fasilitas kesehatan — atropin efektif di RS.",
+     "Beri oralit; jaga tetap hangat; awasi pernapasan."
+    ]
+   }
+  },
+  {
+   "key": "djenkolism",
+   "severity": "toxic",
+   "name": {
+    "en": "Djenkolism (jengkol poisoning)",
+    "id": "Jengkolan (keracunan jengkol)"
+   },
+   "onset": {
+    "en": "2–12 hours after eating",
+    "id": "2–12 jam setelah makan"
+   },
+   "symptoms": {
+    "en": "Severe colicky flank or lower-abdominal pain, painful urination, blood in urine, very little urine, jengkol-smelling breath and urine; acute kidney injury. Unpredictable — can happen to regular eaters.",
+    "id": "Nyeri kolik hebat di pinggang atau perut bawah, kencing sakit, kencing berdarah, kencing sangat sedikit, napas dan urin berbau jengkol; gagal ginjal akut. Tidak dapat diprediksi — bisa menimpa yang biasa makan."
+   },
+   "firstAid": {
+    "en": [
+     "Drink plenty of safe water.",
+     "Go to a clinic if urine decreases, contains blood, or pain is severe — hospitals use fluids and bicarbonate (soda) therapy.",
+     "Do not eat more jengkol."
+    ],
+    "id": [
+     "Minum air bersih yang banyak.",
+     "Ke puskesmas/RS bila kencing berkurang, berdarah, atau nyeri hebat — RS memberi cairan dan terapi bikarbonat (soda kue).",
+     "Hentikan makan jengkol."
+    ]
+   }
+  },
+  {
+   "key": "tetrodotoxin",
+   "severity": "deadly",
+   "name": {
+    "en": "Tetrodotoxin (pufferfish toxin)",
+    "id": "Tetrodotoksin (racun ikan buntal)"
+   },
+   "onset": {
+    "en": "10 minutes to 3 hours",
+    "id": "10 menit hingga 3 jam"
+   },
+   "symptoms": {
+    "en": "Tingling/numbness of lips and tongue spreading to face and limbs, dizziness, vomiting, slurred speech, progressive paralysis, breathing failure while the person may remain conscious. Cooking does NOT destroy it.",
+    "id": "Kesemutan/mati rasa bibir dan lidah menjalar ke wajah dan anggota tubuh, pusing, muntah, bicara pelo, lumpuh bertahap, gagal napas sementara korban bisa tetap sadar. Dimasak TIDAK menghilangkan racun."
+   },
+   "firstAid": {
+    "en": [
+     "Call 112 / 119 — breathing support is life-saving; there is no antidote.",
+     "If breathing becomes weak or stops: rescue breaths / CPR and continue until help arrives — people recover fully with ventilation.",
+     "Do NOT induce vomiting."
+    ],
+    "id": [
+     "Hubungi 112 / 119 — bantuan napas menyelamatkan nyawa; tidak ada penawar.",
+     "Bila napas melemah atau berhenti: beri napas buatan / RJP terus sampai bantuan datang — korban bisa pulih penuh dengan bantuan napas.",
+     "JANGAN memaksa muntah."
+    ]
+   }
+  },
+  {
+   "key": "shellfish_paralytic",
+   "severity": "deadly",
+   "name": {
+    "en": "Paralytic shellfish poisoning (red tide)",
+    "id": "Keracunan kerang paralitik (pasang merah)"
+   },
+   "onset": {
+    "en": "30 minutes to 2 hours",
+    "id": "30 menit hingga 2 jam"
+   },
+   "symptoms": {
+    "en": "Tingling and numbness of mouth, face, fingers; floating sensation; weakness; paralysis; respiratory failure. Contaminated shellfish look and taste normal; cooking does not help.",
+    "id": "Kesemutan dan mati rasa mulut, wajah, jari; rasa melayang; lemas; lumpuh; gagal napas. Kerang tercemar tampak dan terasa normal; memasak tidak membantu."
+   },
+   "firstAid": {
+    "en": [
+     "Call 112 / 119; be ready to give rescue breaths.",
+     "Do NOT induce vomiting.",
+     "Report the source so others are warned."
+    ],
+    "id": [
+     "Hubungi 112 / 119; siap memberi napas buatan.",
+     "JANGAN memaksa muntah.",
+     "Laporkan sumbernya agar orang lain waspada."
+    ]
+   }
+  },
+  {
+   "key": "ciguatera",
+   "severity": "toxic",
+   "name": {
+    "en": "Ciguatera (reef fish poisoning)",
+    "id": "Ciguatera (keracunan ikan karang)"
+   },
+   "onset": {
+    "en": "1–24 hours",
+    "id": "1–24 jam"
+   },
+   "symptoms": {
+    "en": "Vomiting, diarrhoea, then tingling, itching, reversal of hot/cold sensation, muscle aches, slow pulse; nerve symptoms can last weeks.",
+    "id": "Muntah, diare, lalu kesemutan, gatal, rasa panas-dingin terbalik, nyeri otot, nadi lambat; gejala saraf bisa berminggu-minggu."
+   },
+   "firstAid": {
+    "en": [
+     "Seek medical care; give ORS for fluid loss.",
+     "Avoid alcohol and more reef fish for several weeks."
+    ],
+    "id": [
+     "Ke fasilitas kesehatan; beri oralit.",
+     "Hindari alkohol dan ikan karang selama beberapa minggu."
+    ]
+   }
+  },
+  {
+   "key": "scombroid",
+   "severity": "caution",
+   "name": {
+    "en": "Scombroid (histamine from spoiled fish)",
+    "id": "Skombroid (histamin dari ikan tidak segar)"
+   },
+   "onset": {
+    "en": "10–60 minutes",
+    "id": "10–60 menit"
+   },
+   "symptoms": {
+    "en": "Peppery taste, flushing, headache, itchy rash, palpitations, diarrhoea — like an allergy. Happens with tuna, mackerel, sardines kept unrefrigerated.",
+    "id": "Rasa pedas/getir, wajah merah, sakit kepala, ruam gatal, berdebar, diare — mirip alergi. Terjadi pada tongkol, tuna, kembung, sarden yang tidak didinginkan."
+   },
+   "firstAid": {
+    "en": [
+     "Usually settles in hours; antihistamines help.",
+     "Seek urgent care if breathing difficulty or swelling of face/throat."
+    ],
+    "id": [
+     "Biasanya mereda dalam beberapa jam; antihistamin membantu.",
+     "Segera ke fasilitas kesehatan bila sesak atau wajah/tenggorokan bengkak."
+    ]
+   }
+  },
+  {
+   "key": "snake_neurotoxic",
+   "severity": "deadly",
+   "name": {
+    "en": "Neurotoxic snakebite (cobras, kraits, sea snakes)",
+    "id": "Gigitan ular neurotoksik (kobra, weling/welang, ular laut)"
+   },
+   "onset": {
+    "en": "30 minutes to 12 hours; krait bites may be painless",
+    "id": "30 menit hingga 12 jam; gigitan weling bisa tidak terasa sakit"
+   },
+   "symptoms": {
+    "en": "Drooping eyelids, double vision, difficulty swallowing/speaking, weakness, breathing failure. Sea snakes: muscle pain and dark urine. Spitting cobra venom in eyes: intense pain.",
+    "id": "Kelopak mata turun, penglihatan ganda, sulit menelan/bicara, lemas, gagal napas. Ular laut: nyeri otot dan urin gelap. Bisa kobra semprot ke mata: sangat perih."
+   },
+   "firstAid": {
+    "en": [
+     "Move away from the snake; call 112 / 119.",
+     "Keep the victim still and calm; immobilise the bitten limb with a splint like a fracture; remove rings and tight items.",
+     "For neurotoxic bites a firm crepe bandage over the bite and whole limb (pressure immobilisation) can slow venom — if trained.",
+     "NO cutting, sucking, tourniquet, ice, herbs or electric shock.",
+     "Carry the victim (do not let them walk) to a hospital with antivenom (SABU). Be ready to give rescue breaths.",
+     "Venom in eyes: rinse with plenty of clean water for 15+ minutes."
+    ],
+    "id": [
+     "Jauhi ular; hubungi 112 / 119.",
+     "Korban tenang dan diam; imobilisasi anggota tubuh yang digigit dengan bidai seperti patah tulang; lepas cincin/benda ketat.",
+     "Untuk ular neurotoksik, balut elastis kuat dari gigitan menutup seluruh anggota tubuh (imobilisasi tekan) dapat memperlambat bisa — bila terlatih.",
+     "JANGAN disayat, dihisap, diikat kencang (torniket), dikompres es, diberi ramuan, atau disetrum.",
+     "Gotong korban (jangan berjalan) ke RS yang punya antibisa (SABU). Siap memberi napas buatan.",
+     "Bisa ke mata: bilas air bersih yang banyak 15 menit lebih."
+    ]
+   }
+  },
+  {
+   "key": "snake_hemotoxic",
+   "severity": "deadly",
+   "name": {
+    "en": "Haemotoxic snakebite (pit vipers, Russell's viper)",
+    "id": "Gigitan ular hemotoksik (ular tanah, ular hijau, bandotan)"
+   },
+   "onset": {
+    "en": "Minutes (pain, swelling) to hours (bleeding)",
+    "id": "Menit (nyeri, bengkak) hingga jam (perdarahan)"
+   },
+   "symptoms": {
+    "en": "Severe pain and spreading swelling, blistering, bruising, bleeding from gums/bite, blood in urine, shock; tissue death.",
+    "id": "Nyeri hebat dan bengkak meluas, melepuh, memar, perdarahan gusi/luka gigitan, kencing berdarah, syok; jaringan mati."
+   },
+   "firstAid": {
+    "en": [
+     "Call 112 / 119; keep the victim still; splint the limb at heart level.",
+     "Remove rings, watches, tight clothing before swelling.",
+     "Do NOT use a tight bandage or tourniquet for viper bites; no cutting, sucking, ice or herbs.",
+     "Get to hospital for antivenom and blood-clotting tests; avoid painkillers like aspirin/ibuprofen (paracetamol is OK)."
+    ],
+    "id": [
+     "Hubungi 112 / 119; korban diam; bidai anggota tubuh setinggi jantung.",
+     "Lepas cincin, jam, pakaian ketat sebelum bengkak.",
+     "JANGAN balut kencang atau torniket untuk gigitan ular tanah/ular hijau; jangan disayat, dihisap, dikompres es, diberi ramuan.",
+     "Segera ke RS untuk antibisa dan tes pembekuan darah; hindari aspirin/ibuprofen (parasetamol boleh)."
+    ]
+   }
+  },
+  {
+   "key": "marine_venom_heat",
+   "severity": "toxic",
+   "name": {
+    "en": "Venomous spines (stonefish, lionfish, stingray, catfish)",
+    "id": "Duri berbisa (ikan batu, lepu ayam, pari, sembilang)"
+   },
+   "onset": {
+    "en": "Immediate severe pain",
+    "id": "Nyeri hebat seketika"
+   },
+   "symptoms": {
+    "en": "Excruciating pain, swelling, sweating, nausea, fainting; stonefish can cause shock and breathing problems.",
+    "id": "Nyeri luar biasa, bengkak, berkeringat, mual, pingsan; ikan batu dapat menyebabkan syok dan gangguan napas."
+   },
+   "firstAid": {
+    "en": [
+     "Get out of the water; call 112 / 119 for stonefish or if severe.",
+     "Immerse the wound in water as hot as the person can tolerate without scalding (test with your own hand; about 45 °C) for 30–90 minutes — heat breaks down the venom.",
+     "Remove visible spine fragments; clean the wound; watch for infection.",
+     "Stingray wounds to chest/abdomen: emergency."
+    ],
+    "id": [
+     "Keluar dari air; hubungi 112 / 119 untuk ikan batu atau bila berat.",
+     "Rendam luka di air sepanas yang masih dapat ditahan tanpa melepuh (uji dengan tangan sendiri; sekitar 45 °C) selama 30–90 menit — panas merusak bisa.",
+     "Cabut pecahan duri yang terlihat; bersihkan luka; awasi infeksi.",
+     "Luka pari di dada/perut: gawat darurat."
+    ]
+   }
+  },
+  {
+   "key": "box_jellyfish",
+   "severity": "deadly",
+   "name": {
+    "en": "Box jellyfish sting",
+    "id": "Sengatan ubur-ubur kotak"
+   },
+   "onset": {
+    "en": "Immediate; cardiac arrest within minutes possible",
+    "id": "Seketika; henti jantung dapat terjadi dalam menit"
+   },
+   "symptoms": {
+    "en": "Instant severe pain, whip-like red lines, breathing difficulty, collapse. Irukandji-type: delayed severe back pain, vomiting, sweating, high blood pressure.",
+    "id": "Nyeri hebat seketika, garis merah seperti cambukan, sesak, pingsan. Tipe Irukandji: nyeri punggung hebat tertunda, muntah, berkeringat, tensi tinggi."
+   },
+   "firstAid": {
+    "en": [
+     "Get the person out of the water; call 112 / 119.",
+     "Pour household vinegar over the tentacles for at least 30 seconds (do NOT use fresh water, alcohol or urine; do not rub).",
+     "Remove tentacles with gloves/tweezers after vinegar.",
+     "Start CPR if not breathing — survivors have been resuscitated on the beach."
+    ],
+    "id": [
+     "Angkat korban dari air; hubungi 112 / 119.",
+     "Siram tentakel dengan cuka dapur minimal 30 detik (JANGAN air tawar, alkohol, atau urine; jangan digosok).",
+     "Angkat tentakel dengan sarung tangan/pinset setelah disiram cuka.",
+     "Lakukan RJP bila tidak bernapas — banyak korban selamat berkat RJP di pantai."
+    ]
+   }
+  },
+  {
+   "key": "marine_neurotoxic_sting",
+   "severity": "deadly",
+   "name": {
+    "en": "Cone snail / blue-ringed octopus envenomation",
+    "id": "Sengatan siput kerucut / gurita cincin biru"
+   },
+   "onset": {
+    "en": "Minutes",
+    "id": "Hitungan menit"
+   },
+   "symptoms": {
+    "en": "Often painless bite or sting, then numbness, weakness, blurred vision, difficulty breathing, paralysis with preserved consciousness.",
+    "id": "Sering tidak terasa sakit, lalu mati rasa, lemas, pandangan kabur, sesak, lumpuh dengan kesadaran tetap."
+   },
+   "firstAid": {
+    "en": [
+     "Call 112 / 119.",
+     "Apply pressure immobilisation bandage over the site and whole limb; keep still.",
+     "Give rescue breaths/CPR as long as needed — ventilation keeps the person alive until the toxin wears off."
+    ],
+    "id": [
+     "Hubungi 112 / 119.",
+     "Balut tekan (imobilisasi tekan) di lokasi dan seluruh anggota tubuh; jangan bergerak.",
+     "Berikan napas buatan/RJP selama diperlukan — bantuan napas menjaga korban tetap hidup sampai racun hilang."
+    ]
+   }
+  },
+  {
+   "key": "insect_sting_anaphylaxis",
+   "severity": "toxic",
+   "name": {
+    "en": "Bee, wasp and hornet stings",
+    "id": "Sengatan lebah, tawon, dan tawon vespa"
+   },
+   "onset": {
+    "en": "Minutes",
+    "id": "Hitungan menit"
+   },
+   "symptoms": {
+    "en": "Local pain and swelling. Danger signs: hives over the body, swollen face/throat, wheezing, dizziness (anaphylaxis). Many stings (hornet swarm) can cause kidney failure even without allergy.",
+    "id": "Nyeri dan bengkak setempat. Tanda bahaya: biduran seluruh tubuh, wajah/tenggorokan bengkak, mengi, pusing (anafilaksis). Banyak sengatan (serangan tawon vespa) dapat menyebabkan gagal ginjal walau tanpa alergi."
+   },
+   "firstAid": {
+    "en": [
+     "Move away from the nest calmly but quickly; cover face.",
+     "Scrape out bee stingers with a fingernail/card.",
+     "Cold compress for swelling.",
+     "Anaphylaxis or more than ~10 hornet stings: call 112 / 119; use adrenaline auto-injector if available; lay flat with legs raised (sit up if breathing is hard)."
+    ],
+    "id": [
+     "Menjauh dari sarang dengan tenang tapi cepat; lindungi wajah.",
+     "Kerok sengat lebah dengan kuku/kartu.",
+     "Kompres dingin untuk bengkak.",
+     "Anafilaksis atau lebih dari ~10 sengatan tawon vespa: hubungi 112 / 119; gunakan suntikan adrenalin bila ada; baringkan dengan kaki diangkat (duduk bila sesak)."
+    ]
+   }
+  },
+  {
+   "key": "scorpion_centipede",
+   "severity": "caution",
+   "name": {
+    "en": "Scorpion and centipede stings",
+    "id": "Sengatan kalajengking dan gigitan lipan"
+   },
+   "onset": {
+    "en": "Immediate",
+    "id": "Seketika"
+   },
+   "symptoms": {
+    "en": "Severe local burning pain, swelling, sometimes nausea and sweating. Rarely dangerous for healthy adults in Indonesia; watch small children.",
+    "id": "Nyeri panas hebat setempat, bengkak, kadang mual dan berkeringat. Jarang berbahaya bagi orang dewasa sehat di Indonesia; waspadai anak kecil."
+   },
+   "firstAid": {
+    "en": [
+     "Wash with soap and water; cold compress.",
+     "Paracetamol for pain.",
+     "Seek care for children or if symptoms spread beyond the sting site."
+    ],
+    "id": [
+     "Cuci sabun dan air; kompres dingin.",
+     "Parasetamol untuk nyeri.",
+     "Ke fasilitas kesehatan untuk anak atau bila gejala meluas."
+    ]
+   }
+  },
+  {
+   "key": "rabies",
+   "severity": "deadly",
+   "name": {
+    "en": "Rabies (animal bites and scratches)",
+    "id": "Rabies (gigitan dan cakaran hewan)"
+   },
+   "onset": {
+    "en": "Weeks to months after exposure; almost always fatal once symptoms start",
+    "id": "Berminggu-minggu hingga berbulan-bulan; hampir selalu fatal bila gejala muncul"
+   },
+   "symptoms": {
+    "en": "Fever, tingling at the bite site, fear of water, agitation, paralysis. Prevention after a bite is nearly 100% effective if done promptly.",
+    "id": "Demam, kesemutan di bekas gigitan, takut air, gelisah, lumpuh. Pencegahan setelah gigitan hampir 100% efektif bila cepat."
+   },
+   "firstAid": {
+    "en": [
+     "Immediately wash the wound with soap and running water for 15 minutes.",
+     "Apply antiseptic (povidone-iodine or alcohol) — do not close the wound tightly.",
+     "Go to a puskesmas/hospital the same day for rabies vaccine (VAR) and possibly immunoglobulin (SAR).",
+     "Note the animal; report it to the local health/livestock office."
+    ],
+    "id": [
+     "Segera cuci luka dengan sabun dan air mengalir selama 15 menit.",
+     "Beri antiseptik (povidon iodin atau alkohol) — jangan menutup luka rapat.",
+     "Ke puskesmas/RS hari itu juga untuk vaksin anti rabies (VAR) dan mungkin serum (SAR).",
+     "Catat hewannya; laporkan ke dinas kesehatan/peternakan setempat."
+    ]
+   }
+  },
+  {
+   "key": "parasites_raw",
+   "severity": "caution",
+   "name": {
+    "en": "Parasites in raw or undercooked food",
+    "id": "Parasit dalam makanan mentah atau setengah matang"
+   },
+   "onset": {
+    "en": "Days to weeks",
+    "id": "Beberapa hari hingga minggu"
+   },
+   "symptoms": {
+    "en": "Depends on parasite: rat lungworm causes severe headache, stiff neck, tingling skin (eosinophilic meningitis); Gnathostoma causes migrating swellings; flukes and tapeworms cause abdominal problems.",
+    "id": "Tergantung parasit: cacing paru tikus menyebabkan sakit kepala hebat, kaku kuduk, kulit kesemutan (meningitis eosinofilik); Gnathostoma menyebabkan bengkak berpindah-pindah; cacing hati/pita menyebabkan gangguan perut."
+   },
+   "firstAid": {
+    "en": [
+     "Prevention: cook snails, slugs, frogs, freshwater fish, shrimp, crabs and eels thoroughly (boil 3–5 minutes or until fully cooked through).",
+     "Wash leafy greens well; snail slime on vegetables can carry larvae.",
+     "Severe headache with stiff neck after eating snails: seek medical care."
+    ],
+    "id": [
+     "Pencegahan: masak bekicot, siput, katak, ikan air tawar, udang, kepiting dan belut sampai benar-benar matang (rebus 3–5 menit atau sampai matang merata).",
+     "Cuci sayuran daun dengan baik; lendir siput pada sayuran dapat membawa larva.",
+     "Sakit kepala hebat dan kaku kuduk setelah makan siput: ke fasilitas kesehatan."
+    ]
+   }
+  },
+  {
+   "key": "zoonosis",
+   "severity": "caution",
+   "name": {
+    "en": "Diseases from animals (leptospirosis, salmonella, bird flu)",
+    "id": "Penyakit dari hewan (leptospirosis, salmonela, flu burung)"
+   },
+   "onset": {
+    "en": "2–30 days",
+    "id": "2–30 hari"
+   },
+   "symptoms": {
+    "en": "Fever, headache, muscle pain (calves), red eyes, jaundice (leptospirosis); diarrhoea (salmonella); fever and breathing problems after contact with sick poultry (bird flu).",
+    "id": "Demam, sakit kepala, nyeri otot (betis), mata merah, kuning (leptospirosis); diare (salmonela); demam dan sesak setelah kontak unggas sakit (flu burung)."
+   },
+   "firstAid": {
+    "en": [
+     "Use gloves or plastic bags to handle animals and carcasses; wash hands with soap.",
+     "Never eat animals found dead or that looked sick.",
+     "Cook meat thoroughly.",
+     "Fever after floods or animal contact: see a doctor and mention the exposure."
+    ],
+    "id": [
+     "Gunakan sarung tangan atau kantong plastik saat memegang hewan dan bangkai; cuci tangan pakai sabun.",
+     "Jangan makan hewan yang ditemukan mati atau tampak sakit.",
+     "Masak daging sampai matang.",
+     "Demam setelah banjir atau kontak hewan: periksa ke dokter dan sebutkan paparannya."
+    ]
+   }
+  },
+  {
+   "key": "irritant_sap",
+   "severity": "toxic",
+   "name": {
+    "en": "Caustic milky sap (blinding latex)",
+    "id": "Getah susu kaustik (getah pembuta)"
+   },
+   "onset": {
+    "en": "Immediate to a few hours",
+    "id": "Seketika hingga beberapa jam"
+   },
+   "symptoms": {
+    "en": "Burning skin, blisters; in the eye severe pain, swelling, temporary or permanent blindness. Smoke from burning the wood can also injure eyes and lungs.",
+    "id": "Kulit panas, melepuh; di mata sangat nyeri, bengkak, buta sementara atau permanen. Asap dari membakar kayunya juga dapat melukai mata dan paru."
+   },
+   "firstAid": {
+    "en": [
+     "Eyes: flush continuously with clean water for at least 15–20 minutes, then seek care.",
+     "Skin: wash with soap and plenty of water.",
+     "Never rub eyes; never use the wood for cooking fires."
+    ],
+    "id": [
+     "Mata: bilas terus-menerus dengan air bersih minimal 15–20 menit, lalu ke fasilitas kesehatan.",
+     "Kulit: cuci sabun dan air yang banyak.",
+     "Jangan mengucek mata; jangan pakai kayunya untuk memasak."
+    ]
+   }
+  },
+  {
+   "key": "contact_dermatitis",
+   "severity": "caution",
+   "name": {
+    "en": "Severe contact dermatitis (urushiol-type resins)",
+    "id": "Dermatitis kontak berat (resin tipe urushiol)"
+   },
+   "onset": {
+    "en": "Hours to 2 days",
+    "id": "Beberapa jam hingga 2 hari"
+   },
+   "symptoms": {
+    "en": "Intense itching, red swollen skin, blisters spreading where sap touched; can be severe on the face and genitals.",
+    "id": "Gatal hebat, kulit merah bengkak, lepuh menyebar di bagian yang terkena getah; bisa berat di wajah dan kelamin."
+   },
+   "firstAid": {
+    "en": [
+     "Wash skin with soap and lots of water as soon as possible; wash clothes and tools.",
+     "Cool compresses; do not scratch.",
+     "Seek care for face/eye involvement or widespread blisters."
+    ],
+    "id": [
+     "Cuci kulit dengan sabun dan banyak air secepatnya; cuci pakaian dan alat.",
+     "Kompres dingin; jangan digaruk.",
+     "Ke fasilitas kesehatan bila mengenai wajah/mata atau lepuh luas."
+    ]
+   }
+  },
+  {
+   "key": "neurotoxic_cycad",
+   "severity": "toxic",
+   "name": {
+    "en": "Cycad toxins (cycasin, BMAA)",
+    "id": "Racun sikas (sikasin, BMAA)"
+   },
+   "onset": {
+    "en": "Acute: 30 minutes–7 hours; chronic: years",
+    "id": "Akut: 30 menit–7 jam; kronis: bertahun-tahun"
+   },
+   "symptoms": {
+    "en": "Vomiting, abdominal pain, dizziness, liver injury; repeated consumption is linked to neurodegenerative disease and cancer risk.",
+    "id": "Muntah, nyeri perut, pusing, kerusakan hati; konsumsi berulang dikaitkan dengan penyakit saraf degeneratif dan risiko kanker."
+   },
+   "firstAid": {
+    "en": [
+     "Do not induce vomiting; seek medical care.",
+     "Give ORS if vomiting."
+    ],
+    "id": [
+     "Jangan memaksa muntah; ke fasilitas kesehatan.",
+     "Beri oralit bila muntah."
+    ]
+   }
+  },
+  {
+   "key": "pyrrolizidine",
+   "severity": "caution",
+   "name": {
+    "en": "Pyrrolizidine alkaloids (liver toxins)",
+    "id": "Alkaloid pirolizidin (racun hati)"
+   },
+   "onset": {
+    "en": "Weeks to months of repeated intake",
+    "id": "Berminggu-minggu hingga berbulan-bulan konsumsi berulang"
+   },
+   "symptoms": {
+    "en": "Abdominal swelling, liver enlargement and liver damage after frequent, long-term eating. Occasional cooked portions are low risk; avoid during pregnancy and for children as a staple.",
+    "id": "Perut membesar, hati membengkak dan rusak setelah sering dimakan jangka panjang. Sesekali dimasak berisiko rendah; hindari sebagai makanan pokok bagi ibu hamil dan anak."
+   },
+   "firstAid": {
+    "en": [
+     "No acute first aid; stop regular consumption and see a doctor if abdominal swelling appears."
+    ],
+    "id": [
+     "Tidak ada pertolongan akut; hentikan konsumsi rutin dan periksa ke dokter bila perut membengkak."
+    ]
+   }
+  },
+  {
+   "key": "solanine",
+   "severity": "toxic",
+   "name": {
+    "en": "Solanine-type glycoalkaloids (unripe nightshades, green potatoes)",
+    "id": "Glikoalkaloid tipe solanin (buah terung-terungan mentah, kentang hijau)"
+   },
+   "onset": {
+    "en": "2–12 hours",
+    "id": "2–12 jam"
+   },
+   "symptoms": {
+    "en": "Bitter or burning taste, nausea, vomiting, diarrhoea, headache, drowsiness; rarely confusion.",
+    "id": "Rasa pahit atau panas, mual, muntah, diare, sakit kepala, mengantuk; jarang: bingung."
+   },
+   "firstAid": {
+    "en": [
+     "Give ORS; seek care if severe or in children.",
+     "Eat only fully ripe berries; peel and cut away green parts of potatoes."
+    ],
+    "id": [
+     "Beri oralit; ke fasilitas kesehatan bila berat atau pada anak.",
+     "Makan hanya buah yang benar-benar matang; kupas dan buang bagian hijau kentang."
+    ]
+   }
+  },
+  {
+   "key": "gi_irritant",
+   "severity": "caution",
+   "name": {
+    "en": "Gut irritants (saponins, purgative oils)",
+    "id": "Iritan pencernaan (saponin, minyak pencahar)"
+   },
+   "onset": {
+    "en": "30 minutes to a few hours",
+    "id": "30 menit hingga beberapa jam"
+   },
+   "symptoms": {
+    "en": "Nausea, vomiting, cramps, diarrhoea; dehydration is the main risk.",
+    "id": "Mual, muntah, kram, diare; risiko utama adalah dehidrasi."
+   },
+   "firstAid": {
+    "en": [
+     "Give ORS in frequent small sips.",
+     "Seek care if the person cannot keep fluids down, has blood in stool, or is a small child."
+    ],
+    "id": [
+     "Beri oralit sering, sedikit-sedikit.",
+     "Ke fasilitas kesehatan bila tidak bisa minum, BAB berdarah, atau korban anak kecil."
+    ]
+   }
+  },
+  {
+   "key": "rotenone",
+   "severity": "toxic",
+   "name": {
+    "en": "Rotenone (fish-poison compound)",
+    "id": "Rotenon (senyawa tuba)"
+   },
+   "onset": {
+    "en": "Hours",
+    "id": "Beberapa jam"
+   },
+   "symptoms": {
+    "en": "Burning mouth, vomiting, abdominal pain, muscle tremors, drowsiness; large amounts can depress breathing.",
+    "id": "Mulut panas, muntah, nyeri perut, otot gemetar, mengantuk; jumlah besar dapat menekan pernapasan."
+   },
+   "firstAid": {
+    "en": [
+     "Do not induce vomiting; seek medical care.",
+     "Monitor breathing."
+    ],
+    "id": [
+     "Jangan memaksa muntah; ke fasilitas kesehatan.",
+     "Awasi pernapasan."
+    ]
+   }
+  },
+  {
+   "key": "mimosine",
+   "severity": "caution",
+   "name": {
+    "en": "Mimosine (lamtoro amino acid)",
+    "id": "Mimosin (asam amino lamtoro)"
+   },
+   "onset": {
+    "en": "Days to weeks of heavy eating",
+    "id": "Berhari-hari hingga berminggu-minggu bila banyak dimakan"
+   },
+   "symptoms": {
+    "en": "Hair loss, thyroid problems with large or prolonged intake. Small amounts of cooked young seeds are traditional food.",
+    "id": "Rambut rontok, gangguan tiroid bila banyak atau lama dikonsumsi. Sedikit biji muda yang dimasak adalah makanan tradisional."
+   },
+   "firstAid": {
+    "en": [
+     "Limit intake; stop if hair loss occurs."
+    ],
+    "id": [
+     "Batasi jumlah; hentikan bila rambut rontok."
+    ]
+   }
+  },
+  {
+   "key": "l_dopa",
+   "severity": "caution",
+   "name": {
+    "en": "L-DOPA and irritant hairs (velvet bean)",
+    "id": "L-DOPA dan bulu gatal (kara benguk)"
+   },
+   "onset": {
+    "en": "Hours",
+    "id": "Beberapa jam"
+   },
+   "symptoms": {
+    "en": "Unprocessed seeds: nausea, vomiting, agitation, confusion, fast heartbeat. Pod hairs: intense itching on skin and eyes.",
+    "id": "Biji belum diolah: mual, muntah, gelisah, bingung, jantung berdebar. Bulu polong: gatal hebat di kulit dan mata."
+   },
+   "firstAid": {
+    "en": [
+     "Give fluids; seek care if confused or heart racing.",
+     "Itchy hairs: remove with sticky tape; wash with soap."
+    ],
+    "id": [
+     "Beri cairan; ke fasilitas kesehatan bila bingung atau jantung berdebar kencang.",
+     "Bulu gatal: angkat dengan selotip; cuci sabun."
+    ]
+   }
+  },
+  {
+   "key": "hepatotoxic_plant",
+   "severity": "toxic",
+   "name": {
+    "en": "Liver-damaging plant compounds",
+    "id": "Senyawa tumbuhan perusak hati"
+   },
+   "onset": {
+    "en": "Hours to days",
+    "id": "Beberapa jam hingga hari"
+   },
+   "symptoms": {
+    "en": "Vomiting, weakness, abdominal pain, then jaundice (yellow eyes/skin), dark urine; can be delayed.",
+    "id": "Muntah, lemas, nyeri perut, lalu kuning (mata/kulit), urin gelap; bisa tertunda."
+   },
+   "firstAid": {
+    "en": [
+     "Seek medical care; avoid alcohol and paracetamol overuse.",
+     "Bring the plant for identification."
+    ],
+    "id": [
+     "Ke fasilitas kesehatan; hindari alkohol dan parasetamol berlebihan.",
+     "Bawa tumbuhannya untuk identifikasi."
+    ]
+   }
+  },
+  {
+   "key": "plant_neurotoxin",
+   "severity": "deadly",
+   "name": {
+    "en": "Fast-acting plant nerve toxins (hemlock, monkshood, heartbreak grass)",
+    "id": "Racun saraf tumbuhan cepat (hemlok, akonit, tali putri racun/Gelsemium)"
+   },
+   "onset": {
+    "en": "15 minutes to 2 hours",
+    "id": "15 menit hingga 2 jam"
+   },
+   "symptoms": {
+    "en": "Burning or numb mouth, vomiting, muscle twitching or weakness, seizures, dizziness, irregular heartbeat, breathing paralysis.",
+    "id": "Mulut terbakar atau mati rasa, muntah, otot berkedut atau lemas, kejang, pusing, detak jantung tidak teratur, lumpuh napas."
+   },
+   "firstAid": {
+    "en": [
+     "Call 112 / 119 immediately.",
+     "Do NOT induce vomiting.",
+     "Recovery position; rescue breaths/CPR if breathing stops.",
+     "Bring the plant."
+    ],
+    "id": [
+     "Segera hubungi 112 / 119.",
+     "JANGAN memaksa muntah.",
+     "Posisi pemulihan; napas buatan/RJP bila napas berhenti.",
+     "Bawa tumbuhannya."
+    ]
+   }
+  },
+  {
+   "key": "methanol",
+   "severity": "deadly",
+   "name": {
+    "en": "Methanol (bootleg 'oplosan' liquor, spirits, thinner)",
+    "id": "Metanol (miras oplosan, spiritus, tiner)"
+   },
+   "onset": {
+    "en": "12–24 hours (longer if drunk with ordinary alcohol)",
+    "id": "12–24 jam (lebih lama bila diminum bersama alkohol biasa)"
+   },
+   "symptoms": {
+    "en": "Feeling drunk, then nausea, abdominal pain, fast deep breathing, blurred vision or 'snowstorm' vision, blindness, seizures, coma. Several people falling ill after the same drink is a strong sign.",
+    "id": "Seperti mabuk, lalu mual, nyeri perut, napas cepat dan dalam, pandangan kabur atau 'bersalju', buta, kejang, koma. Beberapa orang sakit setelah minuman yang sama adalah tanda kuat."
+   },
+   "firstAid": {
+    "en": [
+     "Go to hospital immediately — even if the person feels OK; delay causes blindness and death.",
+     "Everyone who drank the same batch must be checked.",
+     "Hospitals treat with antidote (fomepizole or medical ethanol), bicarbonate and dialysis."
+    ],
+    "id": [
+     "Segera ke RS — walau merasa baik; terlambat menyebabkan buta dan kematian.",
+     "Semua yang ikut minum dari sumber yang sama wajib diperiksa.",
+     "RS menangani dengan penawar (fomepizol atau etanol medis), bikarbonat, dan cuci darah."
+    ]
+   }
+  },
+  {
+   "key": "carbon_monoxide",
+   "severity": "deadly",
+   "name": {
+    "en": "Carbon monoxide (generators, charcoal, engines indoors)",
+    "id": "Karbon monoksida (genset, arang, mesin di ruang tertutup)"
+   },
+   "onset": {
+    "en": "Minutes to hours; often during sleep",
+    "id": "Menit hingga jam; sering saat tidur"
+   },
+   "symptoms": {
+    "en": "Headache, dizziness, nausea, weakness, confusion, several people/pets in the same room feeling ill, collapse. Odourless and invisible.",
+    "id": "Sakit kepala, pusing, mual, lemas, bingung, beberapa orang/hewan di ruangan sama ikut sakit, pingsan. Tidak berbau dan tidak terlihat."
+   },
+   "firstAid": {
+    "en": [
+     "Get everyone into fresh air immediately; turn off the source only if safe.",
+     "Call 112 / 119; CPR if not breathing.",
+     "Prevention: never run generators, charcoal stoves or engines inside tents, houses or garages; keep 6 m from windows."
+    ],
+    "id": [
+     "Segera bawa semua orang ke udara segar; matikan sumber hanya bila aman.",
+     "Hubungi 112 / 119; RJP bila tidak bernapas.",
+     "Pencegahan: jangan nyalakan genset, tungku arang, atau mesin di dalam tenda, rumah, atau garasi; jarak 6 m dari jendela."
+    ]
+   }
+  },
+  {
+   "key": "organophosphate",
+   "severity": "deadly",
+   "name": {
+    "en": "Insecticide poisoning (organophosphates, carbamates)",
+    "id": "Keracunan insektisida (organofosfat, karbamat)"
+   },
+   "onset": {
+    "en": "Minutes to hours",
+    "id": "Menit hingga jam"
+   },
+   "symptoms": {
+    "en": "Pinpoint pupils, drooling, sweating, vomiting, diarrhoea, muscle twitching, slow pulse, wheezing, breathing failure; chemical smell.",
+    "id": "Pupil sangat kecil, ngiler, berkeringat, muntah, diare, otot berkedut, nadi lambat, napas berbunyi, gagal napas; bau kimia."
+   },
+   "firstAid": {
+    "en": [
+     "Call 112 / 119; protect yourself with gloves.",
+     "Remove contaminated clothes; wash skin with soap and water.",
+     "Do NOT induce vomiting; recovery position; CPR if needed (avoid mouth-to-mouth).",
+     "Bring the product container to hospital (atropine antidote)."
+    ],
+    "id": [
+     "Hubungi 112 / 119; lindungi diri dengan sarung tangan.",
+     "Lepas pakaian tercemar; cuci kulit dengan sabun dan air.",
+     "JANGAN memaksa muntah; posisi pemulihan; RJP bila perlu (hindari napas buatan mulut ke mulut).",
+     "Bawa kemasan produknya ke RS (penawar atropin)."
+    ]
+   }
+  },
+  {
+   "key": "corrosive",
+   "severity": "toxic",
+   "name": {
+    "en": "Corrosives (bleach, drain cleaner, battery acid, lime)",
+    "id": "Bahan korosif (pemutih, pembersih saluran, air aki, kapur)"
+   },
+   "onset": {
+    "en": "Immediate",
+    "id": "Seketika"
+   },
+   "symptoms": {
+    "en": "Burning mouth and throat, drooling, painful swallowing, vomiting, chest pain, breathing difficulty; skin and eye burns.",
+    "id": "Mulut dan tenggorokan terbakar, ngiler, sakit menelan, muntah, nyeri dada, sesak; luka bakar kulit dan mata."
+   },
+   "firstAid": {
+    "en": [
+     "Do NOT induce vomiting; do not give anything to 'neutralise'.",
+     "Rinse mouth; small sips of water only if able to swallow.",
+     "Eyes/skin: flush with running water 20 minutes.",
+     "Call 112 / 119."
+    ],
+    "id": [
+     "JANGAN memaksa muntah; jangan beri apa pun untuk 'menetralkan'.",
+     "Kumur; minum sedikit air hanya bila bisa menelan.",
+     "Mata/kulit: bilas air mengalir 20 menit.",
+     "Hubungi 112 / 119."
+    ]
+   }
+  },
+  {
+   "key": "hydrocarbon",
+   "severity": "toxic",
+   "name": {
+    "en": "Fuels (kerosene, petrol, solar/diesel)",
+    "id": "Bahan bakar (minyak tanah, bensin, solar)"
+   },
+   "onset": {
+    "en": "Minutes to 6 hours",
+    "id": "Menit hingga 6 jam"
+   },
+   "symptoms": {
+    "en": "Coughing, choking, gasping (fuel entered the lungs), vomiting, drowsiness; lung damage may worsen over hours.",
+    "id": "Batuk, tersedak, napas tersengal (bahan bakar masuk paru), muntah, mengantuk; kerusakan paru bisa memburuk dalam beberapa jam."
+   },
+   "firstAid": {
+    "en": [
+     "Do NOT induce vomiting (this sends fuel into lungs).",
+     "Seek care if any coughing or breathing change.",
+     "Store fuel only in labelled containers, never in drink bottles."
+    ],
+    "id": [
+     "JANGAN memaksa muntah (membuat bahan bakar masuk paru).",
+     "Ke fasilitas kesehatan bila batuk atau napas berubah.",
+     "Simpan bahan bakar hanya di wadah berlabel, jangan di botol minuman."
+    ]
+   }
+  },
+  {
+   "key": "aflatoxin",
+   "severity": "toxic",
+   "name": {
+    "en": "Mould toxins (aflatoxin) in grains and nuts",
+    "id": "Racun jamur kapang (aflatoksin) pada biji-bijian dan kacang"
+   },
+   "onset": {
+    "en": "Days (large doses) to years (chronic)",
+    "id": "Beberapa hari (dosis besar) hingga bertahun-tahun (kronis)"
+   },
+   "symptoms": {
+    "en": "Large exposures: vomiting, abdominal pain, jaundice, liver failure. Chronic: liver cancer, stunted growth in children.",
+    "id": "Paparan besar: muntah, nyeri perut, kuning, gagal hati. Kronis: kanker hati, anak tumbuh pendek."
+   },
+   "firstAid": {
+    "en": [
+     "Discard mouldy, discoloured, shrivelled or musty-smelling peanuts, corn and grains — cooking does not remove aflatoxin.",
+     "Dry harvests quickly and store off the ground in dry, ventilated containers."
+    ],
+    "id": [
+     "Buang kacang tanah, jagung, dan biji-bijian yang berjamur, berubah warna, keriput, atau berbau apek — dimasak tidak menghilangkan aflatoksin.",
+     "Keringkan hasil panen dengan cepat dan simpan di wadah kering berventilasi, tidak di lantai."
+    ]
+   }
+  },
+  {
+   "key": "heavy_metal",
+   "severity": "toxic",
+   "name": {
+    "en": "Heavy metals (mercury, lead)",
+    "id": "Logam berat (merkuri, timbal)"
+   },
+   "onset": {
+    "en": "Weeks to years",
+    "id": "Berminggu-minggu hingga bertahun-tahun"
+   },
+   "symptoms": {
+    "en": "Tremor, irritability, memory problems, numbness, kidney damage; harms unborn babies and children.",
+    "id": "Gemetar, mudah marah, gangguan ingatan, mati rasa, kerusakan ginjal; membahayakan janin dan anak."
+   },
+   "firstAid": {
+    "en": [
+     "Avoid fish and water from rivers below small-scale gold mining.",
+     "Never heat mercury-gold amalgam indoors or near children."
+    ],
+    "id": [
+     "Hindari ikan dan air dari sungai di hilir tambang emas rakyat.",
+     "Jangan memanaskan amalgam emas-merkuri di dalam rumah atau dekat anak."
+    ]
+   }
+  },
+  {
+   "key": "smoke_ash",
+   "severity": "caution",
+   "name": {
+    "en": "Smoke, haze and volcanic ash",
+    "id": "Asap, kabut asap, dan abu vulkanik"
+   },
+   "onset": {
+    "en": "Minutes to hours",
+    "id": "Menit hingga jam"
+   },
+   "symptoms": {
+    "en": "Cough, sore throat, itchy eyes, breathlessness; asthma and heart/lung disease can worsen. Fine particles (PM2.5) penetrate deep into lungs.",
+    "id": "Batuk, tenggorokan perih, mata gatal, sesak; asma dan penyakit jantung/paru dapat memburuk. Partikel halus (PM2.5) masuk jauh ke paru."
+   },
+   "firstAid": {
+    "en": [
+     "Stay indoors with doors/windows closed; wet towels at gaps.",
+     "Outside, wear a well-fitted N95/KN95 mask — surgical and cloth masks filter far less.",
+     "Rinse eyes with clean water; do not rub.",
+     "Seek care for chest pain, severe breathlessness, or asthma not responding to inhaler."
+    ],
+    "id": [
+     "Tetap di dalam ruangan, pintu/jendela tertutup; handuk basah di celah.",
+     "Di luar, gunakan masker N95/KN95 yang rapat — masker bedah dan kain menyaring jauh lebih sedikit.",
+     "Bilas mata dengan air bersih; jangan dikucek.",
+     "Ke fasilitas kesehatan bila nyeri dada, sesak berat, atau asma tidak membaik dengan inhaler."
+    ]
+   }
+  },
+  {
+   "key": "chelonitoxism",
+   "severity": "deadly",
+   "name": {
+    "en": "Chelonitoxism (sea turtle meat poisoning)",
+    "id": "Chelonitoksisme (keracunan daging penyu)"
+   },
+   "onset": {
+    "en": "Hours to several days",
+    "id": "Beberapa jam hingga beberapa hari"
+   },
+   "symptoms": {
+    "en": "Burning mouth and throat ulcers, vomiting, diarrhoea, drowsiness, liver and kidney failure, coma. Breastfed infants of mothers who ate turtle can be poisoned.",
+    "id": "Mulut dan tenggorokan perih berlubang (sariawan), muntah, diare, mengantuk, gagal hati dan ginjal, koma. Bayi yang disusui ibu yang makan penyu dapat ikut keracunan."
+   },
+   "firstAid": {
+    "en": [
+     "Go to hospital; everyone who ate the meal must be checked.",
+     "Mothers who ate turtle should stop breastfeeding until medically assessed.",
+     "Give ORS if vomiting/diarrhoea."
+    ],
+    "id": [
+     "Segera ke RS; semua yang ikut makan wajib diperiksa.",
+     "Ibu yang makan penyu sebaiknya berhenti menyusui sampai diperiksa tenaga kesehatan.",
+     "Beri oralit bila muntah/diare."
+    ]
+   }
+  },
+  {
+   "key": "hallucinogen",
+   "severity": "toxic",
+   "name": {
+    "en": "Hallucinogenic mushrooms (psilocybin)",
+    "id": "Jamur halusinogen (psilosibin)"
+   },
+   "onset": {
+    "en": "20–60 minutes; lasts 4–8 hours",
+    "id": "20–60 menit; berlangsung 4–8 jam"
+   },
+   "symptoms": {
+    "en": "Hallucinations, panic, confusion, fast heartbeat, vomiting; danger comes mainly from accidents and from confusion with deadly species.",
+    "id": "Halusinasi, panik, bingung, jantung berdebar, muntah; bahaya utama dari kecelakaan dan tertukar dengan jamur mematikan."
+   },
+   "firstAid": {
+    "en": [
+     "Keep the person calm in a safe quiet place; do not leave alone.",
+     "Seek care if chest pain, seizures, very high temperature, or if mushroom identity is uncertain (possible amatoxin)."
+    ],
+    "id": [
+     "Tenangkan di tempat aman dan sepi; jangan ditinggal.",
+     "Ke fasilitas kesehatan bila nyeri dada, kejang, suhu sangat tinggi, atau jenis jamur tidak pasti (mungkin amatoksin)."
+    ]
+   }
+  },
+  {
+   "key": "trichothecene",
+   "severity": "deadly",
+   "name": {
+    "en": "Trichothecene mushroom toxins (poison fire coral)",
+    "id": "Racun trikotesena jamur (jamur jari api)"
+   },
+   "onset": {
+    "en": "30 minutes to hours; organ failure over days",
+    "id": "30 menit hingga beberapa jam; gagal organ dalam beberapa hari"
+   },
+   "symptoms": {
+    "en": "Vomiting, diarrhoea, low blood pressure, then skin peeling, hair loss, falling blood counts and multi-organ failure. Skin contact alone can cause rashes.",
+    "id": "Muntah, diare, tekanan darah turun, lalu kulit mengelupas, rambut rontok, sel darah turun, dan gagal multi-organ. Sentuhan kulit saja dapat menimbulkan ruam."
+   },
+   "firstAid": {
+    "en": [
+     "Hospital immediately; bring the specimen in a bag (do not touch bare-handed).",
+     "Wash any skin that touched it."
+    ],
+    "id": [
+     "Segera ke RS; bawa sampel dalam kantong (jangan dipegang langsung).",
+     "Cuci kulit yang menyentuhnya."
+    ]
+   }
+  }
+ ]
+}

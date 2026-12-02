@@ -1,0 +1,764 @@
+[
+ {
+  "id": "quercus-acorns",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Quercus / Lithocarpus spp.",
+  "names": {
+   "id": "Pasang (ek)",
+   "en": "Acorns (oak)",
+   "alt": [
+    "Pasang",
+    "Fagaceae nuts"
+   ]
+  },
+  "status": "processing",
+  "famine": 4,
+  "regions": [
+   "GL",
+   "TEMP",
+   "ID"
+  ],
+  "parts": {
+   "nut": "processing"
+  },
+  "summary": {
+   "en": "Major historic famine food worldwide; bitter tannins must be leached out first. Indonesian mountain oaks (pasang) produce similar nuts.",
+   "id": "Pangan paceklik utama dalam sejarah dunia; tanin pahit harus dilarutkan dulu. Pohon pasang di pegunungan Indonesia menghasilkan buah serupa."
+  },
+  "identify": {
+   "en": "Nut sitting in a scaly cup; oak trees with lobed or leathery leaves.",
+   "id": "Buah keras duduk dalam mangkuk bersisik; pohon ek berdaun bercuping atau berkulit."
+  },
+  "prepare": {
+   "en": "Shell, crush, soak in many changes of water (or boil in several changes) until no longer bitter; dry and grind to flour.",
+   "id": "Kupas, tumbuk, rendam dengan berkali-kali ganti air (atau rebus dengan beberapa kali ganti air) sampai tidak pahit; keringkan dan giling jadi tepung."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76",
+   "purdue-famine"
+  ]
+ },
+ {
+  "id": "taraxacum-officinale",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Taraxacum officinale",
+  "names": {
+   "id": "Randa tapak",
+   "en": "Dandelion",
+   "alt": [
+    "Jombang"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "GL",
+   "TEMP",
+   "ID"
+  ],
+  "parts": {
+   "whole": "edible"
+  },
+  "summary": {
+   "en": "Whole plant edible; leaves bitter (boil), roots roasted. Common in cool highlands.",
+   "id": "Seluruh tumbuhan dapat dimakan; daun pahit (rebus), akar disangrai. Umum di dataran tinggi sejuk."
+  },
+  "identify": {
+   "en": "Rosette of toothed leaves, hollow leafless stalk with single yellow flower, white sap, puffball seed head.",
+   "id": "Roset daun bergerigi, tangkai berongga tanpa daun dengan satu bunga kuning, getah putih, kepala biji bulat berbulu."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "plantago-major",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Plantago major",
+  "names": {
+   "id": "Daun sendok",
+   "en": "Broadleaf plantain",
+   "alt": [
+    "Ki urat"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "GL",
+   "ID"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "seed": "edible"
+  },
+  "summary": {
+   "en": "Common lawn weed; young leaves cooked; crushed leaf is a traditional wound poultice.",
+   "id": "Gulma halaman umum; daun muda dimasak; daun yang dilumatkan adalah tapal luka tradisional."
+  },
+  "identify": {
+   "en": "Flat rosette of broad oval leaves with 5–9 strong parallel veins; slender seed spikes.",
+   "id": "Roset datar daun lebar lonjong dengan 5–9 tulang daun sejajar yang kuat; bulir biji ramping."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "urtica-dioica",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Urtica spp. / Laportea spp.",
+  "names": {
+   "id": "Jelatang",
+   "en": "Stinging nettle",
+   "alt": [
+    "Pulus (Laportea)"
+   ]
+  },
+  "status": "processing",
+  "famine": 3,
+  "regions": [
+   "GL",
+   "TEMP"
+  ],
+  "parts": {
+   "leaf_young": "processing"
+  },
+  "summary": {
+   "en": "Nutritious once cooked — heat destroys the sting. Tropical giant nettles (Dendrocnide, 'jelatang gajah') sting severely; avoid them.",
+   "id": "Bergizi setelah dimasak — panas menghilangkan sengatnya. Jelatang gajah tropis (Dendrocnide) menyengat sangat parah; hindari."
+  },
+  "identify": {
+   "en": "Herb with toothed opposite leaves covered in fine stinging hairs.",
+   "id": "Terna berdaun bergerigi berhadapan, tertutup rambut halus menyengat."
+  },
+  "prepare": {
+   "en": "Pick with gloves; boil 2–3 minutes.",
+   "id": "Petik pakai sarung tangan; rebus 2–3 menit."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "pinus-spp",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Pinus spp. (incl. P. merkusii)",
+  "names": {
+   "id": "Pinus",
+   "en": "Pine",
+   "alt": [
+    "Tusam"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "GL",
+   "ID"
+  ],
+  "parts": {
+   "inner_bark": "edible",
+   "needle": "caution",
+   "seed": "edible"
+  },
+  "summary": {
+   "en": "Inner bark (cambium) and seeds are emergency calories; needle tea gives vitamin C. Avoid needle tea in pregnancy; never confuse with yew (deadly) or ornamental 'pines' that are not true pines.",
+   "id": "Kulit dalam (kambium) dan biji adalah kalori darurat; teh daun jarum memberi vitamin C. Hindari teh daun jarum saat hamil; jangan tertukar dengan yew (mematikan) atau 'pinus' hias yang bukan pinus sejati."
+  },
+  "identify": {
+   "en": "True pines have needles in bundles of 2–5 joined at the base by a papery sheath; woody cones.",
+   "id": "Pinus sejati berdaun jarum dalam ikatan 2–5 yang menyatu di pangkal dengan selubung tipis; buah kerucut berkayu."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "taxus-baccata"
+  ],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "chenopodium-album",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Chenopodium album",
+  "names": {
+   "id": "Bayam kaki angsa",
+   "en": "Lamb's quarters / fat hen",
+   "alt": []
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "GL",
+   "TEMP"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "seed": "edible"
+  },
+  "summary": {
+   "en": "Spinach-like weed; cook and drain (oxalate, saponins in seeds).",
+   "id": "Gulma mirip bayam; masak dan buang airnya (oksalat, saponin pada biji)."
+  },
+  "identify": {
+   "en": "Goosefoot-shaped leaves with a whitish mealy coating, especially on young tips.",
+   "id": "Daun bentuk kaki angsa berlapis tepung keputihan, terutama di pucuk."
+  },
+  "hazards": [
+   "soluble_oxalate"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "trifolium-spp",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Trifolium spp.",
+  "names": {
+   "id": "Klover",
+   "en": "Clover",
+   "alt": []
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "GL",
+   "TEMP"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "flower": "edible"
+  },
+  "summary": {
+   "en": "Leaves and flowers edible, better cooked; large raw amounts cause bloating.",
+   "id": "Daun dan bunga dapat dimakan, lebih baik dimasak; mentah dalam jumlah besar menyebabkan kembung."
+  },
+  "identify": {
+   "en": "Three-part leaves often with pale chevrons; round white or pink flower heads.",
+   "id": "Daun tiga helai, sering bercorak pucat bentuk V; kepala bunga bulat putih atau merah muda."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "allium-ursinum",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Allium ursinum and wild onions",
+  "names": {
+   "id": "Bawang liar",
+   "en": "Wild garlic / ramsons",
+   "alt": [
+    "Wild onion"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "GL",
+   "TEMP"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "bulb": "edible"
+  },
+  "summary": {
+   "en": "Edible, but deadly lookalikes (lily of the valley, autumn crocus, death camas) grow in the same places. Every single leaf must smell of garlic/onion — and wash hands between tests, because the smell lingers.",
+   "id": "Dapat dimakan, tetapi tumbuhan mirip yang mematikan (lily of the valley, autumn crocus) tumbuh di tempat yang sama. Setiap helai harus berbau bawang — cuci tangan di antara uji, karena baunya menempel."
+  },
+  "identify": {
+   "en": "Broad soft leaves from a small bulb; white star flowers in round umbels; strong garlic smell when crushed.",
+   "id": "Daun lebar lunak dari umbi kecil; bunga bintang putih dalam payung bulat; bau bawang kuat bila diremas."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "convallaria-majalis",
+   "colchicum-autumnale"
+  ],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "sambucus-spp",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Sambucus spp.",
+  "names": {
+   "id": "Elderberry",
+   "en": "Elderberry",
+   "alt": []
+  },
+  "status": "processing",
+  "famine": 2,
+  "regions": [
+   "GL",
+   "TEMP",
+   "ID"
+  ],
+  "parts": {
+   "fruit_ripe": "processing",
+   "fruit_unripe": "toxic",
+   "leaf": "toxic",
+   "stem": "toxic"
+  },
+  "summary": {
+   "en": "Ripe berries are edible once cooked; raw berries, green berries, leaves and stems release cyanide.",
+   "id": "Buah matang dapat dimakan setelah dimasak; buah mentah, buah hijau, daun, dan batang melepas sianida."
+  },
+  "identify": {
+   "en": "Shrub with opposite compound leaves; flat clusters of tiny cream flowers; dark purple berries.",
+   "id": "Perdu daun majemuk berhadapan; bunga kecil krem bergerombol datar; buah ungu tua."
+  },
+  "prepare": {
+   "en": "Remove all stems; cook ripe berries thoroughly.",
+   "id": "Buang semua tangkai; masak buah matang sampai matang."
+  },
+  "hazards": [
+   "cyanogenic"
+  ],
+  "lookalikes": [
+   "cicuta-maculata"
+  ],
+  "sources": [
+   "fm21-76"
+  ]
+ },
+ {
+  "id": "pteridium-aquilinum",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Pteridium aquilinum",
+  "names": {
+   "id": "Pakis bracken",
+   "en": "Bracken fern",
+   "alt": [
+    "Paku bracken"
+   ]
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "GL",
+   "ID"
+  ],
+  "parts": {
+   "frond_young": "caution",
+   "rhizome": "caution"
+  },
+  "summary": {
+   "en": "Eaten in parts of Asia after soaking and boiling, but contains a carcinogen and a vitamin B1-destroying enzyme. Only as occasional, well-processed food.",
+   "id": "Dimakan di sebagian Asia setelah direndam dan direbus, tetapi mengandung zat pemicu kanker dan enzim perusak vitamin B1. Hanya sesekali dan diolah dengan baik."
+  },
+  "identify": {
+   "en": "Large triangular fronds on tall stiff stalks, in dry sunny open land; fiddleheads covered in silver-brown hairs.",
+   "id": "Daun besar segitiga di tangkai tinggi kaku, di lahan terbuka kering bermatahari; pucuk melingkar berbulu cokelat keperakan."
+  },
+  "prepare": {
+   "en": "Soak in ash or baking soda water overnight, boil, discard water; eat rarely.",
+   "id": "Rendam semalam di air abu atau soda kue, rebus, buang airnya; jarang dimakan."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [
+   "diplazium-esculentum"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "phytolacca-americana",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Phytolacca americana / P. octandra",
+  "names": {
+   "id": "Pokeweed",
+   "en": "Pokeweed",
+   "alt": [
+    "Inkweed"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "GL",
+   "ID"
+  ],
+  "parts": {
+   "root": "deadly",
+   "fruit": "toxic",
+   "leaf": "toxic"
+  },
+  "summary": {
+   "en": "Root and berries are poisonous; young shoots are eaten in some cultures only after boiling in multiple waters — not recommended.",
+   "id": "Akar dan buahnya beracun; pucuk muda dimakan di beberapa budaya setelah direbus berkali-kali ganti air — tidak dianjurkan."
+  },
+  "identify": {
+   "en": "Tall herb with magenta stems; long drooping clusters of dark purple-black berries.",
+   "id": "Terna tinggi berbatang ungu-merah; tandan panjang menjuntai berisi buah ungu kehitaman."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [
+   "sambucus-spp"
+  ],
+  "sources": [
+   "inchem"
+  ]
+ },
+ {
+  "id": "cicuta-maculata",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Cicuta spp.",
+  "names": {
+   "id": "Hemlok air",
+   "en": "Water hemlock",
+   "alt": []
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "TEMP"
+  ],
+  "parts": {
+   "root": "deadly",
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Possibly the most toxic plant in North America; a bite of root causes violent seizures. Never eat wild carrot-family plants unless expert-identified.",
+   "id": "Mungkin tumbuhan paling beracun di Amerika Utara; sedikit akarnya menyebabkan kejang hebat. Jangan makan tumbuhan keluarga wortel liar kecuali diidentifikasi ahli."
+  },
+  "identify": {
+   "en": "Wet ground; umbrellas of small white flowers; hollow chambered roots oozing yellowish oily liquid.",
+   "id": "Tanah basah; payung bunga putih kecil; akar berongga bersekat mengeluarkan cairan berminyak kekuningan."
+  },
+  "hazards": [
+   "plant_neurotoxin"
+  ],
+  "lookalikes": [
+   "sambucus-spp"
+  ],
+  "sources": [
+   "inchem"
+  ]
+ },
+ {
+  "id": "conium-maculatum",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Conium maculatum",
+  "names": {
+   "id": "Hemlok racun",
+   "en": "Poison hemlock",
+   "alt": []
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "TEMP",
+   "GL"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Looks like wild carrot or parsley; causes ascending paralysis.",
+   "id": "Mirip wortel liar atau peterseli; menyebabkan lumpuh dari bawah ke atas."
+  },
+  "identify": {
+   "en": "Tall, hairless stems with purple blotches; fern-like leaves; mousy smell; white flower umbrellas.",
+   "id": "Batang tinggi tidak berbulu dengan bercak ungu; daun seperti pakis; bau apek seperti tikus; payung bunga putih."
+  },
+  "hazards": [
+   "plant_neurotoxin"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "inchem"
+  ]
+ },
+ {
+  "id": "aconitum-spp",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Aconitum spp.",
+  "names": {
+   "id": "Akonit",
+   "en": "Monkshood / aconite",
+   "alt": [
+    "附子 / 草乌 (fùzǐ / cǎowū)"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "TEMP",
+   "AS"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Root is used in Chinese herbal medicine only after processing; poisoning from improperly prepared root, herb wine, or mistaken identity is common in China. Causes numbness and fatal arrhythmias.",
+   "id": "Akarnya dipakai dalam pengobatan herbal Tiongkok setelah diolah; keracunan karena olahan salah, arak herbal, atau salah kenal sering terjadi di Tiongkok. Menyebabkan mati rasa dan gangguan irama jantung fatal."
+  },
+  "identify": {
+   "en": "Hand-shaped deeply cut leaves; tall spikes of hooded blue-purple flowers.",
+   "id": "Daun menjari terbelah dalam; bulir tinggi bunga bertudung biru-ungu."
+  },
+  "hazards": [
+   "plant_neurotoxin",
+   "cardiac_glycoside"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "hk-toxicplant"
+  ]
+ },
+ {
+  "id": "taxus-baccata",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Taxus spp.",
+  "names": {
+   "id": "Yew",
+   "en": "Yew",
+   "alt": [
+    "红豆杉 (hóngdòushān)"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "TEMP",
+   "AS"
+  ],
+  "parts": {
+   "seed": "deadly",
+   "leaf": "deadly",
+   "aril": "caution"
+  },
+  "summary": {
+   "en": "Needles and seeds stop the heart; even the sweet red cup around the seed should not be risked because the seed inside is deadly.",
+   "id": "Daun jarum dan biji menghentikan jantung; bahkan selaput merah manis di sekeliling biji jangan diambil risikonya karena biji di dalamnya mematikan."
+  },
+  "identify": {
+   "en": "Flat dark-green needles in two rows; red cup-shaped berries with a dark seed visible.",
+   "id": "Daun jarum pipih hijau tua tersusun dua baris; buah merah bentuk mangkuk dengan biji gelap terlihat."
+  },
+  "hazards": [
+   "cardiac_glycoside"
+  ],
+  "lookalikes": [
+   "pinus-spp"
+  ],
+  "sources": [
+   "inchem"
+  ]
+ },
+ {
+  "id": "digitalis-purpurea",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Digitalis spp.",
+  "names": {
+   "id": "Digitalis",
+   "en": "Foxglove",
+   "alt": []
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "TEMP",
+   "ID"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Source of heart drugs; leaves mistaken for comfrey or borage cause fatal poisoning. Grown in Indonesian highlands as a medicinal crop.",
+   "id": "Sumber obat jantung; daunnya yang dikira tanaman herbal lain menyebabkan keracunan fatal. Ditanam di dataran tinggi Indonesia sebagai tanaman obat."
+  },
+  "identify": {
+   "en": "Rosette of soft hairy leaves; tall spike of tubular purple/pink spotted flowers.",
+   "id": "Roset daun lunak berbulu; bulir tinggi bunga tabung ungu/merah muda berbintik."
+  },
+  "hazards": [
+   "cardiac_glycoside"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "inchem"
+  ]
+ },
+ {
+  "id": "convallaria-majalis",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Convallaria majalis",
+  "names": {
+   "id": "Lily of the valley",
+   "en": "Lily of the valley",
+   "alt": []
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "TEMP"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Wild-garlic lookalike containing heart toxins; leaves have no garlic smell.",
+   "id": "Mirip bawang liar, mengandung racun jantung; daunnya tidak berbau bawang."
+  },
+  "identify": {
+   "en": "Two broad leaves; arching stem of small white nodding bell flowers; red berries.",
+   "id": "Dua daun lebar; tangkai melengkung dengan bunga lonceng putih kecil menunduk; buah merah."
+  },
+  "hazards": [
+   "cardiac_glycoside"
+  ],
+  "lookalikes": [
+   "allium-ursinum"
+  ],
+  "sources": [
+   "inchem"
+  ]
+ },
+ {
+  "id": "colchicum-autumnale",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Colchicum autumnale",
+  "names": {
+   "id": "Autumn crocus",
+   "en": "Autumn crocus / meadow saffron",
+   "alt": []
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "TEMP"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Its spring leaves are mistaken for wild garlic; contains colchicine.",
+   "id": "Daun musim semi dikira bawang liar; mengandung kolkisin."
+  },
+  "identify": {
+   "en": "Glossy strap leaves in spring without smell; pink-lilac crocus flowers in autumn on bare ground.",
+   "id": "Daun pita mengilap di musim semi tanpa bau; bunga mirip krokus merah muda-ungu di musim gugur di tanah gundul."
+  },
+  "hazards": [
+   "colchicine"
+  ],
+  "lookalikes": [
+   "allium-ursinum"
+  ],
+  "sources": [
+   "inchem"
+  ]
+ },
+ {
+  "id": "atropa-belladonna",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Atropa belladonna",
+  "names": {
+   "id": "Belladona",
+   "en": "Deadly nightshade",
+   "alt": []
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "TEMP"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Shiny sweet black berries look like cherries or blueberries; a few can kill a child.",
+   "id": "Buah hitam mengilap manis mirip ceri atau blueberry; beberapa butir dapat membunuh anak."
+  },
+  "identify": {
+   "en": "Bushy herb; dull purple bell flowers; glossy black berries sitting on a green star-shaped calyx.",
+   "id": "Terna rimbun; bunga lonceng ungu kusam; buah hitam mengilap duduk di kelopak hijau bentuk bintang."
+  },
+  "hazards": [
+   "anticholinergic"
+  ],
+  "lookalikes": [
+   "solanum-nigrum"
+  ],
+  "sources": [
+   "inchem"
+  ]
+ },
+ {
+  "id": "hippomane-mancinella",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Hippomane mancinella",
+  "names": {
+   "id": "Manchineel",
+   "en": "Manchineel (beach apple)",
+   "alt": []
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "TROP"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Tropical Americas beach tree; small green apples burn mouth and throat; sap and rain dripping from it blister skin.",
+   "id": "Pohon pantai Amerika tropis; apel hijau kecilnya membakar mulut dan tenggorokan; getah dan tetesan hujan darinya melepuhkan kulit."
+  },
+  "identify": {
+   "en": "Beach tree with glossy leaves and small green-yellow apple-like fruits; often marked with red bands or warning signs.",
+   "id": "Pohon pantai berdaun mengilap dengan buah kecil hijau-kuning mirip apel; sering ditandai cat merah atau papan peringatan."
+  },
+  "hazards": [
+   "irritant_sap",
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ }
+]

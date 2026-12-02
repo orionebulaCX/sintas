@@ -1,0 +1,56 @@
+name: Android APK
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      update_url:
+        description: 'Data update manifest URL baked into the app (e.g. https://sintas.vercel.app/data/manifest.json)'
+        required: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      VITE_UPDATE_URL: ${{ inputs.update_url || vars.SINTAS_UPDATE_URL }}
+      VITE_FEED_PROXY: ${{ vars.SINTAS_FEED_PROXY }}
+      SINTAS_VERSION_CODE: ${{ github.run_number }}
+      HAS_KEYSTORE: ${{ secrets.SINTAS_KEYSTORE_BASE64 != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - uses: android-actions/setup-android@v3
+
+      - run: npm ci
+      - run: echo "SINTAS_VERSION_NAME=$(node -p "require('./package.json').version")" >> $GITHUB_ENV
+      - name: Validate database + build web app
+        run: npm run build
+      - run: npx cap sync android
+
+      - name: Debug APK (installable, for testing / sideloading)
+        working-directory: android
+        run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon
+
+      - name: Release APK + AAB (only when signing secrets exist)
+        if: ${{ env.HAS_KEYSTORE == 'true' }}
+        env:
+          SINTAS_KEYSTORE_PASSWORD: ${{ secrets.SINTAS_KEYSTORE_PASSWORD }}
+          SINTAS_KEY_ALIAS: ${{ secrets.SINTAS_KEY_ALIAS }}
+          SINTAS_KEY_PASSWORD: ${{ secrets.SINTAS_KEY_PASSWORD }}
+        working-directory: android
+        run: |
+          echo "${{ secrets.SINTAS_KEYSTORE_BASE64 }}" | base64 -d > $RUNNER_TEMP/sintas.jks
+          export SINTAS_KEYSTORE_PATH=$RUNNER_TEMP/sintas.jks
+          ./gradlew assembleRelease bundleRelease --no-daemon
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sintas-android
+          path: |
+            android/app/build/outputs/apk/**/*.apk
+            android/app/build/outputs/bundle/**/*.aab

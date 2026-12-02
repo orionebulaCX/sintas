@@ -1,0 +1,311 @@
+[
+  {
+    "id": "priorities", "cat": "basics", "icon": "🧭",
+    "title": { "en": "Survival priorities (rule of 3)", "id": "Prioritas bertahan hidup (aturan 3)" },
+    "steps": {
+      "en": ["Rough limits: ~3 minutes without air, ~3 hours exposed in severe cold/heat or soaked, ~3 days without water, ~3 weeks without food. Act in that order.", "STOP: Stop, Think, Observe, Plan. Panic wastes energy and causes injuries.", "Safety first: move away from immediate danger (falling structures, water, fire, gas).", "Treat life threats: severe bleeding, not breathing, unconscious.", "Shelter from rain, sun and wind; stay dry.", "Secure safe water before food.", "Signal for help and tell someone your plan; stay with your group.", "Ration energy: work in the cool hours, rest in shade."],
+      "id": ["Batas kasar: ~3 menit tanpa udara, ~3 jam terpapar cuaca ekstrem atau basah kuyup, ~3 hari tanpa air, ~3 minggu tanpa makanan. Bertindak sesuai urutan itu.", "STOP: Stop (berhenti), Think (berpikir), Observe (amati), Plan (rencanakan). Panik membuang tenaga dan menyebabkan cedera.", "Keselamatan dulu: menjauh dari bahaya langsung (bangunan runtuh, air, api, gas).", "Tangani ancaman nyawa: perdarahan hebat, tidak bernapas, pingsan.", "Berlindung dari hujan, panas, dan angin; tetap kering.", "Amankan air bersih sebelum makanan.", "Beri sinyal minta tolong dan beri tahu orang rencanamu; tetap bersama kelompok.", "Hemat tenaga: bekerja saat sejuk, istirahat di tempat teduh."]
+    },
+    "sources": ["fm21-76"]
+  },
+  {
+    "id": "go-bag", "cat": "basics", "icon": "🎒",
+    "title": { "en": "Emergency go-bag (Tas Siaga Bencana)", "id": "Tas Siaga Bencana" },
+    "steps": {
+      "en": ["Water: at least 3 litres per person + purification tablets or bleach.", "Food for 3 days: ready-to-eat, high-energy (biscuits, dates, canned fish with ring-pull, peanuts).", "Medicines (7 days), ORS sachets, first aid kit, masks (N95).", "Copies of ID (KTP, KK), certificates, insurance in a waterproof bag; emergency cash in small notes.", "Torch/headlamp, spare batteries, power bank, battery radio.", "Whistle, raincoat/poncho, emergency blanket, lighter/matches in waterproof bag.", "Change of clothes, sandals, sarong (blanket, sling, shade, carrier).", "Hygiene: soap, sanitary pads, toothbrush, plastic bags, toilet paper.", "Baby/elderly needs: formula, diapers, glasses, hearing aid batteries.", "Written list of family phone numbers and a meeting point. Check the bag every 6 months."],
+      "id": ["Air: minimal 3 liter per orang + tablet penjernih atau pemutih.", "Makanan 3 hari: siap santap, tinggi energi (biskuit, kurma, ikan kaleng tutup tarik, kacang).", "Obat-obatan (7 hari), oralit, kotak P3K, masker (N95).", "Fotokopi KTP, KK, ijazah, polis asuransi dalam kantong kedap air; uang tunai pecahan kecil.", "Senter/lampu kepala, baterai cadangan, power bank, radio baterai.", "Peluit, jas hujan/ponco, selimut darurat, korek/geretan di kantong kedap air.", "Pakaian ganti, sandal, sarung (selimut, gendongan, peneduh).", "Kebersihan: sabun, pembalut, sikat gigi, kantong plastik, tisu.", "Kebutuhan bayi/lansia: susu formula, popok, kacamata, baterai alat bantu dengar.", "Daftar nomor telepon keluarga dan titik kumpul tertulis. Periksa tas setiap 6 bulan."]
+    },
+    "sources": ["bnpb"]
+  },
+  {
+    "id": "find-water", "cat": "water", "icon": "💧",
+    "title": { "en": "Finding water", "id": "Mencari air" },
+    "steps": {
+      "en": ["Collect rain from roofs, plastic sheets, banana or taro leaves into clean containers (discard the first run-off from dirty roofs).", "Unopened young coconuts are sterile drinking water.", "Banana trunk: cut a bowl into a fresh stump — it fills with drinkable sap-water over hours.", "Water vines and bamboo: cut lengths that drip clear, tasteless water; avoid milky or bitter sap.", "Dig at the outside bend of dry riverbeds or behind beach dunes (first sand-filtered water from dunes is often less salty).", "Morning dew: wipe grass with a cloth and wring out.", "Follow animal trails and flying birds at dawn/dusk toward water.", "Treat ALL ground and surface water before drinking."],
+      "id": ["Tampung hujan dari atap, terpal plastik, daun pisang atau talas ke wadah bersih (buang aliran pertama dari atap kotor).", "Kelapa muda yang belum dibuka berisi air steril.", "Batang pisang: buat cekungan di tunggul yang baru ditebang — akan terisi air yang dapat diminum dalam beberapa jam.", "Akar air dan bambu: potong ruas yang meneteskan air bening tak berasa; hindari getah putih atau pahit.", "Gali di tikungan luar sungai kering atau di balik bukit pasir pantai (air pertama dari balik bukit pasir sering kurang asin).", "Embun pagi: usap rumput dengan kain lalu peras.", "Ikuti jejak hewan dan arah terbang burung saat subuh/senja menuju air.", "Olah SEMUA air tanah dan permukaan sebelum diminum."]
+    },
+    "sources": ["fm21-76"]
+  },
+  {
+    "id": "purify-water", "cat": "water", "icon": "🫗",
+    "title": { "en": "Making water safe", "id": "Membuat air aman diminum" },
+    "steps": {
+      "en": ["1. Settle & filter: let muddy water stand, pour off the clear top, filter through folded cloth (or sand + charcoal + gravel layers). Filtering alone does NOT make water safe.", "2. Boil (best): rolling boil for 1 minute; 3 minutes above 2,000 m.", "3. Chlorine: 2 drops plain unscented bleach per litre (4 if cloudy), wait 30 minutes; or follow tablet instructions.", "4. Solar (SODIS): fill clear PET bottles ≤2 L with CLEAR water, lay in full sun on a roof/metal sheet 6 hours (2 days if cloudy).", "Crushed moringa seeds can help settle muddy water before treatment.", "None of these remove salt, fuel, pesticides or heavy metals — find another source if you suspect chemicals.", "Store treated water covered; pour, don't dip, to keep it clean."],
+      "id": ["1. Endapkan & saring: diamkan air keruh, tuang bagian atas yang jernih, saring dengan kain berlapis (atau lapisan pasir + arang + kerikil). Menyaring saja TIDAK membuat air aman.", "2. Rebus (terbaik): didih bergolak 1 menit; 3 menit di atas 2.000 m.", "3. Klorin: 2 tetes pemutih polos tanpa pewangi per liter (4 bila keruh), tunggu 30 menit; atau ikuti petunjuk tablet.", "4. Matahari (SODIS): isi botol PET bening maks. 2 L dengan air JERNIH, baringkan di bawah terik di atap/seng 6 jam (2 hari bila mendung).", "Biji kelor yang ditumbuk dapat membantu mengendapkan air keruh sebelum diolah.", "Semua cara ini tidak menghilangkan garam, bahan bakar, pestisida, atau logam berat — cari sumber lain bila curiga ada bahan kimia.", "Simpan air olahan tertutup; tuang, jangan dicelup, agar tetap bersih."]
+    },
+    "sources": ["who-boil", "who-tn5", "cdc-water"]
+  },
+  {
+    "id": "water-rationing", "cat": "water", "icon": "📏",
+    "title": { "en": "Water needs and rationing", "id": "Kebutuhan air dan penjatahan" },
+    "steps": {
+      "en": ["Drinking: about 2.5–3 litres per person per day in temperate shade; much more in heat or hard work.", "Humanitarian minimum for drinking, cooking and basic hygiene: 15 litres per person per day.", "Do not ration drinking water below need while you still have it — drink what you need and reduce sweat loss instead: rest in shade, work at night, keep covered.", "Avoid alcohol, coffee, salty food and high-protein food when water is short.", "Danger signs of dehydration: very dark or little urine, dizziness, confusion, no tears in children, sunken eyes. Give ORS."],
+      "id": ["Minum: sekitar 2,5–3 liter per orang per hari di tempat teduh; jauh lebih banyak saat panas atau kerja berat.", "Standar minimum kemanusiaan untuk minum, memasak, dan kebersihan dasar: 15 liter per orang per hari.", "Jangan menjatah air minum di bawah kebutuhan selama masih ada — minum sesuai kebutuhan dan kurangi keringat: istirahat di tempat teduh, bekerja malam, tutup tubuh.", "Hindari alkohol, kopi, makanan asin, dan makanan tinggi protein saat air terbatas.", "Tanda bahaya dehidrasi: urine sangat pekat atau sedikit, pusing, bingung, anak menangis tanpa air mata, mata cekung. Beri oralit."]
+    },
+    "sources": ["sphere", "fm21-76"]
+  },
+  {
+    "id": "foraging-rules", "cat": "food", "icon": "🌿",
+    "title": { "en": "Golden rules of foraging", "id": "Aturan emas mencari pangan liar" },
+    "steps": {
+      "en": ["100% identification or don't eat it. 'Probably' kills. Use several features (leaf, stem, sap, smell, habitat, fruit), not one.", "Know the deadly lookalikes of your area FIRST (see Index → Deadly).", "Ask local elders — traditional knowledge of processing (gadung, kluwek, cassava) is life-saving.", "Prefer known cultivated or abandoned-garden plants (cassava, sweet potato, taro, banana, papaya, coconut) over unknown wild ones.", "Avoid: mushrooms unless expert-confirmed; plants with milky sap (except known ones); bitter or soapy taste; almond smell; seeds inside fruits; plants with 3-leaflet leaves unless known; umbrella-flowered carrot-family plants.", "Eat a small amount of a new food first and wait — reactions vary.", "Cook everything you can: heat destroys many toxins and parasites (but not all).", "Never collect near roads, mines, sewage or sprayed fields.", "Do not feed questionable foods to children, pregnant women or the sick."],
+      "id": ["Kenali 100% atau jangan dimakan. 'Mungkin' bisa mematikan. Gunakan beberapa ciri (daun, batang, getah, bau, habitat, buah), bukan satu.", "Pelajari DULU tumbuhan mirip yang mematikan di daerahmu (lihat Indeks → Mematikan).", "Tanya sesepuh setempat — pengetahuan tradisional cara mengolah (gadung, kluwek, singkong) menyelamatkan nyawa.", "Utamakan tanaman budidaya atau bekas kebun yang dikenal (singkong, ubi jalar, talas, pisang, pepaya, kelapa) daripada tumbuhan liar asing.", "Hindari: jamur kecuali dipastikan ahli; tumbuhan bergetah putih (kecuali yang dikenal); rasa pahit atau seperti sabun; bau almon; biji di dalam buah; daun 3 helai kecuali dikenal; tumbuhan keluarga wortel berbunga payung.", "Makan sedikit dulu untuk makanan baru dan tunggu — reaksi tiap orang berbeda.", "Masak semua yang bisa dimasak: panas menghancurkan banyak racun dan parasit (tetapi tidak semua).", "Jangan mengambil di dekat jalan raya, tambang, limbah, atau ladang yang disemprot.", "Jangan beri makanan meragukan kepada anak, ibu hamil, atau orang sakit."]
+    },
+    "warn": { "en": "Many deadly plants and mushrooms taste pleasant and cause symptoms only hours later.", "id": "Banyak tumbuhan dan jamur mematikan terasa enak dan baru menimbulkan gejala berjam-jam kemudian." },
+    "sources": ["fm21-76", "uet-critique"]
+  },
+  {
+    "id": "edibility-test", "cat": "food", "icon": "⚠️",
+    "title": { "en": "Universal Edibility Test — last resort only", "id": "Uji Kelayakan Makan Universal — pilihan terakhir" },
+    "intro": { "en": "From military survival manuals. Survival experts warn it is unreliable: it does NOT detect many slow-acting or highly potent poisons (e.g. cardiac glycosides, amatoxins, cyanide in small doses), never works for mushrooms, and takes ~24 hours per plant part. Use only if you face starvation, cannot identify anything, and no known food exists.", "id": "Dari buku panduan bertahan hidup militer. Para ahli memperingatkan uji ini tidak andal: TIDAK mendeteksi banyak racun lambat atau sangat kuat (mis. glikosida jantung, amatoksin, sianida dosis kecil), tidak berlaku untuk jamur, dan perlu ~24 jam per bagian tumbuhan. Gunakan hanya bila terancam kelaparan, tidak dapat mengenali apa pun, dan tidak ada makanan yang dikenal." },
+    "steps": {
+      "en": ["Never test: mushrooms, plants with milky sap, seeds, plants resembling any known deadly species, or anything with bitter-almond smell.", "Test only one part of one plant at a time; choose an abundant plant (worth the effort).", "Fast 8 hours (water only).", "Rub a crushed piece on the inner wrist/elbow; wait 15 minutes. Any burning, itching or rash → reject.", "Touch a small cooked portion to the lip 3 minutes → then the tongue 15 minutes → then chew without swallowing 15 minutes. Any burning, numbness, bitterness or soapiness → spit out, rinse, reject.", "Swallow a teaspoon; wait 8 hours eating nothing else. Any nausea, cramps or other effect → induce nothing, drink water, reject.", "If no effect, eat ¼ cup prepared the same way; wait 8 more hours.", "Only then consider it 'probably safe' for that part prepared that way — and still eat moderately."],
+      "id": ["Jangan pernah menguji: jamur, tumbuhan bergetah putih, biji, tumbuhan mirip spesies mematikan yang dikenal, atau apa pun berbau almon pahit.", "Uji hanya satu bagian dari satu tumbuhan pada satu waktu; pilih tumbuhan yang melimpah (layak diusahakan).", "Puasa 8 jam (hanya air).", "Gosokkan potongan yang dilumatkan ke pergelangan/siku dalam; tunggu 15 menit. Ada panas, gatal, atau ruam → tolak.", "Tempelkan sedikit yang sudah dimasak ke bibir 3 menit → lalu lidah 15 menit → lalu kunyah tanpa menelan 15 menit. Ada panas, mati rasa, pahit, atau rasa sabun → ludahkan, kumur, tolak.", "Telan satu sendok teh; tunggu 8 jam tanpa makan lain. Ada mual, kram, atau efek lain → minum air, tolak.", "Bila tidak ada efek, makan ¼ cangkir yang diolah dengan cara sama; tunggu 8 jam lagi.", "Baru setelah itu dianggap 'mungkin aman' untuk bagian dan cara olah itu — tetap makan secukupnya."]
+    },
+    "warn": { "en": "A negative test does not prove safety. Local identification and traditional knowledge are always better.", "id": "Hasil uji negatif tidak membuktikan aman. Identifikasi lokal dan pengetahuan tradisional selalu lebih baik." },
+    "sources": ["fm21-76", "uet-critique"]
+  },
+  {
+    "id": "detox-processing", "cat": "food", "icon": "🧪",
+    "title": { "en": "Detox processing: leaching, fermenting, drying", "id": "Pengolahan penghilang racun: perendaman, fermentasi, pengeringan" },
+    "steps": {
+      "en": ["Why: many famine foods (cassava, gadung, kluwek, acorns, velvet bean, porang) are safe only after toxins are washed out, broken down by enzymes, or evaporated.", "Peel thickly and slice thin or grate — more surface = faster detox.", "Leaching: soak in RUNNING water (stream, in a net bag) or change still water at least twice daily for days. Never drink soaking water.", "Ash/salt: rubbing slices with wood ash and salt (gadung) speeds breakdown; rinse well afterwards.", "Fermenting: soaking cassava 3–5 days until soft and sour lets natural enzymes and microbes destroy cyanogens.", "Wetting method for cassava flour: add water to the original level of the flour, spread <1 cm thick, 5 h shade or 2 h sun, then cook.", "Drying: thin chips sun-dried until brittle store for months (gaplek, gadung chips); dry is not detoxed — cook before eating.", "Cook: boil uncovered so gases escape; discard cooking water for bitter foods.", "Test: any bitterness, burning, or numbness in the mouth means not ready — continue processing."],
+      "id": ["Mengapa: banyak pangan paceklik (singkong, gadung, kluwek, pasang, kara benguk, porang) aman hanya setelah racunnya larut, diurai enzim, atau menguap.", "Kupas tebal dan iris tipis atau parut — permukaan lebih luas = detoks lebih cepat.", "Perendaman: rendam di air MENGALIR (sungai, dalam karung jaring) atau ganti air diam minimal 2 kali sehari selama berhari-hari. Jangan minum air rendaman.", "Abu/garam: menggosok irisan dengan abu kayu dan garam (gadung) mempercepat penguraian; bilas bersih setelahnya.", "Fermentasi: merendam singkong 3–5 hari sampai lunak dan asam membuat enzim dan mikroba alami menghancurkan sianogen.", "Metode pembasahan tepung singkong: tambah air sampai setinggi tepung semula, ratakan tebal <1 cm, 5 jam di tempat teduh atau 2 jam di bawah matahari, lalu masak.", "Pengeringan: keripik tipis dijemur sampai rapuh tahan berbulan-bulan (gaplek, keripik gadung); kering bukan berarti bebas racun — masak sebelum dimakan.", "Memasak: rebus tanpa tutup agar gas keluar; buang air rebusan untuk bahan yang pahit.", "Uji: masih ada pahit, panas, atau mati rasa di mulut berarti belum siap — lanjutkan pengolahan."]
+    },
+    "sources": ["anu-konzo", "pmc-gadung", "keluak", "purdue-famine"]
+  },
+  {
+    "id": "food-preservation", "cat": "food", "icon": "🧂",
+    "title": { "en": "Preserving food without a fridge", "id": "Mengawetkan makanan tanpa kulkas" },
+    "steps": {
+      "en": ["Drying: slice thin (fish, meat, tubers, fruit), salt if possible, dry in sun on racks off the ground, cover with netting from flies; finish over smoke.", "Salting fish (ikan asin): gut, split, layer in salt 1–2 days, then sun-dry until stiff.", "Smoking: low smoky fire under a rack for many hours (ikan asap/ikan salai).", "Fermenting: tempe, tapai, pickles in brine.", "Store grains/beans dry, sealed, off the floor; add dried chilli or ash against insects.", "Cooked food: eat within 2–4 hours in the tropics or reheat to boiling.", "When in doubt, throw it out: slime, off-smell, bulging cans, mould."],
+      "id": ["Pengeringan: iris tipis (ikan, daging, umbi, buah), beri garam bila bisa, jemur di rak tidak menyentuh tanah, tutup jaring dari lalat; selesaikan di atas asap.", "Ikan asin: buang isi perut, belah, timbun garam 1–2 hari, lalu jemur sampai kaku.", "Pengasapan: api kecil berasap di bawah rak selama berjam-jam (ikan asap/ikan salai).", "Fermentasi: tempe, tapai, acar dalam air garam.", "Simpan biji-bijian kering, tertutup rapat, tidak di lantai; tambah cabai kering atau abu untuk mencegah hama.", "Makanan matang: habiskan dalam 2–4 jam di daerah tropis atau panaskan sampai mendidih.", "Bila ragu, buang: berlendir, berbau, kaleng menggembung, berjamur."]
+    },
+    "sources": ["fm21-76", "general"]
+  },
+  {
+    "id": "famine-nutrition", "cat": "food", "icon": "🍚",
+    "title": { "en": "Famine nutrition and refeeding", "id": "Gizi saat paceklik dan pemberian makan kembali" },
+    "steps": {
+      "en": ["Planning figure: about 2,100 kcal per person per day (use the Ration Calculator).", "Feed children under 5, pregnant and breastfeeding women first; keep breastfeeding — it is the safest infant food in a crisis.", "Combine starches (cassava, sago) with protein (beans, fish, insects, eggs) and greens (kelor, sweet-potato leaves) — starch-only diets cause kwashiorkor and, with cassava, konzo.", "Use iodised salt; eat vitamin C sources (guava, papaya) to prevent scurvy.", "Do not give large meals suddenly to someone starved for more than a week: refeeding can trigger fatal heart failure. Start small (about a third of normal), increase over several days, seek health workers.", "Malnutrition signs: swollen feet/face, thin arms (child mid-upper-arm under 11.5 cm is severe), apathy — seek a health post."],
+      "id": ["Angka perencanaan: sekitar 2.100 kkal per orang per hari (gunakan Kalkulator Ransum).", "Dahulukan balita, ibu hamil, dan menyusui; tetap menyusui — ASI adalah makanan bayi paling aman saat krisis.", "Gabungkan pati (singkong, sagu) dengan protein (kacang, ikan, serangga, telur) dan sayuran (kelor, daun ubi) — makan pati saja menyebabkan kwashiorkor dan, untuk singkong, konzo.", "Gunakan garam beryodium; makan sumber vitamin C (jambu biji, pepaya) untuk mencegah sariawan berat.", "Jangan beri makan besar mendadak kepada orang yang kelaparan lebih dari seminggu: dapat memicu gagal jantung fatal (sindrom refeeding). Mulai sedikit (sekitar sepertiga porsi normal), naikkan bertahap beberapa hari, cari tenaga kesehatan.", "Tanda gizi buruk: kaki/wajah bengkak, lengan kurus (lingkar lengan atas anak di bawah 11,5 cm = berat), lesu — ke pos kesehatan."]
+    },
+    "sources": ["sphere", "anu-konzo"]
+  },
+  {
+    "id": "shelter", "cat": "shelter", "icon": "⛺",
+    "title": { "en": "Shelter in the tropics", "id": "Tempat berlindung di daerah tropis" },
+    "steps": {
+      "en": ["Location: high ground away from rivers (flash floods), cliffs/slopes (landslides), dead trees and coconut palms (falling), and away from beaches after big quakes.", "Get off the ground: sleep on a platform, hammock or thick layer of leaves — protects from damp, insects, snakes and kraits.", "Roof first: tarp, banana/palm leaves layered like tiles with a steep slope.", "Use a mosquito net tucked under the mattress (malaria, dengue, kraits).", "In cold highlands/wet conditions: insulate from ground, stay dry, share body heat.", "Never cook with charcoal or run a generator inside a tent or closed room (carbon monoxide).", "Damaged buildings after an earthquake: stay out until checked; aftershocks collapse weakened walls."],
+      "id": ["Lokasi: tanah tinggi jauh dari sungai (banjir bandang), tebing/lereng (longsor), pohon mati dan pohon kelapa (tumbang), dan jauh dari pantai setelah gempa besar.", "Jangan tidur di tanah: tidur di panggung, hammock, atau lapisan daun tebal — melindungi dari lembap, serangga, ular, dan weling.", "Atap dulu: terpal, daun pisang/palem disusun seperti genteng dengan kemiringan curam.", "Gunakan kelambu terselip di bawah kasur (malaria, DBD, weling).", "Di dataran tinggi dingin/basah: lapisi dari tanah, tetap kering, berbagi panas tubuh.", "Jangan memasak dengan arang atau menyalakan genset di dalam tenda atau ruangan tertutup (karbon monoksida).", "Bangunan rusak setelah gempa: jangan masuk sampai diperiksa; gempa susulan meruntuhkan dinding yang retak."]
+    },
+    "sources": ["fm21-76", "bnpb"]
+  },
+  {
+    "id": "fire", "cat": "shelter", "icon": "🔥",
+    "title": { "en": "Making and using fire safely", "id": "Membuat dan menggunakan api dengan aman" },
+    "steps": {
+      "en": ["Gather in advance: tinder (dry coconut husk fibre, bamboo shavings, palm fibre/ijuk, cotton with vaseline), kindling (pencil-thin dry sticks), fuel (wrist-thick).", "Dry wood is found standing (dead branches still on trees) and inside split logs.", "Lighters/matches in a waterproof bag; a magnifying lens or battery + steel wool as backups.", "Build small: tinder → kindling teepee → fuel. Shield from wind and rain.", "Never burn oleander, rengas, buta-buta, plastic or treated wood — toxic smoke.", "Keep fires outside shelters; clear 1 m around; never leave unattended in dry season (forest fires, haze)."],
+      "id": ["Kumpulkan dulu: penyulut (sabut kelapa kering, serutan bambu, ijuk, kapas dengan vaselin), ranting kecil (setebal pensil), bahan bakar (setebal pergelangan).", "Kayu kering ada pada dahan mati yang masih di pohon dan di bagian dalam kayu yang dibelah.", "Korek dalam kantong kedap air; kaca pembesar atau baterai + sabut baja sebagai cadangan.", "Mulai kecil: penyulut → ranting bentuk kerucut → kayu bakar. Lindungi dari angin dan hujan.", "Jangan membakar oleander, rengas, buta-buta, plastik, atau kayu berpengawet — asapnya beracun.", "Api di luar tempat berlindung; bersihkan area 1 m; jangan ditinggal saat kemarau (kebakaran hutan, kabut asap)."]
+    },
+    "sources": ["fm21-76"]
+  },
+  {
+    "id": "cpr", "cat": "firstaid", "icon": "❤️",
+    "title": { "en": "CPR (cardiopulmonary resuscitation)", "id": "RJP (resusitasi jantung paru)" },
+    "steps": {
+      "en": ["Check safety. Tap and shout. If no response and not breathing normally (or only gasping): call 112/119 or have someone call; get an AED if any.", "Push hard and fast in the centre of the chest: 5–6 cm deep, 100–120 per minute, let the chest fully rise.", "If trained and willing: 30 compressions then 2 rescue breaths. Otherwise compressions only — still life-saving.", "Drowning, children and poisonings that stop breathing (pufferfish, shellfish, cone snail): rescue breaths are especially important.", "Continue until the person breathes, help takes over, or you are exhausted. Swap rescuers every 2 minutes.", "If breathing returns: recovery position (on side), keep checking."],
+      "id": ["Pastikan aman. Tepuk dan panggil. Bila tidak merespons dan tidak bernapas normal (atau hanya megap-megap): hubungi 112/119 atau minta orang lain; ambil AED bila ada.", "Tekan dada di tengah kuat dan cepat: kedalaman 5–6 cm, 100–120 kali per menit, biarkan dada kembali penuh.", "Bila terlatih dan bersedia: 30 tekanan lalu 2 napas buatan. Bila tidak, tekan dada saja — tetap menyelamatkan nyawa.", "Tenggelam, anak-anak, dan keracunan yang menghentikan napas (ikan buntal, kerang, siput kerucut): napas buatan sangat penting.", "Lanjutkan sampai korban bernapas, bantuan mengambil alih, atau Anda kelelahan. Ganti penolong tiap 2 menit.", "Bila napas kembali: posisi pemulihan (miring), terus pantau."]
+    },
+    "sources": ["general"]
+  },
+  {
+    "id": "bleeding", "cat": "firstaid", "icon": "🩸",
+    "title": { "en": "Severe bleeding", "id": "Perdarahan hebat" },
+    "steps": {
+      "en": ["Protect your hands (gloves/plastic bag).", "Press firmly and directly on the wound with cloth; do not lift to look — add more cloth on top.", "Deep wounds: pack cloth into the wound and press hard for 10+ minutes.", "Life-threatening limb bleeding not controlled by pressure: tourniquet 5–7 cm above the wound (not on a joint) — a 4 cm wide band twisted tight with a stick until bleeding stops; note the time; do not loosen; get to hospital.", "Lay the person down, keep warm (shock).", "Do not remove impaled objects — pad around them."],
+      "id": ["Lindungi tangan (sarung tangan/kantong plastik).", "Tekan kuat langsung pada luka dengan kain; jangan diangkat untuk melihat — tambah kain di atasnya.", "Luka dalam: sumpal kain ke dalam luka dan tekan kuat 10 menit lebih.", "Perdarahan anggota tubuh yang mengancam nyawa dan tidak berhenti dengan tekanan: torniket 5–7 cm di atas luka (bukan di sendi) — kain selebar 4 cm dipelintir kencang dengan tongkat sampai darah berhenti; catat jamnya; jangan dikendurkan; segera ke RS.", "Baringkan korban, jaga tetap hangat (syok).", "Jangan cabut benda yang menancap — ganjal di sekitarnya."]
+    },
+    "sources": ["general"]
+  },
+  {
+    "id": "burns", "cat": "firstaid", "icon": "🧯",
+    "title": { "en": "Burns and scalds", "id": "Luka bakar dan tersiram air panas" },
+    "steps": {
+      "en": ["Cool with clean running water for 20 minutes (within 3 hours of the burn). Not ice, toothpaste, butter, soy sauce or oil.", "Remove rings, watches and clothing near the burn unless stuck.", "Cover loosely with cling film or a clean non-fluffy cloth.", "Keep the person warm — cool the burn, not the patient.", "Seek care for burns larger than the person's palm, on face/hands/genitals/joints, deep or white/charred burns, electrical or chemical burns, and all burns in children."],
+      "id": ["Dinginkan dengan air bersih mengalir 20 menit (dalam 3 jam setelah terbakar). Bukan es, pasta gigi, mentega, kecap, atau minyak.", "Lepas cincin, jam, dan pakaian di dekat luka kecuali lengket.", "Tutup longgar dengan plastik wrap atau kain bersih tidak berbulu.", "Jaga korban tetap hangat — dinginkan lukanya, bukan orangnya.", "Ke fasilitas kesehatan untuk luka lebih besar dari telapak tangan korban, di wajah/tangan/kelamin/sendi, luka dalam atau putih/gosong, luka listrik atau kimia, dan semua luka bakar pada anak."]
+    },
+    "sources": ["general"]
+  },
+  {
+    "id": "fractures", "cat": "firstaid", "icon": "🦴",
+    "title": { "en": "Fractures, sprains and crush injuries", "id": "Patah tulang, keseleo, dan cedera terhimpit" },
+    "steps": {
+      "en": ["Do not move a suspected spine/neck injury unless in danger; keep head in line with body.", "Splint in the position found: pad and tie a stick/board/rolled magazine to immobilise the joints above and below.", "Check fingers/toes for warmth and colour after tying.", "Open fracture: cover wound with clean cloth, do not push bone back.", "Crush injury (trapped under rubble for hours): professional rescue if possible — sudden release can cause collapse; keep the person drinking if conscious and able.", "Sprain: rest, cold compress, compression bandage, elevate."],
+      "id": ["Jangan pindahkan dugaan cedera tulang belakang/leher kecuali dalam bahaya; jaga kepala segaris dengan badan.", "Bidai pada posisi ditemukan: beri bantalan dan ikat kayu/papan/majalah gulung untuk mengunci sendi di atas dan di bawah.", "Periksa jari tangan/kaki tetap hangat dan berwarna setelah diikat.", "Patah tulang terbuka: tutup luka dengan kain bersih, jangan masukkan tulang kembali.", "Cedera terhimpit (terjepit reruntuhan berjam-jam): tim penyelamat profesional bila memungkinkan — pelepasan mendadak dapat membuat korban kolaps; beri minum bila sadar dan mampu.", "Keseleo: istirahat, kompres dingin, balut tekan, tinggikan."]
+    },
+    "sources": ["general"]
+  },
+  {
+    "id": "diarrhoea-dehydration", "cat": "firstaid", "icon": "🥤",
+    "title": { "en": "Diarrhoea, cholera and dehydration", "id": "Diare, kolera, dan dehidrasi" },
+    "steps": {
+      "en": ["Start ORS (oralit) at the first loose stool — small frequent sips, even if vomiting.", "Children: continue breastfeeding and food; zinc tablets for 10 days if available.", "Danger signs → health post now: blood in stool, very weak/drowsy, cannot drink, no urine for 6+ hours, sunken eyes, 'rice-water' stools (possible cholera).", "Prevent spread: wash hands with soap after toilet and before food; use latrines away from water sources; boil water."],
+      "id": ["Mulai oralit sejak BAB cair pertama — sedikit-sedikit tapi sering, walau muntah.", "Anak: tetap menyusui dan makan; tablet zinc 10 hari bila ada.", "Tanda bahaya → segera ke pos kesehatan: BAB berdarah, sangat lemas/mengantuk, tidak bisa minum, tidak kencing 6 jam lebih, mata cekung, tinja seperti air cucian beras (mungkin kolera).", "Cegah penularan: cuci tangan pakai sabun setelah BAB dan sebelum makan; gunakan jamban jauh dari sumber air; rebus air."]
+    },
+    "sources": ["who-ors"]
+  },
+  {
+    "id": "heat-cold", "cat": "firstaid", "icon": "🌡️",
+    "title": { "en": "Heat stroke and hypothermia", "id": "Sengatan panas dan hipotermia" },
+    "steps": {
+      "en": ["Heat stroke (hot skin, confusion, collapse): emergency — move to shade, remove clothing, soak with water and fan continuously, ice packs in armpits/groin; call 119.", "Heat exhaustion (sweating, dizziness, cramps): rest in shade, ORS.", "Hypothermia happens in the tropics too — after floods, rain at night, in highlands: shivering, clumsiness, confusion.", "Remove wet clothing, insulate from ground, wrap in dry blankets/plastic, share body heat, give warm sweet drinks if alert.", "Handle a very cold person gently; seek care."],
+      "id": ["Sengatan panas (kulit panas, bingung, pingsan): darurat — pindahkan ke tempat teduh, lepas pakaian, siram air dan kipasi terus, kompres es di ketiak/lipat paha; hubungi 119.", "Kelelahan panas (berkeringat, pusing, kram): istirahat di tempat teduh, oralit.", "Hipotermia juga terjadi di daerah tropis — setelah banjir, hujan malam, di dataran tinggi: menggigil, canggung, bingung.", "Lepas pakaian basah, alasi dari tanah, bungkus dengan selimut kering/plastik, berbagi panas tubuh, beri minuman hangat manis bila sadar.", "Tangani orang yang sangat kedinginan dengan lembut; cari pertolongan."]
+    },
+    "sources": ["general"]
+  },
+  {
+    "id": "wounds", "cat": "firstaid", "icon": "🩹",
+    "title": { "en": "Wound care and infection", "id": "Perawatan luka dan infeksi" },
+    "steps": {
+      "en": ["Wash wounds well with clean (boiled) water and soap; remove dirt.", "Dirty or deep wounds after disasters: leave open/loosely covered rather than tightly closing; change dressings daily.", "Tetanus: anyone with dirty wounds whose vaccination is not up to date needs a tetanus shot — ask at the health post.", "Infection signs: spreading redness, swelling, pus, red streaks, fever → seek care.", "Animal bites: wash 15 minutes with soap and running water and get rabies assessment the same day."],
+      "id": ["Cuci luka dengan air bersih (matang) dan sabun; buang kotorannya.", "Luka kotor atau dalam setelah bencana: biarkan terbuka/ditutup longgar daripada dijahit rapat; ganti balutan setiap hari.", "Tetanus: siapa pun dengan luka kotor yang vaksinasinya tidak lengkap perlu suntik tetanus — tanyakan di pos kesehatan.", "Tanda infeksi: kemerahan meluas, bengkak, nanah, garis merah, demam → cari pertolongan.", "Gigitan hewan: cuci 15 menit dengan sabun dan air mengalir dan periksa risiko rabies hari itu juga."]
+    },
+    "sources": ["rabies-who", "general"]
+  },
+  {
+    "id": "poisoning-general", "cat": "firstaid", "icon": "☠️",
+    "title": { "en": "Suspected poisoning — what to do", "id": "Dugaan keracunan — yang harus dilakukan" },
+    "steps": {
+      "en": ["Remove the person from the source (gas, chemical) only if safe for you.", "Call 112/119; for advice, Halo BPOM 1500533.", "Do NOT induce vomiting and do not give salt water, milk 'to neutralise', coconut oil or herbal remedies.", "Rinse the mouth; wash skin and eyes with plenty of water for 15–20 minutes.", "If unconscious but breathing: recovery position. Not breathing: CPR.", "Collect evidence: the plant/mushroom/food, container, photos, time eaten, how much, who else ate it.", "Watch others who shared the food — some poisons (mushrooms, methanol) are delayed by many hours."],
+      "id": ["Jauhkan korban dari sumber (gas, bahan kimia) hanya bila aman bagi Anda.", "Hubungi 112/119; untuk saran, Halo BPOM 1500533.", "JANGAN memaksa muntah dan jangan memberi air garam, susu 'untuk menetralkan', minyak kelapa, atau ramuan.", "Kumur; cuci kulit dan mata dengan banyak air 15–20 menit.", "Bila pingsan tapi bernapas: posisi pemulihan. Tidak bernapas: RJP.", "Kumpulkan bukti: tumbuhan/jamur/makanan, wadah, foto, jam makan, berapa banyak, siapa lagi yang makan.", "Pantau yang ikut makan — sebagian racun (jamur, metanol) baru bereaksi berjam-jam kemudian."]
+    },
+    "sources": ["general"]
+  },
+  {
+    "id": "drowning", "cat": "firstaid", "icon": "🌊",
+    "title": { "en": "Drowning and water rescue", "id": "Tenggelam dan pertolongan di air" },
+    "steps": {
+      "en": ["Reach, throw, don't go: extend a pole or throw something that floats (jerrycan, coconut, rope) rather than swimming to a panicking person.", "Out of the water: if not breathing, give 5 rescue breaths, then CPR (30:2).", "Do not try to drain water from the lungs.", "Anyone who inhaled water should be checked — breathing problems can develop hours later."],
+      "id": ["Raih, lempar, jangan terjun: ulurkan galah atau lempar benda mengapung (jeriken, kelapa, tali) daripada berenang mendekati orang yang panik.", "Setelah keluar dari air: bila tidak bernapas, beri 5 napas buatan, lalu RJP (30:2).", "Jangan mencoba mengeluarkan air dari paru.", "Siapa pun yang menghirup air perlu diperiksa — gangguan napas dapat muncul berjam-jam kemudian."]
+    },
+    "sources": ["general"]
+  },
+  {
+    "id": "signaling", "cat": "signal", "icon": "📣",
+    "title": { "en": "Signalling for rescue", "id": "Memberi sinyal minta tolong" },
+    "steps": {
+      "en": ["Groups of three = distress: 3 whistle blasts, 3 fires in a triangle, 3 flashes, repeated.", "SOS in Morse: ··· ––– ··· (use the SOS screen-flash or whistle tool in this app).", "Mirror/phone screen: aim sunlight at aircraft or boats using your fingers as a sight.", "Ground signals: large letters (3 m+) in contrasting materials: SOS, or V = need assistance, X = need medical help.", "Bright cloth on high points; smoke by day (add green leaves), fire by night.", "Phones: SMS uses less signal than calls; send your coordinates (SOS tool) to multiple contacts; save battery in airplane mode between checks.", "Trapped under rubble: tap on pipes/walls in groups of three; shout only when you hear rescuers (save air and energy)."],
+      "id": ["Kelompok tiga = minta tolong: 3 tiupan peluit, 3 api membentuk segitiga, 3 kedipan, diulang.", "SOS dalam Morse: ··· ––– ··· (gunakan kedip layar SOS atau peluit di aplikasi ini).", "Cermin/layar HP: arahkan pantulan matahari ke pesawat atau kapal dengan jari sebagai bidikan.", "Sinyal darat: huruf besar (3 m lebih) dari bahan kontras: SOS, atau V = butuh bantuan, X = butuh bantuan medis.", "Kain terang di tempat tinggi; asap di siang hari (tambah daun hijau), api di malam hari.", "HP: SMS butuh sinyal lebih sedikit dari telepon; kirim koordinat (alat SOS) ke beberapa kontak; hemat baterai dengan mode pesawat di antara pengecekan.", "Terjebak reruntuhan: ketuk pipa/dinding berkelompok tiga; berteriak hanya saat mendengar penolong (hemat udara dan tenaga)."]
+    },
+    "sources": ["fm21-76"]
+  },
+  {
+    "id": "navigation", "cat": "signal", "icon": "🧭",
+    "title": { "en": "Finding direction without GPS", "id": "Menentukan arah tanpa GPS" },
+    "steps": {
+      "en": ["Sun rises roughly east and sets roughly west everywhere; near the equator (Indonesia) the midday sun is almost overhead, so use morning/evening.", "Shadow stick: mark the tip of a stick's shadow, wait 15 minutes, mark again — the line from first to second mark points roughly east.", "Southern Cross (Crux), visible from Indonesia: extend the long axis 4.5 times toward the horizon to find approximate south.", "Polaris (North Star) is low or hidden near the equator — use it only in the north of Sumatra/Kalimantan and further north.", "Rivers lead downhill to settlements and the coast; but avoid rivers during flood warnings.", "Phones: GPS works without internet or SIM — this app's SOS screen shows your coordinates offline."],
+      "id": ["Matahari terbit kira-kira di timur dan terbenam kira-kira di barat di mana pun; dekat khatulistiwa (Indonesia) matahari siang hampir tegak lurus, jadi gunakan pagi/sore.", "Tongkat bayangan: tandai ujung bayangan tongkat, tunggu 15 menit, tandai lagi — garis dari tanda pertama ke kedua menunjuk kira-kira ke timur.", "Rasi Salib Selatan (Crux), terlihat dari Indonesia: perpanjang sumbu panjangnya 4,5 kali ke arah cakrawala untuk perkiraan arah selatan.", "Bintang Utara (Polaris) rendah atau tak terlihat dekat khatulistiwa — gunakan hanya di utara Sumatra/Kalimantan ke atas.", "Sungai mengalir turun ke permukiman dan pantai; tetapi hindari sungai saat ada peringatan banjir.", "HP: GPS bekerja tanpa internet atau SIM — layar SOS aplikasi ini menampilkan koordinat secara offline."]
+    },
+    "sources": ["fm21-76"]
+  },
+  {
+    "id": "earthquake", "cat": "disaster", "icon": "🏚️", "hazardType": "earthquake",
+    "title": { "en": "Earthquake (gempa bumi)", "id": "Gempa bumi" },
+    "steps": {
+      "en": ["DURING: Drop, Cover, Hold On — get under a sturdy table, protect head and neck, hold on until shaking stops. Away from windows, shelves, hanging objects.", "Outdoors: move to open ground away from buildings, walls, poles, slopes.", "In a vehicle: stop away from bridges, overpasses and buildings; stay inside.", "Near the coast: if shaking is strong OR long (20+ seconds), go to high ground immediately — don't wait for a warning (see Tsunami).", "AFTER: expect aftershocks. Check for injuries; turn off gas and electricity; no flames until you're sure there's no gas smell.", "Leave damaged buildings; don't go back in until inspected; wear shoes (glass).", "Listen to BMKG/BPBD; beware of hoaxes predicting quakes — no one can predict the exact time."],
+      "id": ["SAAT GEMPA: Merunduk, Berlindung, Berpegangan — masuk ke bawah meja kokoh, lindungi kepala dan leher, berpegangan sampai guncangan berhenti. Jauhi jendela, rak, benda tergantung.", "Di luar: pindah ke tempat terbuka jauh dari bangunan, tembok, tiang, lereng.", "Di kendaraan: berhenti jauh dari jembatan, jalan layang, dan bangunan; tetap di dalam.", "Dekat pantai: bila guncangan kuat ATAU lama (20 detik lebih), segera ke tempat tinggi — jangan menunggu peringatan (lihat Tsunami).", "SETELAH: waspada gempa susulan. Periksa luka; matikan gas dan listrik; jangan menyalakan api sampai yakin tidak ada bau gas.", "Tinggalkan bangunan rusak; jangan masuk lagi sebelum diperiksa; pakai alas kaki (pecahan kaca).", "Ikuti info BMKG/BPBD; waspadai hoaks ramalan gempa — tidak ada yang bisa memprediksi waktu tepatnya."]
+    },
+    "sources": ["bnpb", "bmkg"]
+  },
+  {
+    "id": "tsunami", "cat": "disaster", "icon": "🌊", "hazardType": "tsunami",
+    "title": { "en": "Tsunami", "id": "Tsunami" },
+    "steps": {
+      "en": ["Rule 20-20-20: if the ground shakes for 20 seconds or more near the coast, you may have about 20 minutes — get to at least 20 m elevation or far inland.", "Natural warnings are enough: strong/long quake, sea suddenly receding, roaring sound from the sea. Do not wait for sirens or official messages.", "Go on foot if roads are jammed; follow evacuation signs (jalur evakuasi); if no high ground, go up a strong reinforced concrete building (3rd floor or higher).", "Never go to the beach to watch receding water.", "Waves come in series for hours; the first is often not the biggest. Stay up high until authorities (BMKG/BPBD) declare it over.", "At sea in a boat: head to deep water (beyond ~50 m depth) rather than to harbour."],
+      "id": ["Aturan 20-20-20: bila gempa terasa 20 detik atau lebih di dekat pantai, Anda mungkin hanya punya sekitar 20 menit — naik ke ketinggian minimal 20 m atau jauh ke darat.", "Tanda alam sudah cukup: gempa kuat/lama, air laut tiba-tiba surut, suara gemuruh dari laut. Jangan menunggu sirene atau pengumuman resmi.", "Jalan kaki bila jalan macet; ikuti rambu jalur evakuasi; bila tidak ada tempat tinggi, naik ke gedung beton bertulang yang kokoh (lantai 3 ke atas).", "Jangan ke pantai untuk melihat air surut.", "Gelombang datang beruntun selama berjam-jam; yang pertama sering bukan yang terbesar. Tetap di tempat tinggi sampai BMKG/BPBD menyatakan aman.", "Di laut dengan perahu: menuju laut dalam (lebih dari ~50 m kedalaman) daripada ke pelabuhan."]
+    },
+    "sources": ["bnpb", "bmkg"]
+  },
+  {
+    "id": "volcano", "cat": "disaster", "icon": "🌋", "hazardType": "volcano",
+    "title": { "en": "Volcanic eruption (gunung meletus)", "id": "Gunung meletus" },
+    "steps": {
+      "en": ["Know the 4 levels (PVMBG/MAGMA): I Normal, II Waspada (alert), III Siaga (standby — prepare to evacuate, obey exclusion radius), IV Awas (danger — evacuate).", "Know your hazard zone (KRB) and evacuation route before an eruption.", "Pyroclastic flows (wedus gembel) are deadly and faster than vehicles — only distance saves you; follow exclusion zones strictly.", "Lahars: volcanic mudflows in river valleys during rain, even long after eruptions — stay away from river channels below volcanoes.", "Ashfall: stay indoors, close windows, wear N95 and goggles, protect water tanks, clear roofs before ash gets heavy (wet ash collapses roofs).", "Do not drive in heavy ash (zero visibility, engine damage).", "Gas: avoid low areas near craters (CO₂ pools)."],
+      "id": ["Ketahui 4 level (PVMBG/MAGMA): I Normal, II Waspada, III Siaga (bersiap mengungsi, patuhi radius larangan), IV Awas (bahaya — mengungsi).", "Ketahui Kawasan Rawan Bencana (KRB) dan jalur evakuasi sebelum erupsi.", "Awan panas (wedus gembel) mematikan dan lebih cepat dari kendaraan — hanya jarak yang menyelamatkan; patuhi zona larangan.", "Lahar: aliran lumpur vulkanik di lembah sungai saat hujan, bahkan lama setelah erupsi — jauhi alur sungai yang berhulu di gunung api.", "Hujan abu: tetap di dalam rumah, tutup jendela, pakai N95 dan kacamata pelindung, lindungi tandon air, bersihkan atap sebelum abu menumpuk berat (abu basah meruntuhkan atap).", "Jangan berkendara saat abu tebal (jarak pandang nol, mesin rusak).", "Gas: hindari daerah cekungan dekat kawah (genangan CO₂)."]
+    },
+    "sources": ["bnpb", "ivhhn"]
+  },
+  {
+    "id": "flood", "cat": "disaster", "icon": "🌧️", "hazardType": "flood",
+    "title": { "en": "Floods and flash floods (banjir & banjir bandang)", "id": "Banjir dan banjir bandang" },
+    "steps": {
+      "en": ["Before water rises: turn off electricity at the main switch; move documents, medicines and food up high; prepare go-bag.", "Evacuate early to higher ground; tell family where you're going.", "Never walk in moving water: 15 cm can knock you down; 60 cm can sweep away a car. Never drive through flooded roads.", "Stay away from rivers in heavy rain upstream — flash floods (banjir bandang) arrive suddenly with logs and mud; signs: rapidly rising, muddy water carrying debris, roaring sound.", "Avoid floodwater contact: leptospirosis, sewage, electric shock, snakes, open drains. Wear boots; cover wounds.", "After: clean with soap/bleach solution; discard food touched by floodwater; boil water; watch for fever 2–30 days later (leptospirosis, dengue)."],
+      "id": ["Sebelum air naik: matikan listrik di MCB/sakelar utama; pindahkan dokumen, obat, dan makanan ke tempat tinggi; siapkan tas siaga.", "Mengungsi lebih awal ke tempat tinggi; beri tahu keluarga tujuanmu.", "Jangan berjalan di air yang mengalir: 15 cm dapat menjatuhkan; 60 cm dapat menghanyutkan mobil. Jangan menerobos jalan banjir dengan kendaraan.", "Jauhi sungai saat hujan lebat di hulu — banjir bandang datang tiba-tiba membawa kayu dan lumpur; tanda: air naik cepat, keruh membawa material, suara gemuruh.", "Hindari kontak air banjir: leptospirosis, limbah, sengatan listrik, ular, selokan terbuka. Pakai sepatu bot; tutup luka.", "Setelah banjir: bersihkan dengan sabun/larutan pemutih; buang makanan yang terkena air banjir; rebus air; waspadai demam 2–30 hari kemudian (leptospirosis, DBD)."]
+    },
+    "sources": ["bnpb", "cdc-lepto"]
+  },
+  {
+    "id": "landslide", "cat": "disaster", "icon": "⛰️", "hazardType": "landslide",
+    "title": { "en": "Landslides (tanah longsor)", "id": "Tanah longsor" },
+    "steps": {
+      "en": ["Warning signs: new cracks in slopes, walls or roads; tilting trees/poles; doors and windows suddenly sticking; springs appearing or turning muddy; rumbling; sudden drop in stream flow during rain (dammed upstream).", "During long heavy rain, leave homes below or on steep slopes — especially at night.", "If a slide starts: move sideways out of its path, toward high stable ground; curl up and protect your head if you can't escape.", "After: stay away — more slides often follow; report trapped people to Basarnas 115."],
+      "id": ["Tanda bahaya: retakan baru di lereng, dinding, atau jalan; pohon/tiang miring; pintu dan jendela tiba-tiba macet; mata air baru muncul atau menjadi keruh; suara gemuruh; aliran sungai tiba-tiba berkurang saat hujan (terbendung di hulu).", "Saat hujan lebat lama, tinggalkan rumah di bawah atau di lereng curam — terutama malam hari.", "Bila longsor terjadi: menyingkir ke samping keluar dari jalurnya, menuju tanah tinggi yang stabil; meringkuk dan lindungi kepala bila tidak bisa lari.", "Setelahnya: menjauh — longsor susulan sering terjadi; laporkan korban terjebak ke Basarnas 115."]
+    },
+    "sources": ["bnpb"]
+  },
+  {
+    "id": "extreme-weather", "cat": "disaster", "icon": "🌀", "hazardType": "weather",
+    "title": { "en": "Extreme weather: storms, strong winds, lightning, cyclones", "id": "Cuaca ekstrem: badai, angin kencang, petir, siklon" },
+    "steps": {
+      "en": ["Follow BMKG early warnings (peringatan dini cuaca) — this app shows them when online.", "Secure or bring in loose objects; trim weak branches; avoid parking under trees and billboards.", "Strong wind/puting beliung: shelter in the strongest interior room away from windows; outside, lie low in a ditch away from trees.", "Lightning: 'when thunder roars, go indoors'. Avoid open fields, hilltops, tall isolated trees, water, metal fences. If caught outside, crouch low on the balls of your feet, feet together.", "At sea: return to port when warnings are issued; high waves (gelombang tinggi) accompany cyclones far from their centre."],
+      "id": ["Ikuti peringatan dini cuaca BMKG — aplikasi ini menampilkannya saat online.", "Amankan atau masukkan benda lepas; pangkas dahan rapuh; jangan parkir di bawah pohon dan baliho.", "Angin kencang/puting beliung: berlindung di ruang dalam paling kokoh jauh dari jendela; di luar, tiarap di parit jauh dari pohon.", "Petir: 'bila guntur menggelegar, masuk ke dalam'. Hindari lapangan terbuka, puncak bukit, pohon tinggi tunggal, air, pagar logam. Bila terjebak di luar, jongkok rendah bertumpu ujung kaki, kaki dirapatkan.", "Di laut: kembali ke pelabuhan saat ada peringatan; gelombang tinggi menyertai siklon walau jauh dari pusatnya."]
+    },
+    "sources": ["bmkg", "bnpb"]
+  },
+  {
+    "id": "wildfire-haze", "cat": "disaster", "icon": "🔥", "hazardType": "wildfire",
+    "title": { "en": "Forest fires and haze (karhutla)", "id": "Kebakaran hutan dan lahan, kabut asap (karhutla)" },
+    "steps": {
+      "en": ["Never burn land to clear it in dry season; peat fires smoulder underground for weeks.", "If fire approaches: evacuate early upwind and downhill; fire runs fast uphill.", "Haze: check air quality; stay indoors with windows closed; make a clean room; N95 masks outside; keep children, elderly and people with asthma/heart disease indoors.", "Drink plenty of water; rinse eyes with clean water.", "Seek care for breathing difficulty, chest pain, or worsening asthma."],
+      "id": ["Jangan membakar lahan saat kemarau; api gambut membara di bawah tanah berminggu-minggu.", "Bila api mendekat: mengungsi lebih awal melawan arah angin dan menuruni lereng; api menjalar cepat ke atas lereng.", "Kabut asap: pantau kualitas udara; tetap di dalam dengan jendela tertutup; buat ruang bersih; masker N95 di luar; anak, lansia, dan penderita asma/jantung tetap di dalam.", "Minum banyak air; bilas mata dengan air bersih.", "Ke fasilitas kesehatan bila sesak, nyeri dada, atau asma memburuk."]
+    },
+    "sources": ["ivhhn", "bnpb"]
+  },
+  {
+    "id": "drought-famine", "cat": "disaster", "icon": "🏜️", "hazardType": "drought",
+    "title": { "en": "Drought and famine (kekeringan & paceklik)", "id": "Kekeringan dan paceklik" },
+    "steps": {
+      "en": ["Store water in covered containers; prioritise drinking > cooking > hygiene; reuse washing water for plants.", "Plant fast, drought-tolerant food: sweet potato, cassava, moringa, sorghum, pumpkin, kelor; lontar and sago where available.", "Stockpile in good seasons: dried tubers (gaplek), dried fish, salt, beans, seeds for replanting.", "Know your local famine foods and their processing (Index → filter 'Famine value'). Process toxic tubers correctly — famine poisonings spike in droughts.", "Protect children's nutrition first; watch for malnutrition signs; register with village/health post for food aid.", "Watch for heat illness and contaminated water sources (cholera)."],
+      "id": ["Simpan air di wadah tertutup; utamakan minum > memasak > kebersihan; gunakan ulang air cucian untuk tanaman.", "Tanam pangan cepat panen dan tahan kering: ubi jalar, singkong, kelor, sorgum, labu; lontar dan sagu bila ada.", "Menabung saat musim baik: umbi kering (gaplek), ikan kering, garam, kacang, benih untuk ditanam kembali.", "Kenali pangan paceklik setempat dan cara mengolahnya (Indeks → saring 'Nilai paceklik'). Olah umbi beracun dengan benar — kasus keracunan pangan meningkat saat kemarau.", "Lindungi gizi anak lebih dulu; waspadai tanda gizi buruk; daftar ke desa/pos kesehatan untuk bantuan pangan.", "Waspadai sengatan panas dan sumber air tercemar (kolera)."]
+    },
+    "sources": ["sphere", "purdue-famine"]
+  },
+  {
+    "id": "evacuation-camp", "cat": "disaster", "icon": "🏕️", "hazardType": "other",
+    "title": { "en": "Evacuation and life in camps", "id": "Pengungsian dan hidup di tenda" },
+    "steps": {
+      "en": ["Register your family with camp officials; keep a list of who is with you.", "Keep children with known adults at all times; give each child a card with name and contact. Report missing people to officials.", "Latrines: separate, lit, lockable for women and girls; at least 30 m from water sources.", "Handwashing with soap before eating and after toilet prevents most outbreaks.", "Sleep off the floor under a mosquito net (dengue, malaria, kraits).", "Store food sealed against rats; dispose of rubbish away from tents.", "Never run generators or cook with charcoal inside tents."],
+      "id": ["Daftarkan keluarga ke petugas posko; catat siapa saja yang bersama Anda.", "Anak selalu bersama orang dewasa yang dikenal; beri setiap anak kartu nama dan kontak. Laporkan orang hilang ke petugas.", "Jamban: terpisah, berpenerangan, dan dapat dikunci untuk perempuan dan anak perempuan; minimal 30 m dari sumber air.", "Cuci tangan pakai sabun sebelum makan dan setelah BAB mencegah sebagian besar wabah.", "Tidur tidak di lantai, di bawah kelambu (DBD, malaria, weling).", "Simpan makanan tertutup rapat dari tikus; buang sampah jauh dari tenda.", "Jangan menyalakan genset atau memasak dengan arang di dalam tenda."]
+    },
+    "sources": ["sphere", "bnpb"]
+  },
+  {
+    "id": "mental-first-aid", "cat": "basics", "icon": "🫂",
+    "title": { "en": "Psychological first aid", "id": "Pertolongan pertama psikologis" },
+    "steps": {
+      "en": ["LOOK: check for people with urgent needs or severe distress; keep them safe.", "LISTEN: approach calmly, ask about needs, listen without pressuring them to talk about what happened.", "LINK: help them access water, food, shelter, family tracing and services; give accurate information.", "Fear, sleep problems, sadness and anger are normal reactions after disasters and usually ease over weeks.", "Routines help children: regular meals, play, school-like activities.", "Seek professional help if someone talks of harming themselves or others, cannot function, or symptoms last over a month."],
+      "id": ["LIHAT: kenali orang yang butuh bantuan segera atau sangat tertekan; jaga keamanan mereka.", "DENGAR: dekati dengan tenang, tanyakan kebutuhannya, dengarkan tanpa memaksa menceritakan kejadian.", "HUBUNGKAN: bantu akses air, makanan, tempat berlindung, pencarian keluarga, dan layanan; beri informasi yang benar.", "Takut, susah tidur, sedih, dan marah adalah reaksi wajar setelah bencana dan biasanya mereda dalam beberapa minggu.", "Rutinitas membantu anak: makan teratur, bermain, kegiatan seperti sekolah.", "Cari bantuan profesional bila seseorang berbicara tentang menyakiti diri atau orang lain, tidak dapat beraktivitas, atau gejala lebih dari sebulan."]
+    },
+    "sources": ["general"]
+  },
+  {
+    "id": "morse", "cat": "signal", "icon": "📡",
+    "title": { "en": "Morse code reference", "id": "Referensi kode Morse" },
+    "steps": {
+      "en": ["SOS: ··· ––– ···", "A ·–  B –···  C –·–·  D –··  E ·  F ··–·  G ––·  H ····  I ··", "J ·–––  K –·–  L ·–··  M ––  N –·  O –––  P ·––·  Q ––·–  R ·–·", "S ···  T –  U ··–  V ···–  W ·––  X –··–  Y –·––  Z ––··", "1 ·––––  2 ··–––  3 ···––  4 ····–  5 ·····  6 –····  7 ––···  8 –––··  9 ––––·  0 –––––", "Timing: dot = 1 unit, dash = 3, gap between letters = 3, between words = 7."],
+      "id": ["SOS: ··· ––– ···", "A ·–  B –···  C –·–·  D –··  E ·  F ··–·  G ––·  H ····  I ··", "J ·–––  K –·–  L ·–··  M ––  N –·  O –––  P ·––·  Q ––·–  R ·–·", "S ···  T –  U ··–  V ···–  W ·––  X –··–  Y –·––  Z ––··", "1 ·––––  2 ··–––  3 ···––  4 ····–  5 ·····  6 –····  7 ––···  8 –––··  9 ––––·  0 –––––", "Waktu: titik = 1 satuan, garis = 3, jeda antarhuruf = 3, antarkata = 7."]
+    },
+    "sources": ["general"]
+  }
+]

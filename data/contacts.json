@@ -1,0 +1,34 @@
+{
+  "_about": "Emergency numbers. Country-level lists; extend with provincial BPBD numbers via data updates.",
+  "countries": [
+    {
+      "code": "ID", "name": { "en": "Indonesia", "id": "Indonesia" },
+      "numbers": [
+        { "number": "112", "label": { "en": "National emergency (integrated)", "id": "Panggilan darurat nasional (terpadu)" }, "primary": true },
+        { "number": "119", "label": { "en": "Ambulance / medical emergency (PSC)", "id": "Ambulans / gawat darurat medis (PSC)" } },
+        { "number": "118", "label": { "en": "Ambulance", "id": "Ambulans" } },
+        { "number": "110", "label": { "en": "Police", "id": "Polisi" } },
+        { "number": "113", "label": { "en": "Fire department (also hornet nests)", "id": "Pemadam kebakaran (juga sarang tawon)" } },
+        { "number": "115", "label": { "en": "Basarnas — search and rescue", "id": "Basarnas — pencarian dan pertolongan" } },
+        { "number": "117", "label": { "en": "BNPB — disaster agency call centre", "id": "BNPB — call center penanggulangan bencana" } },
+        { "number": "129", "label": { "en": "Natural disaster post", "id": "Posko bencana alam" } },
+        { "number": "122", "label": { "en": "National alert post", "id": "Posko kewaspadaan nasional" } },
+        { "number": "123", "label": { "en": "PLN — electricity faults", "id": "PLN — gangguan listrik" } },
+        { "number": "1500533", "label": { "en": "Halo BPOM — poisoning information", "id": "Halo BPOM — informasi keracunan" } }
+      ],
+      "notes": { "en": "112 is free and works from any phone, even without credit, but is not yet available in every district — if it does not connect, call the specific number. SMS/WhatsApp often get through when calls fail.", "id": "112 gratis dan bisa dari telepon mana pun, bahkan tanpa pulsa, tetapi belum tersedia di semua kabupaten/kota — bila tidak tersambung, hubungi nomor spesifik. SMS/WhatsApp sering tetap terkirim saat telepon gagal." }
+    },
+    {
+      "code": "INTL", "name": { "en": "International (GSM)", "id": "Internasional (GSM)" },
+      "numbers": [
+        { "number": "112", "label": { "en": "GSM emergency — routes to local emergency services in most countries", "id": "Darurat GSM — diteruskan ke layanan darurat lokal di kebanyakan negara" }, "primary": true },
+        { "number": "120", "label": { "en": "China — ambulance", "id": "Tiongkok — ambulans" } },
+        { "number": "119", "label": { "en": "China — fire", "id": "Tiongkok — pemadam kebakaran" } },
+        { "number": "110", "label": { "en": "China — police", "id": "Tiongkok — polisi" } },
+        { "number": "999", "label": { "en": "Malaysia / Singapore (995 ambulance SG)", "id": "Malaysia / Singapura (995 ambulans SG)" } },
+        { "number": "911", "label": { "en": "Philippines / USA", "id": "Filipina / AS" } }
+      ],
+      "notes": { "en": "Verify local numbers when travelling.", "id": "Periksa nomor lokal saat bepergian." }
+    }
+  ]
+}
