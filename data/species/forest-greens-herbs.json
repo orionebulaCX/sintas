@@ -1,0 +1,1394 @@
+[
+ {
+  "id": "stenochlaena-palustris",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Stenochlaena palustris",
+  "names": {
+   "id": "Kelakai",
+   "en": "Climbing swamp fern",
+   "alt": [
+    "Lambiding"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW"
+  ],
+  "habitats": [
+   "peat_swamp",
+   "freshwater_swamp",
+   "secondary"
+  ],
+  "parts": {
+   "frond_young": "edible"
+  },
+  "summary": {
+   "en": "Reddish young fronds are a favourite vegetable in Kalimantan; stir-fry or boil. Abundant in swamps and burned peat.",
+   "id": "Pucuk merah kemerahan adalah sayur favorit di Kalimantan; tumis atau rebus. Melimpah di rawa dan gambut bekas terbakar."
+  },
+  "identify": {
+   "en": "Climbing fern with long glossy leaflets; new fronds red-brown and soft.",
+   "id": "Paku memanjat beranak daun panjang mengilap; tunas baru merah kecoklatan dan lunak."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "asplenium-nidus",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Asplenium nidus",
+  "names": {
+   "id": "Paku sarang burung",
+   "en": "Bird's-nest fern"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "parts": {
+   "frond_young": "edible"
+  },
+  "summary": {
+   "en": "Young unfurling fronds are eaten cooked (a delicacy in Taiwan). Grows as a nest on tree trunks.",
+   "id": "Pucuk muda yang masih menggulung dimakan setelah dimasak. Tumbuh membentuk sarang di batang pohon."
+  },
+  "identify": {
+   "en": "Rosette of broad, undivided bright-green fronds with a dark midrib, on trees or rocks.",
+   "id": "Roset daun lebar utuh hijau cerah bertulang tengah gelap, di pohon atau batu."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "ceratopteris-thalictroides",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Ceratopteris thalictroides",
+  "names": {
+   "id": "Paku air",
+   "en": "Water fern",
+   "alt": [
+    "Sayur cai"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp",
+   "secondary"
+  ],
+  "parts": {
+   "leaf_young": "edible"
+  },
+  "summary": {
+   "en": "Soft water fern of ditches and rice fields; young fronds eaten cooked.",
+   "id": "Paku air lunak di parit dan sawah; daun muda dimakan setelah dimasak."
+  },
+  "identify": {
+   "en": "Pale green, brittle, deeply cut fronds growing in shallow water.",
+   "id": "Daun hijau pucat, rapuh, bercangap dalam, tumbuh di air dangkal."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "helminthostachys-zeylanica",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Helminthostachys zeylanica",
+  "names": {
+   "id": "Tunjuk langit",
+   "en": "Flowering fern"
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "frond_young": "edible"
+  },
+  "summary": {
+   "en": "Young fronds eaten cooked as a vegetable.",
+   "id": "Daun muda dimakan sebagai sayur setelah dimasak."
+  },
+  "identify": {
+   "en": "Single 3-parted frond with an upright spike rising above it.",
+   "id": "Satu daun bertangkai terbagi 3 dengan bulir tegak di atasnya."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "pilea-melastomoides",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Pilea melastomoides",
+  "names": {
+   "id": "Poh-pohan",
+   "en": "Poh-pohan"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "SUM"
+  ],
+  "habitats": [
+   "montane_forest",
+   "secondary"
+  ],
+  "parts": {
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Mountain lalapan herb from West Java, eaten raw or steamed.",
+   "id": "Lalapan pegunungan dari Jawa Barat, dimakan mentah atau dikukus."
+  },
+  "identify": {
+   "en": "Soft herb with opposite, toothed, 3-veined leaves in damp shade.",
+   "id": "Terna lunak berdaun berhadapan, bergerigi, bertulang 3 di tempat teduh lembap."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "nasturtium-officinale",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Nasturtium officinale",
+  "names": {
+   "id": "Selada air",
+   "en": "Watercress"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "SUM",
+   "SUL"
+  ],
+  "habitats": [
+   "river_lake",
+   "montane_forest"
+  ],
+  "parts": {
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Peppery leaves. Cook it if picked from water used by cattle or near villages — raw cress can carry liver flukes.",
+   "id": "Daun pedas. Masak bila dipetik dari air yang dipakai ternak atau dekat desa — selada air mentah bisa membawa cacing hati."
+  },
+  "identify": {
+   "en": "Creeping in cool flowing water; leaves of round leaflets; small white 4-petal flowers.",
+   "id": "Menjalar di air mengalir sejuk; daun beranak daun bulat; bunga putih kecil berkelopak 4."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "marsilea-crenata",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Marsilea crenata",
+  "names": {
+   "id": "Semanggi",
+   "en": "Water clover"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "SUM",
+   "SUL"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp",
+   "secondary"
+  ],
+  "parts": {
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Four-leaf water fern; eat cooked (pecel semanggi). Raw plant destroys vitamin B1 if eaten often.",
+   "id": "Paku air berdaun empat; makan setelah dimasak (pecel semanggi). Tanaman mentah merusak vitamin B1 bila sering dimakan."
+  },
+  "identify": {
+   "en": "Four clover-like leaflets on long stalks in shallow water or wet fields.",
+   "id": "Empat anak daun seperti semanggi bertangkai panjang di air dangkal atau sawah."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "trifolium-spp"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "abelmoschus-manihot",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Abelmoschus manihot",
+  "names": {
+   "id": "Gedi",
+   "en": "Sunset hibiscus"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL",
+   "MAL",
+   "PAP",
+   "NT"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Slimy, nutritious leaves cooked daily in Papua, Maluku and Minahasa; grows easily from cuttings.",
+   "id": "Daun berlendir dan bergizi, dimasak sehari-hari di Papua, Maluku, dan Minahasa; mudah tumbuh dari stek."
+  },
+  "identify": {
+   "en": "Shrub with deeply lobed hand-shaped leaves; large pale-yellow flowers with a dark centre.",
+   "id": "Perdu berdaun menjari bercangap dalam; bunga besar kuning pucat bermata gelap."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "etlingera-elatior",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Etlingera elatior",
+  "names": {
+   "id": "Kecombrang",
+   "en": "Torch ginger",
+   "alt": [
+    "Honje",
+    "Bunga rias",
+    "Asam cikala"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "flower": "edible",
+   "fruit": "edible",
+   "shoot": "edible",
+   "rhizome": "edible"
+  },
+  "summary": {
+   "en": "Pink flower buds, sour fruit heads and the soft core of young shoots flavour food; edible raw or cooked.",
+   "id": "Kuncup bunga merah muda, kepala buah yang asam, dan inti tunas muda memberi rasa masakan; bisa dimakan mentah atau dimasak."
+  },
+  "identify": {
+   "en": "Ginger plant 3–5 m tall; torch-like pink flower on a separate stalk from the ground.",
+   "id": "Tanaman jahe setinggi 3–5 m; bunga merah muda seperti obor bertangkai sendiri dari tanah."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "zingiberaceae-wild",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Zingiberaceae (Alpinia, Amomum, Hornstedtia…)",
+  "names": {
+   "id": "Jahe-jahean liar (tepus, lengkuas hutan)",
+   "en": "Wild gingers",
+   "alt": [
+    "Tepus",
+    "Lengkuas hutan",
+    "Puar"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "montane_forest",
+   "secondary"
+  ],
+  "parts": {
+   "shoot": "edible",
+   "rhizome": "edible",
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Wild gingers are a safe group: the white inner core of young shoots, rhizomes and sour fruit clusters are edible. Crush a leaf — gingery smell confirms.",
+   "id": "Jahe-jahean liar adalah kelompok yang aman: inti putih tunas muda, rimpang, dan tandan buah yang asam dapat dimakan. Remas daun — aroma jahe memastikannya."
+  },
+  "identify": {
+   "en": "Leafy canes in 2 rows from a creeping rhizome; flowers near the ground; spicy smell.",
+   "id": "Batang semu berdaun 2 baris dari rimpang menjalar; bunga dekat tanah; berbau rempah."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "canna-indica"
+  ],
+  "sources": [
+   "prosea"
+  ],
+  "wiki": "Zingiberaceae"
+ },
+ {
+  "id": "curcuma-longa",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Curcuma longa (and wild Curcuma)",
+  "names": {
+   "id": "Kunyit / temu",
+   "en": "Turmeric"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "rhizome": "edible",
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Orange rhizome used as spice and for wounds and stomach aches; leaves wrap and flavour food. Wild temu rhizomes are bitter.",
+   "id": "Rimpang jingga untuk bumbu, luka, dan sakit perut; daun membungkus dan memberi aroma makanan. Rimpang temu liar pahit."
+  },
+  "identify": {
+   "en": "Broad paddle leaves from the ground; rhizome bright orange inside.",
+   "id": "Daun lebar seperti dayung dari tanah; rimpang jingga terang di dalam."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "cymbopogon-citratus",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Cymbopogon citratus",
+  "names": {
+   "id": "Serai",
+   "en": "Lemongrass"
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "stalk": "edible",
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Lemon-scented grass for tea and cooking; leaves rubbed on skin help keep mosquitoes off briefly.",
+   "id": "Rumput beraroma lemon untuk teh dan masakan; daun digosok ke kulit membantu mengusir nyamuk sebentar."
+  },
+  "identify": {
+   "en": "Dense clumps of long grass leaves; strong lemon smell when crushed.",
+   "id": "Rumpun rapat daun rumput panjang; aroma lemon kuat saat diremas."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "ocimum-americanum",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Ocimum × africanum",
+  "names": {
+   "id": "Kemangi",
+   "en": "Lemon basil"
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "seed": "edible"
+  },
+  "summary": {
+   "en": "Aromatic lalapan herb; seeds swell into jelly in water.",
+   "id": "Terna lalapan beraroma; biji mengembang seperti jeli dalam air."
+  },
+  "identify": {
+   "en": "Square stems; opposite fragrant leaves; spikes of small white flowers.",
+   "id": "Batang segi empat; daun berhadapan harum; bulir bunga putih kecil."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ],
+  "wiki": "Ocimum × africanum"
+ },
+ {
+  "id": "syzygium-polyanthum",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Syzygium polyanthum",
+  "names": {
+   "id": "Salam",
+   "en": "Indonesian bay leaf"
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Leaves flavour food; small dark fruits are edible.",
+   "id": "Daun untuk penyedap; buah kecil gelap dapat dimakan."
+  },
+  "identify": {
+   "en": "Tree with aromatic opposite leaves; clusters of small red-to-black berries.",
+   "id": "Pohon berdaun berhadapan harum; tandan buah kecil merah hingga hitam."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "piper-sarmentosum",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Piper sarmentosum",
+  "names": {
+   "id": "Karuk",
+   "en": "Wild betel",
+   "alt": [
+    "Sirih tanah"
+   ]
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Heart-shaped peppery leaves eaten raw or as wraps.",
+   "id": "Daun berbentuk jantung pedas dimakan mentah atau sebagai pembungkus."
+  },
+  "identify": {
+   "en": "Creeping herb with glossy heart-shaped leaves and small upright white spikes.",
+   "id": "Terna menjalar berdaun jantung mengilap dan bulir putih kecil tegak."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "persicaria-odorata",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Persicaria odorata",
+  "names": {
+   "id": "Daun kesum",
+   "en": "Vietnamese coriander",
+   "alt": [
+    "Laksa leaf"
+   ]
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "river_lake",
+   "secondary"
+  ],
+  "parts": {
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Pungent leaves used raw in laksa and salads; grows in wet ground.",
+   "id": "Daun tajam dipakai mentah dalam laksa dan lalapan; tumbuh di tanah basah."
+  },
+  "identify": {
+   "en": "Jointed stems; narrow pointed leaves often with a dark blotch.",
+   "id": "Batang beruas; daun sempit runcing sering dengan bercak gelap."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "eryngium-foetidum",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Eryngium foetidum",
+  "names": {
+   "id": "Walangan",
+   "en": "Culantro",
+   "alt": [
+    "Ketumbar jawa"
+   ]
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Strong coriander-scented leaves for soups.",
+   "id": "Daun beraroma ketumbar kuat untuk sup."
+  },
+  "identify": {
+   "en": "Rosette of long toothed leaves with soft spines; small spiny flower heads.",
+   "id": "Roset daun panjang bergerigi berduri lunak; bunga kecil berduri."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "commelina-spp",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Commelina spp.",
+  "names": {
+   "id": "Gewor",
+   "en": "Dayflower",
+   "alt": [
+    "Brambangan"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "stem": "edible"
+  },
+  "summary": {
+   "en": "Common weed; young shoots and leaves eaten cooked — a reliable famine green.",
+   "id": "Gulma umum; pucuk dan daun muda dimakan setelah dimasak — sayur paceklik yang andal."
+  },
+  "identify": {
+   "en": "Fleshy jointed stems; leaves sheathing the stem; small blue flowers from a folded bract.",
+   "id": "Batang berair beruas; pelepah daun membungkus batang; bunga biru kecil dari daun pelindung terlipat."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "alternanthera-sessilis",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Alternanthera sessilis",
+  "names": {
+   "id": "Kremah",
+   "en": "Sessile joyweed",
+   "alt": [
+    "Bayam kremah"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "secondary"
+  ],
+  "parts": {
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Damp-ground weed eaten as a cooked vegetable.",
+   "id": "Gulma tanah lembap dimakan sebagai sayur setelah dimasak."
+  },
+  "identify": {
+   "en": "Creeping stems; opposite small leaves; tiny white flower balls in leaf axils.",
+   "id": "Batang menjalar; daun kecil berhadapan; bunga putih bulat kecil di ketiak daun."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "monochoria-vaginalis",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Monochoria vaginalis",
+  "names": {
+   "id": "Eceng padi",
+   "en": "Heartleaf false pickerelweed",
+   "alt": [
+    "Wewehan"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp",
+   "secondary"
+  ],
+  "parts": {
+   "leaf": "edible",
+   "stalk": "edible"
+  },
+  "summary": {
+   "en": "Rice-field weed; leaves and stalks eaten cooked.",
+   "id": "Gulma sawah; daun dan tangkai dimakan setelah dimasak."
+  },
+  "identify": {
+   "en": "Glossy heart-shaped leaves on spongy stalks; small blue-violet flowers.",
+   "id": "Daun berbentuk jantung mengilap bertangkai berongga; bunga kecil biru keunguan."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "eichhornia-crassipes"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "eichhornia-crassipes",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Pontederia crassipes",
+  "names": {
+   "id": "Eceng gondok",
+   "en": "Water hyacinth"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "freshwater_swamp"
+  ],
+  "parts": {
+   "leaf_young": "caution"
+  },
+  "summary": {
+   "en": "Invasive floating weed. Young leaves are edible only cooked in famine; it stores heavy metals from polluted water, so avoid plants from towns or mines.",
+   "id": "Gulma terapung invasif. Daun muda hanya bisa dimakan dimasak saat paceklik; menyerap logam berat dari air tercemar, jadi hindari yang dari kota atau tambang."
+  },
+  "identify": {
+   "en": "Floating rosettes with swollen spongy leaf stalks; lilac flower spikes.",
+   "id": "Roset terapung dengan tangkai daun menggembung berongga; bulir bunga ungu muda."
+  },
+  "hazards": [
+   "heavy_metal",
+   "soluble_oxalate"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ],
+  "wiki": "Pontederia crassipes"
+ },
+ {
+  "id": "eleocharis-dulcis",
+  "kingdom": "plant",
+  "group": "aquatic",
+  "sci": "Eleocharis dulcis",
+  "names": {
+   "id": "Purun tikus",
+   "en": "Water chestnut"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW",
+   "SUL",
+   "PAP"
+  ],
+  "habitats": [
+   "freshwater_swamp",
+   "peat_swamp"
+  ],
+  "parts": {
+   "corm": "edible"
+  },
+  "summary": {
+   "en": "Crunchy sweet corms in swamp mud. Peel and cook — raw corms can carry intestinal flukes.",
+   "id": "Umbi renyah manis di lumpur rawa. Kupas dan masak — umbi mentah bisa membawa cacing usus."
+  },
+  "identify": {
+   "en": "Clumps of leafless green tubular rushes; dark corms under the mud.",
+   "id": "Rumpun batang hijau berbentuk pipa tanpa daun; umbi gelap di bawah lumpur."
+  },
+  "hazards": [
+   "parasites_raw"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "cyperus-rotundus",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Cyperus rotundus",
+  "names": {
+   "id": "Rumput teki",
+   "en": "Nut grass"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "tuber": "edible"
+  },
+  "summary": {
+   "en": "Tiny bitter tubers edible raw or roasted — survival food when nothing else is found.",
+   "id": "Umbi kecil pahit dapat dimakan mentah atau dibakar — pangan darurat bila tak ada lagi."
+  },
+  "identify": {
+   "en": "Sedge with triangular stems; brown flower clusters; chains of small tubers.",
+   "id": "Teki berbatang segitiga; bunga coklat bergerombol; rantai umbi kecil."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76",
+   "prosea"
+  ]
+ },
+ {
+  "id": "imperata-cylindrica",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Imperata cylindrica",
+  "names": {
+   "id": "Alang-alang",
+   "en": "Cogon grass"
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "savanna",
+   "secondary"
+  ],
+  "parts": {
+   "rhizome": "edible",
+   "shoot": "edible"
+  },
+  "summary": {
+   "en": "White rhizome tips are sweet and can be chewed or boiled; dry leaves make good tinder. Fields burn fast — watch fire.",
+   "id": "Ujung rimpang putih manis bisa dikunyah atau direbus; daun kering bahan api yang baik. Padang alang-alang cepat terbakar — hati-hati api."
+  },
+  "identify": {
+   "en": "Tall grass with sharp-edged leaves and fluffy white flower plumes.",
+   "id": "Rumput tinggi berdaun tajam dan malai bunga putih berbulu."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "bidens-pilosa",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Bidens pilosa",
+  "names": {
+   "id": "Ajeran",
+   "en": "Blackjack",
+   "alt": [
+    "Ketul"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "leaf_young": "edible"
+  },
+  "summary": {
+   "en": "Young leaves cooked as a famine green. The barbed seeds stick to clothes.",
+   "id": "Daun muda dimasak sebagai sayur paceklik. Bijinya berkait menempel di pakaian."
+  },
+  "identify": {
+   "en": "Weed with 3–5 toothed leaflets; small daisy heads; black needle seeds with hooks.",
+   "id": "Gulma dengan 3–5 anak daun bergerigi; bunga kecil seperti aster; biji hitam seperti jarum berkait."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "sonchus-spp",
+  "kingdom": "plant",
+  "group": "greens",
+  "sci": "Sonchus spp.",
+  "names": {
+   "id": "Tempuyung",
+   "en": "Sow thistle"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary",
+   "montane_forest"
+  ],
+  "parts": {
+   "leaf": "edible"
+  },
+  "summary": {
+   "en": "Leaves edible raw when young or cooked when older; mildly bitter.",
+   "id": "Daun dapat dimakan mentah saat muda atau dimasak saat tua; agak pahit."
+  },
+  "identify": {
+   "en": "Milky sap; toothed soft-spined leaves clasping the stem; yellow dandelion-like flowers.",
+   "id": "Bergetah putih; daun bergerigi berduri lunak memeluk batang; bunga kuning mirip randa tapak."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "taraxacum-officinale"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "momordica-charantia",
+  "kingdom": "plant",
+  "group": "vine",
+  "sci": "Momordica charantia",
+  "names": {
+   "id": "Pare",
+   "en": "Bitter gourd",
+   "alt": [
+    "Paria"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf_young": "edible",
+   "aril": "edible"
+  },
+  "summary": {
+   "en": "Wild bitter gourds and young leaves are cooked; ripe red seed coats are sweet. Avoid in pregnancy; do not eat the seeds of ripe fruit.",
+   "id": "Pare liar dan daun muda dimasak; selaput biji merah yang matang manis. Hindari saat hamil; jangan makan biji dari buah yang matang."
+  },
+  "identify": {
+   "en": "Climber with deeply lobed leaves, yellow flowers and warty fruit that turns orange.",
+   "id": "Tumbuhan merambat berdaun bercangap dalam, bunga kuning, dan buah berbintil yang menjadi jingga."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "coccinia-grandis",
+  "kingdom": "plant",
+  "group": "vine",
+  "sci": "Coccinia grandis",
+  "names": {
+   "id": "Papasan",
+   "en": "Ivy gourd",
+   "alt": [
+    "Timun kecil"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "shoot": "edible"
+  },
+  "summary": {
+   "en": "Young green fruit and shoot tips are cooked as vegetables.",
+   "id": "Buah muda hijau dan pucuk dimasak sebagai sayur."
+  },
+  "identify": {
+   "en": "Climber with ivy-shaped leaves, white star flowers and small striped fruit turning red.",
+   "id": "Tumbuhan merambat berdaun seperti ivy, bunga putih berbentuk bintang, dan buah kecil bergaris yang menjadi merah."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "erythrina-variegata",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Erythrina variegata",
+  "names": {
+   "id": "Dadap",
+   "en": "Coral tree"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary",
+   "coast"
+  ],
+  "parts": {
+   "leaf_young": "edible",
+   "seed": "toxic",
+   "bark": "toxic"
+  },
+  "summary": {
+   "en": "Young leaves are cooked as a vegetable in Java and Bali. Seeds and bark contain toxic alkaloids — never eat them.",
+   "id": "Daun muda dimasak sebagai sayur di Jawa dan Bali. Biji dan kulit kayu mengandung alkaloid beracun — jangan dimakan."
+  },
+  "identify": {
+   "en": "Thorny trunk; leaves of 3 broad leaflets; scarlet flowers before the leaves.",
+   "id": "Batang berduri; daun 3 anak daun lebar; bunga merah tua muncul sebelum daun."
+  },
+  "hazards": [
+   "plant_neurotoxin"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "dioscorea-pentaphylla",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Dioscorea pentaphylla",
+  "names": {
+   "id": "Gembolo / uwi pasir",
+   "en": "Five-leaf yam"
+  },
+  "status": "processing",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary",
+   "savanna",
+   "lowland_forest"
+  ],
+  "parts": {
+   "tuber": "processing",
+   "bulbil": "processing"
+  },
+  "summary": {
+   "en": "Wild yam eaten in famine after leaching. Some forms are bitter and mildly toxic — treat like gadung unless known sweet.",
+   "id": "Uwi liar dimakan saat paceklik setelah direndam. Sebagian bentuk pahit dan agak beracun — perlakukan seperti gadung kecuali sudah dikenal manis."
+  },
+  "identify": {
+   "en": "Prickly twining vine; leaves of 3–5 separate leaflets; bulbils in leaf axils.",
+   "id": "Tumbuhan membelit berduri; daun 3–5 anak daun terpisah; umbi gantung di ketiak daun."
+  },
+  "prepare": {
+   "en": "Slice, soak in running water 2–3 days changing often, then boil well.",
+   "id": "Iris, rendam di air mengalir 2–3 hari sering diganti, lalu rebus matang."
+  },
+  "hazards": [
+   "yam_alkaloid"
+  ],
+  "lookalikes": [
+   "dioscorea-hispida"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "plectranthus-rotundifolius",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Coleus rotundifolius",
+  "names": {
+   "id": "Kentang hitam",
+   "en": "Hausa potato",
+   "alt": [
+    "Gembili hitam",
+    "Kembili"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "tuber": "edible"
+  },
+  "summary": {
+   "en": "Small aromatic tubers eaten boiled or fried; an old Javanese garden crop.",
+   "id": "Umbi kecil beraroma dimakan direbus atau digoreng; tanaman kebun Jawa lama."
+  },
+  "identify": {
+   "en": "Low mint-like herb with square stems; clusters of small dark tubers.",
+   "id": "Terna rendah mirip mint berbatang segi empat; gerombol umbi kecil gelap."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ],
+  "wiki": "Coleus rotundifolius"
+ },
+ {
+  "id": "curculigo-latifolia",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Molineria latifolia",
+  "names": {
+   "id": "Lemba",
+   "en": "Lemba"
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf": "caution"
+  },
+  "summary": {
+   "en": "Small white fruit at the plant base taste sweet and make sour food taste sweet for a while.",
+   "id": "Buah putih kecil di pangkal tanaman terasa manis dan membuat makanan asam terasa manis sementara."
+  },
+  "identify": {
+   "en": "Pleated palm-like leaves from the ground; yellow flowers hidden at the base.",
+   "id": "Daun berlipat seperti palem dari tanah; bunga kuning tersembunyi di pangkal."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Molineria latifolia"
+ },
+ {
+  "id": "cyrtosperma-merkusii",
+  "kingdom": "plant",
+  "group": "tuber",
+  "sci": "Cyrtosperma merkusii",
+  "names": {
+   "id": "Talas rawa",
+   "en": "Giant swamp taro"
+  },
+  "status": "processing",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "MAL",
+   "PAP",
+   "SUL"
+  ],
+  "habitats": [
+   "freshwater_swamp",
+   "coast"
+  ],
+  "parts": {
+   "corm": "processing",
+   "leaf": "toxic"
+  },
+  "summary": {
+   "en": "Huge swamp corms are a staple in eastern islands but must be cooked for hours to destroy irritant oxalate.",
+   "id": "Umbi rawa raksasa menjadi pangan pokok di pulau timur tetapi harus dimasak berjam-jam untuk merusak oksalat yang gatal."
+  },
+  "identify": {
+   "en": "Giant arrow-shaped leaves on spiny stalks up to 4 m in swamp.",
+   "id": "Daun raksasa berbentuk panah bertangkai berduri hingga 4 m di rawa."
+  },
+  "prepare": {
+   "en": "Peel thickly, cut and boil or bake 2–4 h until no itch on the tongue.",
+   "id": "Kupas tebal, potong, lalu rebus atau panggang 2–4 jam sampai lidah tidak gatal."
+  },
+  "hazards": [
+   "oxalate_raphides"
+  ],
+  "lookalikes": [
+   "alocasia-macrorrhizos"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "canavalia-rosea",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Canavalia rosea",
+  "names": {
+   "id": "Kacang laut",
+   "en": "Beach bean"
+  },
+  "status": "processing",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "coast"
+  ],
+  "parts": {
+   "pod_young": "edible",
+   "seed": "toxic",
+   "flower": "edible"
+  },
+  "summary": {
+   "en": "Young pods and flowers cooked are edible. Mature beans are toxic unless soaked and boiled in several changes of water.",
+   "id": "Polong muda dan bunga yang dimasak dapat dimakan. Biji tua beracun kecuali direndam dan direbus dengan beberapa kali ganti air."
+  },
+  "identify": {
+   "en": "Trailing vine on beaches; 3 rounded leaflets; pink-purple pea flowers; thick pods.",
+   "id": "Tumbuhan menjalar di pantai; 3 anak daun membulat; bunga kacang merah muda keunguan; polong tebal."
+  },
+  "prepare": {
+   "en": "Boil young pods 10+ min. Mature beans: soak overnight, boil 3 times discarding water.",
+   "id": "Rebus polong muda 10+ menit. Biji tua: rendam semalam, rebus 3 kali dan buang airnya."
+  },
+  "hazards": [
+   "toxalbumin",
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ }
+]

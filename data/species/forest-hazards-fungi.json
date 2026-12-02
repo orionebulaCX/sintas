@@ -1,0 +1,1260 @@
+[
+ {
+  "id": "dendrocnide-stimulans",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Dendrocnide stimulans (and D. moroides)",
+  "names": {
+   "id": "Kemaduh / jelatang kayu",
+   "en": "Stinging tree",
+   "alt": [
+    "Jelatang api",
+    "Jalatong"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary",
+   "montane_forest"
+  ],
+  "parts": {
+   "leaf": "toxic",
+   "stem": "toxic",
+   "fruit": "toxic"
+  },
+  "summary": {
+   "en": "Glass-like hairs on leaves, stems and fruit inject a toxin; pain can return for weeks. Common in forest gaps, roadsides and river banks.",
+   "id": "Bulu seperti kaca di daun, batang, dan buah menyuntikkan racun; nyeri dapat kambuh berminggu-minggu. Umum di celah hutan, tepi jalan, dan tepi sungai."
+  },
+  "identify": {
+   "en": "Small tree with large heart-to-oval toothed leaves covered in fine hairs; clusters of whitish fruit.",
+   "id": "Pohon kecil berdaun besar bentuk jantung-lonjong bergerigi berbulu halus; tandan buah keputihan."
+  },
+  "hazards": [
+   "stinging_tree"
+  ],
+  "lookalikes": [
+   "urtica-dioica"
+  ],
+  "sources": [
+   "dendrocnide",
+   "prosea"
+  ],
+  "wiki": "Dendrocnide"
+ },
+ {
+  "id": "laportea-spp",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Laportea spp.",
+  "names": {
+   "id": "Jelatang ayam / daun gatal",
+   "en": "Wood nettle"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
+  ],
+  "parts": {
+   "leaf": "caution"
+  },
+  "summary": {
+   "en": "Stinging herb; painful for hours. In Papua daun gatal leaves are rubbed on sore muscles on purpose. Young leaves edible well cooked.",
+   "id": "Terna penyengat; nyeri berjam-jam. Di Papua daun gatal sengaja digosokkan ke otot yang pegal. Daun muda dapat dimakan setelah dimasak matang."
+  },
+  "identify": {
+   "en": "Soft herb with toothed leaves and stinging hairs; greenish flower clusters.",
+   "id": "Terna lunak berdaun bergerigi dan berbulu sengat; tandan bunga kehijauan."
+  },
+  "hazards": [
+   "stinging_tree"
+  ],
+  "lookalikes": [
+   "dendrocnide-stimulans"
+  ],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Laportea"
+ },
+ {
+  "id": "semecarpus-spp",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Semecarpus spp.",
+  "names": {
+   "id": "Rengas / ingas",
+   "en": "Marking-nut tree"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW",
+   "SUL",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "sap": "toxic",
+   "fruit": "toxic"
+  },
+  "summary": {
+   "en": "Like Gluta rengas: black sap blisters skin badly, even from dew dripping off leaves. Do not shelter or cut beneath it.",
+   "id": "Seperti rengas Gluta: getah hitam melepuhkan kulit parah, bahkan dari embun yang menetes dari daun. Jangan berteduh atau menebang di bawahnya."
+  },
+  "identify": {
+   "en": "Sap turns black in air; fruit a nut on a swollen fleshy base.",
+   "id": "Getah menghitam di udara; buah berupa biji di atas dasar berdaging yang menggembung."
+  },
+  "hazards": [
+   "irritant_sap"
+  ],
+  "lookalikes": [
+   "gluta-renghas"
+  ],
+  "sources": [
+   "prosea"
+  ],
+  "wiki": "Semecarpus"
+ },
+ {
+  "id": "strychnos-spp",
+  "kingdom": "plant",
+  "group": "vine",
+  "sci": "Strychnos ignatii, S. ligustrina…",
+  "names": {
+   "id": "Bidara laut / akar ipoh",
+   "en": "Strychnine plants"
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "savanna",
+   "coast"
+  ],
+  "parts": {
+   "seed": "deadly",
+   "bark": "deadly",
+   "fruit": "deadly"
+  },
+  "summary": {
+   "en": "Seeds and bark contain strychnine; used for arrow poison. One seed can kill. Bidara laut wood is sold as a \"herbal\" — do not drink it.",
+   "id": "Biji dan kulit kayu mengandung striknin; dipakai untuk racun panah. Satu biji dapat membunuh. Kayu bidara laut dijual sebagai jamu — jangan diminum."
+  },
+  "identify": {
+   "en": "Woody vine or shrub with 3-veined opposite leaves; hard round fruit with flat disc seeds.",
+   "id": "Liana atau perdu berkayu daun berhadapan bertulang 3; buah bulat keras berbiji pipih bundar."
+  },
+  "hazards": [
+   "plant_neurotoxin"
+  ],
+  "lookalikes": [
+   "ziziphus-mauritiana"
+  ],
+  "sources": [
+   "inchem"
+  ],
+  "wiki": "Strychnos ignatii"
+ },
+ {
+  "id": "anamirta-cocculus",
+  "kingdom": "plant",
+  "group": "vine",
+  "sci": "Anamirta cocculus",
+  "names": {
+   "id": "Tuba biji",
+   "en": "Fishberry",
+   "alt": [
+    "Akar tuba buah"
+   ]
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "coast"
+  ],
+  "parts": {
+   "fruit": "deadly",
+   "seed": "deadly"
+  },
+  "summary": {
+   "en": "Berries contain picrotoxin (seizures); used to stun fish. Fish caught this way are unsafe.",
+   "id": "Buahnya mengandung pikrotoksin (kejang); dipakai untuk membius ikan. Ikan hasil tuba ini tidak aman."
+  },
+  "identify": {
+   "en": "Large woody climber; hanging clusters of round purple-black berries.",
+   "id": "Liana besar berkayu; tandan buah bulat ungu kehitaman menggantung."
+  },
+  "hazards": [
+   "plant_neurotoxin"
+  ],
+  "lookalikes": [
+   "syzygium-cumini"
+  ],
+  "sources": [
+   "inchem"
+  ]
+ },
+ {
+  "id": "croton-tiglium",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Croton tiglium",
+  "names": {
+   "id": "Ceraken",
+   "en": "Purging croton",
+   "alt": [
+    "Simalakian"
+   ]
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "seed": "toxic",
+   "leaf": "toxic"
+  },
+  "summary": {
+   "en": "Seeds and oil are violently purgative and burn skin. A few seeds can cause collapse from fluid loss.",
+   "id": "Biji dan minyaknya menyebabkan diare hebat dan melukai kulit. Beberapa biji dapat menyebabkan pingsan karena kehilangan cairan."
+  },
+  "identify": {
+   "en": "Small tree with toothed leaves turning orange; 3-lobed capsules with pale seeds.",
+   "id": "Pohon kecil berdaun bergerigi yang menjadi jingga; buah kapsul berlekuk 3 berbiji pucat."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [
+   "ricinus-communis"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "brucea-javanica",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Brucea javanica",
+  "names": {
+   "id": "Buah makassar",
+   "en": "Java brucea"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "toxic",
+   "seed": "toxic"
+  },
+  "summary": {
+   "en": "Intensely bitter fruit sold as a traditional medicine; more than a few seeds cause vomiting and abdominal pain.",
+   "id": "Buah sangat pahit dijual sebagai obat tradisional; lebih dari beberapa biji menyebabkan muntah dan sakit perut."
+  },
+  "identify": {
+   "en": "Shrub with feathery leaves; small black wrinkled fruit in clusters.",
+   "id": "Perdu berdaun majemuk menyirip; buah kecil hitam berkerut dalam tandan."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "barringtonia-asiatica",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Barringtonia asiatica",
+  "names": {
+   "id": "Keben / butun",
+   "en": "Fish poison tree"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "coast"
+  ],
+  "parts": {
+   "seed": "toxic",
+   "fruit": "toxic"
+  },
+  "summary": {
+   "en": "Box-shaped floating fruit; seeds are crushed to stun fish (saponins). Never eat them.",
+   "id": "Buah berbentuk kotak yang mengapung; bijinya ditumbuk untuk membius ikan (saponin). Jangan dimakan."
+  },
+  "identify": {
+   "en": "Beach tree with big glossy leaves; powder-puff flowers; 4-sided fruit like a lantern.",
+   "id": "Pohon pantai berdaun besar mengilap; bunga seperti pupuk bedak; buah bersisi 4 seperti lentera."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [
+   "terminalia-catappa"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "calophyllum-inophyllum",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Calophyllum inophyllum",
+  "names": {
+   "id": "Nyamplung",
+   "en": "Alexandrian laurel"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "coast"
+  ],
+  "parts": {
+   "seed": "toxic",
+   "fruit": "toxic"
+  },
+  "summary": {
+   "en": "Common beach tree; the round fruit and seed oil are not food. Oil is used on skin and as lamp fuel.",
+   "id": "Pohon pantai umum; buah bulat dan minyak bijinya bukan makanan. Minyaknya dipakai untuk kulit dan bahan bakar lampu."
+  },
+  "identify": {
+   "en": "Glossy leaves with many fine parallel veins; round green ball fruit.",
+   "id": "Daun mengilap dengan banyak tulang daun halus sejajar; buah bulat hijau seperti bola."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [
+   "terminalia-catappa"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "tephrosia-vogelii",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Tephrosia vogelii",
+  "names": {
+   "id": "Kacang babi",
+   "en": "Fish-poison bean"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "SUM",
+   "SUL"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "leaf": "toxic",
+   "seed": "toxic"
+  },
+  "summary": {
+   "en": "Planted as green manure and pesticide; contains rotenone-like fish poisons.",
+   "id": "Ditanam sebagai pupuk hijau dan pestisida; mengandung racun ikan mirip rotenon."
+  },
+  "identify": {
+   "en": "Hairy shrub with feather leaves; white or purple pea flowers; velvety pods.",
+   "id": "Perdu berbulu daun menyirip; bunga kacang putih atau ungu; polong berbulu halus."
+  },
+  "hazards": [
+   "rotenone"
+  ],
+  "lookalikes": [
+   "derris-elliptica"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "gliricidia-sepium",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Gliricidia sepium",
+  "names": {
+   "id": "Gamal",
+   "en": "Gliricidia"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "seed": "toxic",
+   "bark": "toxic",
+   "leaf": "caution"
+  },
+  "summary": {
+   "en": "Common living fence. Seeds and bark were used as rat poison; do not eat any part.",
+   "id": "Pagar hidup yang umum. Biji dan kulit kayu dipakai sebagai racun tikus; jangan makan bagian apa pun."
+  },
+  "identify": {
+   "en": "Small tree in rows along fields; feather leaves; pink-lilac pea flowers in the dry season.",
+   "id": "Pohon kecil berjajar di tepi ladang; daun menyirip; bunga kacang merah muda-ungu di musim kemarau."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [
+   "sesbania-grandiflora"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "tetracera-scandens",
+  "kingdom": "plant",
+  "group": "vine",
+  "sci": "Tetracera spp.",
+  "names": {
+   "id": "Akar mempelas",
+   "en": "Water vine"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "water": "edible",
+   "leaf": "caution"
+  },
+  "summary": {
+   "en": "Survival water source: cut a long section of stem — top first, then bottom — and drink the clear tasteless water. Discard milky, bitter or coloured sap.",
+   "id": "Sumber air darurat: potong batang panjang — atas dulu, lalu bawah — dan minum air bening tawar yang menetes. Buang getah yang putih, pahit, atau berwarna."
+  },
+  "identify": {
+   "en": "Woody climber; rough sandpaper leaves; stems as thick as a finger to an arm.",
+   "id": "Liana berkayu; daun kasar seperti amplas; batang setebal jari hingga lengan."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "fm21-76",
+   "prosea"
+  ],
+  "wiki": "Tetracera scandens"
+ },
+ {
+  "id": "nepenthes-spp",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Nepenthes spp.",
+  "names": {
+   "id": "Kantong semar",
+   "en": "Pitcher plant"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "SUL",
+   "MAL",
+   "PAP",
+   "JAW"
+  ],
+  "habitats": [
+   "heath",
+   "peat_swamp",
+   "montane_forest"
+  ],
+  "parts": {
+   "water": "caution"
+  },
+  "summary": {
+   "en": "Liquid in unopened pitchers is clean enough to drink in an emergency; open pitchers hold digestive fluid and insects. Several species are protected — do not collect.",
+   "id": "Cairan di kantong yang belum terbuka cukup bersih untuk diminum dalam keadaan darurat; kantong terbuka berisi cairan pencerna dan serangga. Beberapa jenis dilindungi — jangan dikoleksi."
+  },
+  "identify": {
+   "en": "Climbing plant whose leaf tips form lidded jug-shaped traps.",
+   "id": "Tumbuhan memanjat yang ujung daunnya membentuk kantong berpenutup."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Nepenthes"
+ },
+ {
+  "id": "agathis-dammara",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Agathis dammara",
+  "names": {
+   "id": "Damar",
+   "en": "Dammar pine",
+   "alt": [
+    "Kopal"
+   ]
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL",
+   "MAL",
+   "PAP",
+   "JAW"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "parts": {
+   "resin": "caution"
+  },
+  "summary": {
+   "en": "Not food. Its clear resin lumps burn hot even when wet — excellent fire starter.",
+   "id": "Bukan makanan. Gumpalan getah beningnya menyala panas meski basah — pemantik api yang sangat baik."
+  },
+  "identify": {
+   "en": "Tall straight conifer with broad leathery leaves; resin lumps on the bark.",
+   "id": "Pohon jarum tinggi lurus berdaun lebar kaku; gumpalan getah di kulit batang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "styrax-benzoin",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Styrax benzoin",
+  "names": {
+   "id": "Kemenyan",
+   "en": "Benzoin"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "resin": "caution"
+  },
+  "summary": {
+   "en": "Aromatic resin tapped in North Sumatra; burns well as tinder and incense. Not food.",
+   "id": "Getah harum yang disadap di Sumatra Utara; mudah terbakar sebagai pemantik dan dupa. Bukan makanan."
+  },
+  "identify": {
+   "en": "Tree with whitish bark and tapped scars oozing white-to-brown resin.",
+   "id": "Pohon berkulit keputihan dengan bekas sadapan yang mengeluarkan getah putih-coklat."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "ceiba-pentandra",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Ceiba pentandra",
+  "names": {
+   "id": "Kapuk randu",
+   "en": "Kapok"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "seed": "caution",
+   "fiber": "caution"
+  },
+  "summary": {
+   "en": "Pod fluff catches sparks easily — keep a dry handful as tinder. Seeds are pressed for oil; not a survival food.",
+   "id": "Kapuk dari polong mudah menangkap percikan api — simpan segenggam kering sebagai pemantik. Biji dikempa untuk minyak; bukan pangan darurat."
+  },
+  "identify": {
+   "en": "Tall tree with horizontal branches in tiers; hanging pods full of white fluff.",
+   "id": "Pohon tinggi bercabang mendatar bertingkat; polong menggantung berisi kapuk putih."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "melaleuca-cajuputi",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Melaleuca cajuputi",
+  "names": {
+   "id": "Kayu putih",
+   "en": "Cajuput"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "MAL",
+   "NT",
+   "KAL",
+   "SUM",
+   "PAP"
+  ],
+  "habitats": [
+   "coast",
+   "savanna",
+   "peat_swamp"
+  ],
+  "parts": {
+   "leaf": "caution"
+  },
+  "summary": {
+   "en": "Leaf oil (minyak kayu putih) soothes bites and colds on the skin. Swallowing the oil is poisonous, especially for children.",
+   "id": "Minyak daun (minyak kayu putih) meredakan gigitan serangga dan masuk angin bila dioles. Menelan minyaknya beracun, terutama bagi anak."
+  },
+  "identify": {
+   "en": "Papery peeling white bark; narrow aromatic leaves.",
+   "id": "Kulit kayu putih mengelupas seperti kertas; daun sempit harum."
+  },
+  "hazards": [
+   "hydrocarbon"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "pinus-merkusii",
+  "kingdom": "plant",
+  "group": "tree",
+  "sci": "Pinus merkusii",
+  "names": {
+   "id": "Tusam",
+   "en": "Sumatran pine"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW"
+  ],
+  "habitats": [
+   "montane_forest",
+   "secondary"
+  ],
+  "parts": {
+   "resin": "caution",
+   "needle": "caution"
+  },
+  "summary": {
+   "en": "Only tropical pine native south of the equator. Resin-soaked wood (fatwood) and needles start fires; needle tea gives vitamin C.",
+   "id": "Satu-satunya pinus asli di selatan khatulistiwa. Kayu bergetah dan daun jarum mudah menyalakan api; teh daun jarum memberi vitamin C."
+  },
+  "identify": {
+   "en": "Pine with needles in pairs; plantations on Java hills with tapped trunks.",
+   "id": "Pinus berdaun jarum berpasangan; hutan tanaman di bukit Jawa dengan batang disadap."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "pinus-spp"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "amorphophallus-titanum",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Amorphophallus titanum",
+  "names": {
+   "id": "Bunga bangkai",
+   "en": "Titan arum"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "tuber": "toxic"
+  },
+  "summary": {
+   "en": "World's largest flower, Sumatra only. Protected. The tuber and stalk contain irritant oxalate — not food.",
+   "id": "Bunga terbesar di dunia, hanya di Sumatra. Dilindungi. Umbi dan tangkainya mengandung oksalat yang gatal — bukan makanan."
+  },
+  "identify": {
+   "en": "Single giant umbrella leaf on a mottled stalk; flower up to 3 m smelling of rot.",
+   "id": "Satu daun raksasa seperti payung di tangkai belang; bunga hingga 3 m berbau bangkai."
+  },
+  "hazards": [
+   "oxalate_raphides"
+  ],
+  "lookalikes": [
+   "amorphophallus-paeoniifolius"
+  ],
+  "sources": [
+   "p106"
+  ],
+  "protected": true
+ },
+ {
+  "id": "rafflesia-arnoldii",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Rafflesia spp.",
+  "names": {
+   "id": "Padma raksasa",
+   "en": "Rafflesia"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Giant parasitic flower without leaves or stems, living inside Tetrastigma vines. Protected — admire, never cut.",
+   "id": "Bunga parasit raksasa tanpa daun dan batang, hidup di dalam liana Tetrastigma. Dilindungi — nikmati, jangan dipotong."
+  },
+  "identify": {
+   "en": "Red, warty five-lobed flower up to 1 m wide on the forest floor.",
+   "id": "Bunga merah berbintil berkelopak lima hingga 1 m di lantai hutan."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true,
+  "wiki": "Rafflesia arnoldii"
+ },
+ {
+  "id": "anaphalis-javanica",
+  "kingdom": "plant",
+  "group": "herb_shrub",
+  "sci": "Anaphalis javanica",
+  "names": {
+   "id": "Edelweis jawa",
+   "en": "Javanese edelweiss"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "NT",
+   "SUM"
+  ],
+  "habitats": [
+   "subalpine",
+   "volcanic"
+  ],
+  "parts": {},
+  "summary": {
+   "en": "Woolly shrub of high volcano summits. Protected — picking it is illegal.",
+   "id": "Perdu berbulu di puncak gunung api tinggi. Dilindungi — memetiknya melanggar hukum."
+  },
+  "identify": {
+   "en": "Silvery-grey woolly leaves; white papery flower heads that last for years.",
+   "id": "Daun berbulu abu-abu keperakan; bunga putih seperti kertas yang awet bertahun-tahun."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "p106"
+  ],
+  "protected": true
+ },
+ {
+  "id": "lentinus-squarrosulus",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Lentinus squarrosulus",
+  "names": {
+   "id": "Jamur kulat / jamur kayu",
+   "en": "Scaly sawgill"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "whole": "edible"
+  },
+  "summary": {
+   "en": "Tough white mushroom on dead wood after rain; eaten widely when young and tender. Must grow from wood and have no ring or cup.",
+   "id": "Jamur putih liat di kayu mati setelah hujan; banyak dimakan saat muda dan empuk. Harus tumbuh dari kayu dan tanpa cincin atau cawan."
+  },
+  "identify": {
+   "en": "Funnel-shaped white cap with small brown scales; decurrent crowded gills; tough stem.",
+   "id": "Tudung putih berbentuk corong bersisik coklat kecil; bilah rapat menurun ke tangkai; tangkai liat."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "galerina-sulciceps",
+   "omphalotus-glowing"
+  ],
+  "sources": [
+   "jamur-ipb"
+  ],
+  "wiki": "Lentinus squarrosulus"
+ },
+ {
+  "id": "phallus-indusiatus",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Phallus indusiatus",
+  "names": {
+   "id": "Jamur tudung pengantin",
+   "en": "Bamboo fungus (veiled lady)"
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "whole": "caution"
+  },
+  "summary": {
+   "en": "Cultivated in Asia as a delicacy (egg stage and white veil, smelly cap removed). Wild finds are hard to tell from other stinkhorns — eat only if certain.",
+   "id": "Dibudidayakan di Asia sebagai makanan istimewa (tahap telur dan jaring putih, kepala berbau dibuang). Temuan liar sulit dibedakan dari jamur busuk lain — makan hanya bila yakin."
+  },
+  "identify": {
+   "en": "White lace skirt hanging from a slimy, foul-smelling olive cap; grows from an egg.",
+   "id": "Rok renda putih menjuntai dari kepala berlendir hijau zaitun berbau busuk; tumbuh dari telur."
+  },
+  "hazards": [
+   "mushroom_gi"
+  ],
+  "lookalikes": [
+   "amanita-deadly"
+  ],
+  "sources": [
+   "jamur-ipb"
+  ]
+ },
+ {
+  "id": "tremella-fuciformis",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Tremella fuciformis",
+  "names": {
+   "id": "Jamur kuping putih",
+   "en": "Snow fungus"
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "whole": "edible"
+  },
+  "summary": {
+   "en": "White jelly fungus on dead branches; edible, mostly used in sweet soups.",
+   "id": "Jamur jeli putih di dahan mati; dapat dimakan, umumnya untuk sup manis."
+  },
+  "identify": {
+   "en": "Translucent white, frond-like gelatinous lobes.",
+   "id": "Lembaran jeli putih bening berlekuk seperti rumput laut."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "auricularia-spp"
+  ],
+  "sources": [
+   "jamur-ipb"
+  ]
+ },
+ {
+  "id": "galerina-sulciceps",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Galerina sulciceps (and other Galerina)",
+  "names": {
+   "id": "Jamur galerina",
+   "en": "Deadly galerina"
+  },
+  "status": "deadly",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "whole": "deadly"
+  },
+  "summary": {
+   "en": "Small brown wood mushroom with the same toxin as death caps; fatal poisonings recorded in Java. Never eat small brown mushrooms.",
+   "id": "Jamur kecil coklat di kayu dengan racun yang sama seperti amanita maut; keracunan fatal tercatat di Jawa. Jangan pernah makan jamur kecil berwarna coklat."
+  },
+  "identify": {
+   "en": "Small tawny caps on rotting wood; rusty-brown gills; often grows in groups.",
+   "id": "Tudung kecil coklat kekuningan di kayu lapuk; bilah coklat karat; sering tumbuh berkelompok."
+  },
+  "hazards": [
+   "amatoxin"
+  ],
+  "lookalikes": [
+   "lentinus-squarrosulus",
+   "schizophyllum-commune"
+  ],
+  "sources": [
+   "msd-mushroom"
+  ],
+  "wiki": "Galerina sulciceps"
+ },
+ {
+  "id": "omphalotus-glowing",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Omphalotus, Neonothopanus, Mycena chlorophos",
+  "names": {
+   "id": "Jamur menyala",
+   "en": "Glowing mushrooms"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Mushrooms that glow green at night are not food — related glowing species cause severe vomiting.",
+   "id": "Jamur yang menyala hijau di malam hari bukan makanan — kerabatnya yang bercahaya menyebabkan muntah hebat."
+  },
+  "identify": {
+   "en": "Clustered on wood; faint green glow in darkness.",
+   "id": "Bergerombol di kayu; berpendar hijau samar dalam gelap."
+  },
+  "hazards": [
+   "mushroom_gi"
+  ],
+  "lookalikes": [
+   "pleurotus-spp"
+  ],
+  "sources": [
+   "msd-mushroom"
+  ],
+  "wiki": "Mycena chlorophos"
+ },
+ {
+  "id": "russula-spp",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Russula spp.",
+  "names": {
+   "id": "Jamur russula",
+   "en": "Brittlegills"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "montane_forest"
+  ],
+  "parts": {
+   "whole": "caution"
+  },
+  "summary": {
+   "en": "Brittle, colourful forest-floor mushrooms. Some are eaten, others cause vomiting; tell them apart only with expert knowledge.",
+   "id": "Jamur lantai hutan yang rapuh dan berwarna. Sebagian dimakan, lainnya menyebabkan muntah; bedakan hanya dengan pengetahuan ahli."
+  },
+  "identify": {
+   "en": "Red, purple, green or white caps; white stem that snaps like chalk.",
+   "id": "Tudung merah, ungu, hijau, atau putih; tangkai putih yang patah seperti kapur."
+  },
+  "hazards": [
+   "mushroom_gi"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "msd-mushroom"
+  ],
+  "wiki": "Russula"
+ },
+ {
+  "id": "boletes",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Boletaceae (incl. Lanmaoa asiatica)",
+  "names": {
+   "id": "Jamur bolete",
+   "en": "Boletes"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "montane_forest",
+   "lowland_forest"
+  ],
+  "parts": {
+   "whole": "caution"
+  },
+  "summary": {
+   "en": "Spongy-pored mushrooms. Several Asian boletes cause hallucinations (\"little people\") or severe stomach illness even when cooked.",
+   "id": "Jamur berpori seperti spons. Beberapa bolete Asia menyebabkan halusinasi (\"orang kecil\") atau sakit perut hebat meski dimasak."
+  },
+  "identify": {
+   "en": "Thick cap with a sponge of pores underneath instead of gills; some bruise blue.",
+   "id": "Tudung tebal dengan pori seperti spons di bawahnya, bukan bilah; sebagian membiru saat ditekan."
+  },
+  "hazards": [
+   "mushroom_gi",
+   "hallucinogen"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "msd-mushroom"
+  ],
+  "wiki": "Bolete"
+ },
+ {
+  "id": "entoloma-gymnopilus",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Entoloma spp., Gymnopilus spp.",
+  "names": {
+   "id": "Jamur entoloma / gymnopilus",
+   "en": "Pinkgills & rustgills"
+  },
+  "status": "toxic",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "whole": "toxic"
+  },
+  "summary": {
+   "en": "Common look-alikes of edible grassland and wood mushrooms; cause severe vomiting or hallucinations.",
+   "id": "Mirip jamur pangan di rumput dan kayu; menyebabkan muntah hebat atau halusinasi."
+  },
+  "identify": {
+   "en": "Entoloma: pink gills and spore print. Gymnopilus: orange-rust caps and gills on wood.",
+   "id": "Entoloma: bilah dan cetak spora merah muda. Gymnopilus: tudung dan bilah jingga karat di kayu."
+  },
+  "hazards": [
+   "mushroom_gi",
+   "hallucinogen"
+  ],
+  "lookalikes": [
+   "volvariella-volvacea"
+  ],
+  "sources": [
+   "msd-mushroom"
+  ],
+  "wiki": "Entoloma"
+ },
+ {
+  "id": "cookeina-spp",
+  "kingdom": "fungus",
+  "group": "mushroom",
+  "sci": "Cookeina spp.",
+  "names": {
+   "id": "Jamur mangkok",
+   "en": "Tropical cup fungus"
+  },
+  "status": "caution",
+  "famine": 0,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "whole": "caution"
+  },
+  "summary": {
+   "en": "Bright cups on fallen twigs; small and of little food value — leave them.",
+   "id": "Cawan cerah di ranting jatuh; kecil dan bernilai pangan rendah — biarkan saja."
+  },
+  "identify": {
+   "en": "Orange-red hairy-rimmed cups 1–4 cm on stalks.",
+   "id": "Cawan merah jingga bertepi berbulu 1–4 cm bertangkai."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "jamur-ipb"
+  ],
+  "wiki": "Cookeina speciosa"
+ }
+]
