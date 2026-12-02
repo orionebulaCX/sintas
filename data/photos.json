@@ -8,6 +8,14 @@
    "license": "CC BY 3.0",
    "url": "https://commons.wikimedia.org/wiki/File:Abelmoschus_manihot_ssp_tetraphyllus_W_IMG_2157.jpg"
   },
+  "abrus-precatorius": {
+   "file": "photos/abrus-precatorius.webp",
+   "w": 600,
+   "h": 450,
+   "credit": "Forest & Kim Starr (USGS)",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Abrus_precatorius_pods.jpg"
+  },
   "achatina-fulica": {
    "file": "photos/achatina-fulica.webp",
    "w": 720,
@@ -367,6 +375,14 @@
    "credit": "Stan Shebs",
    "license": "CC BY-SA 3.0",
    "url": "https://commons.wikimedia.org/wiki/File:Bambusa_oldhamii_form.jpg"
+  },
+  "banda-api": {
+   "file": "photos/banda-api.webp",
+   "w": 640,
+   "h": 427,
+   "credit": "Tom Casadevall, U.S. Geological Survey",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Banda_Api.jpg"
   },
   "banda-neira": {
    "file": "photos/banda-neira.webp",
@@ -1096,6 +1112,14 @@
    "license": "Public domain",
    "url": "https://commons.wikimedia.org/wiki/File:Lake_Singkarak.jpg"
   },
+  "danau-tempe": {
+   "file": "photos/danau-tempe.webp",
+   "w": 700,
+   "h": 457,
+   "credit": "Unknown author Unknown author",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:COLLECTIE_TROPENMUSEUM_Vissers_op_het_meer_Senkang_Zuid-Celebes_TMnr_10013476.jpg"
+  },
   "danau-toba": {
    "file": "photos/danau-toba.webp",
    "w": 720,
@@ -1296,6 +1320,14 @@
    "license": "CC BY-SA 3.0 de",
    "url": "https://commons.wikimedia.org/wiki/File:Dugong.JPG"
   },
+  "dukono": {
+   "file": "photos/dukono.webp",
+   "w": 640,
+   "h": 450,
+   "credit": "Volcanological Survey of Indonesia",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Dukono.jpg"
+  },
   "durio-kutejensis": {
    "file": "photos/durio-kutejensis.webp",
    "w": 540,
@@ -1415,6 +1447,14 @@
    "credit": "Charles J. Sharp",
    "license": "CC BY-SA 4.0",
    "url": "https://commons.wikimedia.org/wiki/File:Common_sun_skink_(Eutropis_multifasciata).jpg"
+  },
+  "excoecaria-agallocha": {
+   "file": "photos/excoecaria-agallocha.webp",
+   "w": 519,
+   "h": 600,
+   "credit": "J.M.Garg",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Excoecaria_agallocha_(Blind_Your_Eye)_W_IMG_6929.jpg"
   },
   "ficus-racemosa": {
    "file": "photos/ficus-racemosa.webp",
@@ -1559,6 +1599,14 @@
    "credit": "Atamari",
    "license": "CC BY-SA 3.0",
    "url": "https://commons.wikimedia.org/wiki/File:Gliricidia_sepium_0002.jpg"
+  },
+  "gloriosa-superba": {
+   "file": "photos/gloriosa-superba.webp",
+   "w": 537,
+   "h": 452,
+   "credit": "Macvivo at English Wikipedia ( Original text: Samwise Gamgee )",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Flame_Lily.jpg"
   },
   "gluta-renghas": {
    "file": "photos/gluta-renghas.webp",
@@ -2031,6 +2079,14 @@
    "credit": "Piekfrosch at German Wikipedia ( Original text: Piekfrosch (Wikipedia-User) )",
    "license": "CC BY-SA 3.0",
    "url": "https://commons.wikimedia.org/wiki/File:Pangolin_borneo.jpg"
+  },
+  "maranta-arundinacea": {
+   "file": "photos/maranta-arundinacea.webp",
+   "w": 575,
+   "h": 720,
+   "credit": "Wibowo Djatmiko ( Wie146 )",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Marant_arund_090103-5154_rwg.JPG"
   },
   "marapi-sumbar": {
    "file": "photos/marapi-sumbar.webp",
@@ -2656,6 +2712,14 @@
    "license": "CC BY-SA 4.0",
    "url": "https://commons.wikimedia.org/wiki/File:2004-02-02_Pterygoplichthys_pardalis_on_blue_gravel.jpg"
   },
+  "puffballs": {
+   "file": "photos/puffballs.webp",
+   "w": 448,
+   "h": 316,
+   "credit": "Sindhu Ramchandran, the mushroom was identified by Mr Marco Della Maggiora, Italy",
+   "license": "CC BY 2.5",
+   "url": "https://commons.wikimedia.org/wiki/File:Calvatia_craniiformis.JPG"
+  },
   "pufferfish": {
    "file": "photos/pufferfish.webp",
    "w": 616,
@@ -3080,6 +3144,14 @@
    "license": "CC BY-SA 4.0",
    "url": "https://commons.wikimedia.org/wiki/File:Gunung_Slamet_dari_Sawah_Limpakuwus.jpg"
   },
+  "solanum-nigrum": {
+   "file": "photos/solanum-nigrum.webp",
+   "w": 720,
+   "h": 540,
+   "credit": "Harald Hubich",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Solanum_nigrum_flower.jpg"
+  },
   "solanum-torvum": {
    "file": "photos/solanum-torvum.webp",
    "w": 720,
@@ -3352,6 +3424,14 @@
    "license": "Public domain",
    "url": "https://commons.wikimedia.org/wiki/File:Delima_sarmentosa_Blanco1.190-cropped.jpg"
   },
+  "tetragonula-spp": {
+   "file": "photos/tetragonula-spp.webp",
+   "w": 720,
+   "h": 540,
+   "credit": "Ken Walker, Museum Victoria",
+   "license": "CC BY 3.0 au",
+   "url": "https://commons.wikimedia.org/wiki/File:Tetragonula_sapiens_m.jpg"
+  },
   "ticks-chiggers": {
    "file": "photos/ticks-chiggers.webp",
    "w": 720,
@@ -3375,6 +3455,14 @@
    "credit": "exploreplants",
    "license": "CC BY-SA 2.0",
    "url": "https://commons.wikimedia.org/wiki/File:Edge_of_Aketajawe-Lolobata_National_Park.jpg"
+  },
+  "tn-alas-purwo": {
+   "file": "photos/tn-alas-purwo.webp",
+   "w": 640,
+   "h": 426,
+   "credit": "rochmad setyadi from Jakarta, DKI, Indonesia",
+   "license": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alas_Purwo_2005.jpg"
   },
   "tn-bali-barat": {
    "file": "photos/tn-bali-barat.webp",
@@ -3439,6 +3527,14 @@
    "credit": "Andhika bayu nugraha",
    "license": "CC BY-SA 4.0",
    "url": "https://commons.wikimedia.org/wiki/File:Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg"
+  },
+  "tn-bukit-baka-bukit-raya": {
+   "file": "photos/tn-bukit-baka-bukit-raya.webp",
+   "w": 720,
+   "h": 510,
+   "credit": "Pariwisata Kalimantan Tengah, government website",
+   "license": "Public domain",
+   "url": "https://commons.wikimedia.org/wiki/File:Gunung_Bukit_Raya.jpg"
   },
   "tn-bukit-barisan-selatan": {
    "file": "photos/tn-bukit-barisan-selatan.webp",
@@ -3567,6 +3663,14 @@
    "credit": "Azwari Nugraha",
    "license": "CC BY 2.0",
    "url": "https://commons.wikimedia.org/wiki/File:Tanjung_Gelam_-_Karimunjawa.jpg"
+  },
+  "tn-kayan-mentarang": {
+   "file": "photos/tn-kayan-mentarang.webp",
+   "w": 704,
+   "h": 528,
+   "credit": "ESCapade",
+   "license": "CC BY-SA 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gas_Station_A.JPG"
   },
   "tn-kelimutu": {
    "file": "photos/tn-kelimutu.webp",
@@ -3727,6 +3831,22 @@
    "credit": "Jenny from Taipei",
    "license": "CC BY 2.0",
    "url": "https://commons.wikimedia.org/wiki/File:Wakatobi_beach_2006.jpg"
+  },
+  "tn-wasur": {
+   "file": "photos/tn-wasur.webp",
+   "w": 720,
+   "h": 472,
+   "credit": "Standel",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Wasur_Rainbow_1994.jpg"
+  },
+  "tn-way-kambas": {
+   "file": "photos/tn-way-kambas.webp",
+   "w": 720,
+   "h": 518,
+   "credit": "Willem v Strien",
+   "license": "CC BY 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sumatran_Rhinoceros_Way_Kambas_2008.jpg"
   },
   "tn-zamrud": {
    "file": "photos/tn-zamrud.webp",
@@ -3895,7 +4015,15 @@
    "credit": "Brocken Inaglory",
    "license": "CC BY-SA 3.0",
    "url": "https://commons.wikimedia.org/wiki/File:Tropical_plant_hilo5.jpg"
+  },
+  "ziziphus-mauritiana": {
+   "file": "photos/ziziphus-mauritiana.webp",
+   "w": 509,
+   "h": 720,
+   "credit": "Lokeswaran Kaliyappan",
+   "license": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ziziphus_mauritiana_-_Jujube.jpg"
   }
  },
- "generatedAt": "2026-12-02T12:01:31.477Z"
+ "generatedAt": "2026-12-02T12:03:27.125Z"
 }
