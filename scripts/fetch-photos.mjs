@@ -35,16 +35,20 @@ const refresh = args.includes('--refresh');
 const only = (args.find((a) => a.startsWith('--only=')) || '').slice(7).split(',').filter(Boolean);
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-async function get(url, kind = 'json', tries = 4) {
+async function get(url, kind = 'json', tries = 6) {
   for (let i = 0; i < tries; i++) {
     try {
       const res = await fetch(url, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA } });
-      if (res.status === 429 || res.status >= 500) throw new Error(`HTTP ${res.status}`);
+      if (res.status === 429 || res.status >= 500) {
+        const wait = Number(res.headers.get('retry-after')) || 0;
+        if (wait) await sleep(Math.min(wait, 60) * 1000);
+        throw new Error(`HTTP ${res.status}`);
+      }
       if (!res.ok) return null;
       return kind === 'json' ? await res.json() : Buffer.from(await res.arrayBuffer());
     } catch (e) {
       if (i === tries - 1) { console.warn(`  ! ${e.message} ${url.slice(0, 120)}`); return null; }
-      await sleep(1500 * 2 ** i);
+      await sleep(3000 * 2 ** i);
     }
   }
   return null;
@@ -52,6 +56,10 @@ async function get(url, kind = 'json', tries = 4) {
 const chunks = (arr, n) => Array.from({ length: Math.ceil(arr.length / n) }, (_, i) => arr.slice(i * n, i * n + n));
 const stripHtml = (s = '') => s.replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#039;/g, "'").replace(/\s+/g, ' ').trim();
 const FREE = /^(cc0|cc[- ]?by(-sa)?([- ][\d.]+)?|public domain|pd\b|pdm)/i;
+// Lead images that are not photos of the thing itself.
+// Whole-word match, so "hermaphroditus" or "Karangetang" do not count as "map" / "range".
+const NOT_PHOTO_WORDS = new Set(['map', 'maps', 'location', 'locator', 'peta', 'logo', 'flag', 'lambang', 'diagram', 'distribution', 'arms', 'emblem']);
+const NOT_PHOTO = { test: (name = '') => decodeURIComponent(name).toLowerCase().split(/[^a-z]+/).some((w) => NOT_PHOTO_WORDS.has(w)) };
 
 // "Sus scrofa, S. barbatus" → "Sus scrofa"; "Calamus spp., Daemonorops spp." → "Calamus"
 export function cleanSci(sci = '') {
@@ -69,7 +77,8 @@ const entries = [
 ].map((e) => ({ ...e, titles: [...new Set(e.titles.filter(Boolean))], idTitles: e.idTitles.filter(Boolean) }));
 
 const manifest = existsSync(MANIFEST) ? read(MANIFEST) : { items: {} };
-const todo = entries.filter((e) => (only.length ? only.includes(e.id) : refresh || !manifest.items[e.id] || !existsSync(join(OUT_DIR, `${e.id}.webp`))));
+const todo = entries.filter((e) => (only.length ? only.includes(e.id)
+  : refresh || !manifest.items[e.id] || !existsSync(join(OUT_DIR, `${e.id}.webp`)) || NOT_PHOTO.test(decodeURIComponent(manifest.items[e.id].url.split('/').pop() || ''))));
 console.log(`Photos: ${entries.length} entries, ${todo.length} to fetch${refresh ? ' (refresh)' : ''}.`);
 
 // ---- 1. Wikipedia lead images ---------------------------------------------------
@@ -106,6 +115,7 @@ async function commonsInfo(files) {
       const license = stripHtml(m.LicenseShortName?.value || '');
       if (!FREE.test(license)) continue;
       if (!/^image\/(jpeg|png|webp)$/.test(ii.mime || '')) continue; // skip SVG range maps, TIFFs, GIFs
+      if (NOT_PHOTO.test(p.title)) continue; // locator maps, logos, flags
       const name = (alias.get(p.title) || p.title).replace(/^File:/, '');
       info.set(name, { src: ii.thumburl || ii.url, url: ii.descriptionurl, license, credit: stripHtml(m.Artist?.value || 'Wikimedia Commons').slice(0, 90) });
     }
@@ -137,7 +147,12 @@ let ok = 0; const missing = [];
 async function work(e) {
   let pick = commons.get(fileFor(e));
   if (!pick && e.kind === 'species') pick = await inatPhoto(e.inat);
-  if (!pick) { missing.push(e.id); return; }
+  if (!pick) {
+    // A stale map/logo photo from an earlier run is worse than none.
+    if (manifest.items[e.id] && NOT_PHOTO.test(manifest.items[e.id].url)) { delete manifest.items[e.id]; const f = join(OUT_DIR, `${e.id}.webp`); if (existsSync(f)) unlinkSync(f); }
+    missing.push(e.id); return;
+  }
+  await sleep(400); // stay under upload.wikimedia.org's rate limit
   const buf = await get(pick.src, 'buffer');
   if (!buf) { missing.push(e.id); return; }
   try {
@@ -150,7 +165,7 @@ async function work(e) {
 }
 // Small worker pool: polite to Wikimedia, still finishes in a few minutes.
 const queue = [...todo];
-await Promise.all(Array.from({ length: 4 }, async () => { while (queue.length) await work(queue.shift()); }));
+await Promise.all(Array.from({ length: 2 }, async () => { while (queue.length) await work(queue.shift()); }));
 
 // Drop credits for photos whose entry no longer exists.
 const ids = new Set(entries.map((e) => e.id));
