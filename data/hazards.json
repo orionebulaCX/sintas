@@ -1354,6 +1354,106 @@
      "Cuci kulit yang menyentuhnya."
     ]
    }
+  },
+  {
+   "key": "stinging_tree",
+   "severity": "toxic",
+   "name": {
+    "en": "Stinging-tree hairs (Dendrocnide, Laportea)",
+    "id": "Bulu daun jelatang / kemaduh (Dendrocnide, Laportea)"
+   },
+   "onset": {
+    "en": "Immediate; pain can return for weeks to months",
+    "id": "Seketika; nyeri dapat kambuh berminggu-minggu hingga berbulan-bulan"
+   },
+   "symptoms": {
+    "en": "Intense burning pain, red blotches and swelling where leaves or stems touched; pain flares with water, cold or pressure. Large exposures can cause sweating, fast pulse and swollen lymph nodes.",
+    "id": "Nyeri membakar hebat, bercak merah dan bengkak di bagian yang tersentuh daun atau batang; nyeri kambuh saat kena air, dingin, atau tekanan. Paparan luas dapat menyebabkan keringat dingin, nadi cepat, dan kelenjar getah bening bengkak."
+   },
+   "firstAid": {
+    "en": "Do not rub. Pull the hairs out with sticky tape or wax strips, then wash gently. Keep the area dry for the first days. Seek care for large areas, the face, or a person who becomes unwell.",
+    "id": "Jangan digosok. Cabut bulu halusnya dengan selotip atau lilin, lalu cuci perlahan. Jaga area tetap kering beberapa hari pertama. Cari pertolongan medis bila areanya luas, mengenai wajah, atau korban tampak sakit."
+   }
+  },
+  {
+   "key": "schistosomiasis",
+   "severity": "toxic",
+   "name": {
+    "en": "Schistosomiasis (snail fever)",
+    "id": "Schistosomiasis (demam keong)"
+   },
+   "onset": {
+    "en": "Itchy rash within a day; fever 2–8 weeks later; organ damage over years",
+    "id": "Ruam gatal dalam sehari; demam 2–8 minggu kemudian; kerusakan organ bertahun-tahun"
+   },
+   "symptoms": {
+    "en": "Parasite larvae from tiny Oncomelania snails enter skin in still or slow fresh water (Lindu, Napu and Bada valleys, Central Sulawesi). Itch, then fever, cough, diarrhoea, enlarged liver and spleen.",
+    "id": "Larva parasit dari keong kecil Oncomelania masuk lewat kulit di air tawar tenang atau mengalir pelan (Lembah Lindu, Napu, dan Bada, Sulawesi Tengah). Gatal, lalu demam, batuk, diare, hati dan limpa membesar."
+   },
+   "firstAid": {
+    "en": "Avoid wading or bathing in stream, swamp and paddy water in these valleys; use boiled or filtered water for washing. Towel off vigorously after unavoidable contact. Praziquantel from a clinic cures it — get tested.",
+    "id": "Hindari mengarungi atau mandi di air sungai, rawa, dan sawah di lembah tersebut; gunakan air rebus atau saring untuk mandi. Keringkan badan dengan handuk kuat-kuat setelah kontak yang tak terhindarkan. Praziquantel dari puskesmas menyembuhkannya — periksakan diri."
+   }
+  },
+  {
+   "key": "wildlife_attack",
+   "severity": "deadly",
+   "name": {
+    "en": "Large-animal attack (crocodile, tiger, elephant, bear, cassowary, Komodo)",
+    "id": "Serangan satwa besar (buaya, harimau, gajah, beruang, kasuari, komodo)"
+   },
+   "onset": {
+    "en": "Immediate; wound infection within 1–3 days",
+    "id": "Seketika; infeksi luka dalam 1–3 hari"
+   },
+   "symptoms": {
+    "en": "Crush and tearing wounds, heavy bleeding, broken bones. Bites from Komodo dragons and other animals become badly infected quickly.",
+    "id": "Luka remuk dan robek, perdarahan hebat, patah tulang. Gigitan komodo dan satwa lain cepat terinfeksi parah."
+   },
+   "firstAid": {
+    "en": "Get away first. Press hard on bleeding; use a tourniquet only for limb bleeding you cannot stop. Wash wounds with lots of clean water and do not close them. Evacuate: these wounds need antibiotics and surgery.",
+    "id": "Menjauh dulu. Tekan kuat bagian yang berdarah; pakai torniket hanya untuk perdarahan anggota gerak yang tak bisa dihentikan. Cuci luka dengan banyak air bersih dan jangan ditutup rapat. Evakuasi: luka ini perlu antibiotik dan operasi."
+   }
+  },
+  {
+   "key": "vector_borne",
+   "severity": "toxic",
+   "name": {
+    "en": "Mosquito- and tick-borne fever (malaria, dengue, scrub typhus)",
+    "id": "Demam tular nyamuk dan caplak (malaria, DBD, tifus semak)"
+   },
+   "onset": {
+    "en": "Fever 4–30 days after the bite",
+    "id": "Demam 4–30 hari setelah gigitan"
+   },
+   "symptoms": {
+    "en": "Fever with chills, headache, body pain; malaria can turn severe within a day (confusion, dark urine). Dengue: rash, bleeding gums. Scrub typhus: a black scab where a chigger bit.",
+    "id": "Demam menggigil, sakit kepala, nyeri badan; malaria bisa memburuk dalam sehari (bingung, urine gelap). DBD: ruam, gusi berdarah. Tifus semak: keropeng hitam di bekas gigitan tungau."
+   },
+   "firstAid": {
+    "en": "Cover skin at dusk and dawn, sleep under a net, tuck trousers into socks in grass. Any fever after forest time, especially in Papua, Maluku and NTT, needs a malaria test within 24 h. Drink plenty; avoid ibuprofen and aspirin until dengue is ruled out.",
+    "id": "Tutup kulit saat senja dan subuh, tidur berkelambu, masukkan celana ke kaus kaki di rerumputan. Demam apa pun setelah dari hutan, terutama di Papua, Maluku, dan NTT, perlu tes malaria dalam 24 jam. Banyak minum; hindari ibuprofen dan aspirin sampai DBD disingkirkan."
+   }
+  },
+  {
+   "key": "volcanic_gas",
+   "severity": "deadly",
+   "name": {
+    "en": "Volcanic gas (CO₂, H₂S, SO₂)",
+    "id": "Gas vulkanik (CO₂, H₂S, SO₂)"
+   },
+   "onset": {
+    "en": "Seconds to minutes",
+    "id": "Hitungan detik hingga menit"
+   },
+   "symptoms": {
+    "en": "Rotten-egg smell (H₂S) that suddenly disappears, burning eyes and throat, coughing, headache, gasping, collapse. CO₂ is invisible and odourless and pools in hollows and craters — Dieng's Sinila crater killed 149 people in 1979.",
+    "id": "Bau telur busuk (H₂S) yang tiba-tiba hilang, mata dan tenggorokan perih, batuk, sakit kepala, sesak, pingsan. CO₂ tak berwarna dan tak berbau serta mengumpul di cekungan dan kawah — kawah Sinila di Dieng menewaskan 149 orang pada 1979."
+   },
+   "firstAid": {
+    "en": "Climb to higher, open ground upwind; never camp or shelter in hollows near craters. Do not go down to rescue a collapsed person without breathing gear — move them out only if you can do it quickly from upwind. Give fresh air; start CPR if not breathing.",
+    "id": "Naik ke tempat lebih tinggi dan terbuka melawan arah angin; jangan berkemah atau berlindung di cekungan dekat kawah. Jangan turun menolong korban pingsan tanpa alat napas — pindahkan hanya bila bisa cepat dari arah atas angin. Beri udara segar; lakukan RJP bila tidak bernapas."
+   }
   }
  ]
 }

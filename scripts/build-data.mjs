@@ -4,7 +4,7 @@
 //   public/data/pack.json      — full data pack served to devices for updates
 //   public/data/manifest.json  — tiny file devices poll (version + sha256)
 //   src/seed/pack.json         — same pack, bundled into the app for first-run offline use
-import { readFileSync, writeFileSync, readdirSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -16,8 +16,11 @@ const read = (p) => JSON.parse(readFileSync(p, 'utf8'));
 const STATUS = ['edible', 'processing', 'caution', 'toxic', 'deadly'];
 const SUB_STATUS = ['safe', 'caution', 'toxic', 'deadly'];
 const KINGDOMS = ['plant', 'fungus', 'animal'];
-const GROUPS = ['tuber', 'palm', 'greens', 'fruit', 'nut_seed', 'aquatic', 'herb_shrub', 'tree', 'vine', 'mushroom', 'insect', 'mollusc', 'fish', 'crustacean', 'amphibian', 'reptile', 'bird', 'mammal', 'marine', 'arthropod'];
+const GROUPS = ['tuber', 'palm', 'greens', 'fruit', 'nut_seed', 'aquatic', 'herb_shrub', 'tree', 'vine', 'mushroom', 'insect', 'mollusc', 'fish', 'crustacean', 'amphibian', 'reptile', 'bird', 'mammal', 'marine', 'arthropod', 'worm'];
 const REGIONS = ['ID', 'SEA', 'AS', 'TROP', 'TEMP', 'GL'];
+// Indonesian bioregions: Sumatra, Java+Bali, Kalimantan, Sulawesi, Nusa Tenggara, Maluku, Papua.
+const ISLANDS = ['SUM', 'JAW', 'KAL', 'SUL', 'NT', 'MAL', 'PAP'];
+const PLACE_TYPES = ['national_park', 'volcano', 'mountain', 'lake', 'waterfall', 'karst_cave', 'coast_island', 'crater', 'wetland', 'savanna'];
 const GUIDE_CATS = ['basics', 'water', 'food', 'shelter', 'firstaid', 'signal', 'disaster'];
 
 const errors = [];
@@ -39,12 +42,24 @@ const sources = read(D('sources.json'));
 const substances = read(D('substances.json'));
 const guides = read(D('guides.json'));
 const contacts = read(D('contacts.json')).countries;
+const habitats = existsSync(D('habitats.json')) ? read(D('habitats.json')) : [];
+const places = existsSync(D('places.json')) ? read(D('places.json')) : [];
+// Written by scripts/fetch-photos.mjs in CI: { items: { [id]: { file, credit, license, url } } }
+const photos = existsSync(D('photos.json')) ? read(D('photos.json')).items || {} : {};
 const species = readdirSync(D('species')).filter((f) => f.endsWith('.json')).sort()
   .flatMap((f) => read(D(join('species', f))).map((s) => ({ ...s, _file: f })));
 
 const hazardKeys = new Set(hazards.map((h) => h.key));
 const sourceKeys = new Set(sources.map((s) => s.key));
 const speciesIds = new Set();
+const habitatKeys = new Set(habitats.map((h) => h.key));
+
+for (const h of habitats) {
+  const w = `habitat ${h.key}`;
+  if (!/^[a-z_]+$/.test(h.key || '')) err(`${w}: key must be snake_case`);
+  for (const f of ['names', 'summary', 'water', 'food', 'dangers', 'shelter']) bi(h[f], `${w}.${f}`);
+}
+if (habitatKeys.size !== habitats.length) err('duplicate habitat keys');
 
 for (const h of hazards) {
   if (!h.key) err('hazard without key');
@@ -65,6 +80,9 @@ for (const s of species) {
   if (!s.sci) err(`${w}: missing sci`);
   if (!s.names?.id || !s.names?.en) err(`${w}: names.id and names.en required`);
   for (const r of s.regions || []) if (!REGIONS.includes(r)) err(`${w}: bad region ${r}`);
+  for (const r of s.islands || []) if (!ISLANDS.includes(r)) err(`${w}: bad island ${r}`);
+  for (const hb of s.habitats || []) if (!habitatKeys.has(hb)) err(`${w}: unknown habitat ${hb}`);
+  if (s.protected !== undefined && typeof s.protected !== 'boolean') err(`${w}: protected must be true/false`);
   for (const [part, st] of Object.entries(s.parts || {})) if (!STATUS.includes(st)) err(`${w}: part ${part} bad status ${st}`);
   bi(s.summary, `${w}.summary`); bi(s.identify, `${w}.identify`);
   if (s.prepare) bi(s.prepare, `${w}.prepare`);
@@ -74,6 +92,27 @@ for (const s of species) {
   if (s.status === 'processing' && !s.prepare) warn(`${w}: 'processing' without prepare steps`);
 }
 for (const s of species) for (const l of s.lookalikes || []) if (!speciesIds.has(l)) err(`species ${s.id}: lookalike "${l}" not found`);
+
+const placeIds = new Set();
+for (const p of places) {
+  const w = `place ${p.id}`;
+  if (!/^[a-z0-9-]+$/.test(p.id || '')) err(`${w}: id must be kebab-case`);
+  if (placeIds.has(p.id) || speciesIds.has(p.id)) err(`${w}: duplicate id`);
+  placeIds.add(p.id);
+  if (!PLACE_TYPES.includes(p.type)) err(`${w}: bad type ${p.type}`);
+  if (!p.names?.id || !p.names?.en) err(`${w}: names.id and names.en required`);
+  if (!ISLANDS.includes(p.island)) err(`${w}: bad island ${p.island}`);
+  if (!p.province) err(`${w}: missing province`);
+  if (!(p.lat > -11.5 && p.lat < 6.5 && p.lon > 94.5 && p.lon < 141.5)) err(`${w}: coordinates outside Indonesia (${p.lat}, ${p.lon})`);
+  for (const hb of p.habitats || []) if (!habitatKeys.has(hb)) err(`${w}: unknown habitat ${hb}`);
+  for (const hz of p.hazards || []) if (!hazardKeys.has(hz)) err(`${w}: unknown hazard ${hz}`);
+  for (const src of p.sources || []) if (!sourceKeys.has(src)) err(`${w}: unknown source ${src}`);
+  bi(p.summary, `${w}.summary`);
+  if (p.tips) bi(p.tips, `${w}.tips`);
+  if (p.dangers) bi(p.dangers, `${w}.dangers`);
+}
+for (const p of places) if (p.parent && !placeIds.has(p.parent)) err(`place ${p.id}: parent "${p.parent}" not found`);
+for (const id of Object.keys(photos)) if (!speciesIds.has(id) && !placeIds.has(id) && !habitatKeys.has(id)) warn(`photo for unknown id ${id}`);
 
 const subIds = new Set();
 for (const s of substances) {
@@ -111,8 +150,8 @@ const pack = {
   minAppVersion: meta.minAppVersion,
   publishedAt: new Date().toISOString(),
   notes: meta.notes,
-  counts: { species: clean.length, hazards: hazards.length, substances: substances.length, guides: guides.length, sources: sources.length },
-  species: clean, hazards, substances, guides, contacts, sources,
+  counts: { species: clean.length, habitats: habitats.length, places: places.length, photos: Object.keys(photos).length, hazards: hazards.length, substances: substances.length, guides: guides.length, sources: sources.length },
+  species: clean, habitats, places, photos, hazards, substances, guides, contacts, sources,
 };
 const body = JSON.stringify(pack);
 const sha256 = createHash('sha256').update(body).digest('hex');

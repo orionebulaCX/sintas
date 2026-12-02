@@ -13,7 +13,7 @@ const HUES: Record<string, [number, number]> = {
   tuber: [22, 40], palm: [28, 46], greens: [95, 150], fruit: [345, 405], nut_seed: [24, 44], aquatic: [178, 210],
   herb_shrub: [100, 160], tree: [20, 34], vine: [110, 170], mushroom: [8, 40], insect: [55, 125], mollusc: [20, 50],
   fish: [190, 232], crustacean: [2, 24], amphibian: [85, 140], reptile: [70, 150], bird: [30, 60], mammal: [18, 38],
-  marine: [210, 290], arthropod: [10, 35],
+  marine: [210, 290], arthropod: [10, 35], worm: [330, 360],
 };
 const AURA: Record<Status, string> = { edible: '#3FAF6C', processing: '#E39A2D', caution: '#D9C440', toxic: '#E5602F', deadly: '#D3304B' };
 
@@ -178,7 +178,7 @@ function Thorns({ top, color }: { top: number; color: string }) {
 
 export function Kawan({ sp, stage, size = 120, title }: { sp: Species; stage: Stage; size?: number; title?: string }) {
   const uid = useId().replace(/:/g, '');
-  const shape = SHAPES[OVERRIDE[sp.id] || sp.group] || SHAPES.herb_shrub;
+  const shape = SHAPES[OVERRIDE[sp.id] || (sp.group === 'worm' ? 'mollusc' : sp.group)] || SHAPES.herb_shrub;
   const p = palette(sp);
   const s = stage === 0 ? 0.9 : stage === 1 ? 0.74 : stage === 2 ? 0.87 : 1;
   const g = `translate(100 180) scale(${s}) translate(-100 -180)`;

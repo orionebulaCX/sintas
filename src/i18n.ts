@@ -237,7 +237,7 @@ export const groupLabel: Dict = {
   mushroom: { en: 'Mushrooms', id: 'Jamur' }, insect: { en: 'Insects', id: 'Serangga' }, mollusc: { en: 'Snails & shellfish', id: 'Siput & kerang' },
   fish: { en: 'Fish', id: 'Ikan' }, crustacean: { en: 'Crabs & shrimp', id: 'Kepiting & udang' }, amphibian: { en: 'Frogs & toads', id: 'Katak & kodok' },
   reptile: { en: 'Reptiles & snakes', id: 'Reptil & ular' }, bird: { en: 'Birds', id: 'Burung' }, mammal: { en: 'Mammals', id: 'Mamalia' },
-  marine: { en: 'Sea creatures', id: 'Hewan laut' }, arthropod: { en: 'Scorpions & centipedes', id: 'Kalajengking & lipan' },
+  marine: { en: 'Sea creatures', id: 'Hewan laut' }, arthropod: { en: 'Spiders, scorpions & kin', id: 'Laba-laba, kalajengking & kerabat' }, worm: { en: 'Worms & leeches', id: 'Cacing & pacet' },
 };
 
 export const guideCatLabel: Dict = {

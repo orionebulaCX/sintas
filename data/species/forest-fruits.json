@@ -1,0 +1,1968 @@
+[
+ {
+  "id": "durio-zibethinus",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Durio zibethinus",
+  "names": {
+   "id": "Durian",
+   "en": "Durian"
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW",
+   "SUL",
+   "MAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "seed": "processing"
+  },
+  "summary": {
+   "en": "Creamy, energy-rich flesh; seeds edible only boiled or roasted. Wild durian trees fruit in masses after dry spells — fallen fruit is safe to eat.",
+   "id": "Daging buah lembut dan kaya energi; biji bisa dimakan hanya setelah direbus atau dibakar. Durian hutan berbuah serentak setelah kemarau — buah yang jatuh aman dimakan."
+  },
+  "identify": {
+   "en": "Huge buttressed tree; football-sized green fruit with thick sharp spines and a strong smell.",
+   "id": "Pohon besar berbanir; buah hijau sebesar bola dengan duri tebal tajam dan bau menyengat."
+  },
+  "prepare": {
+   "en": "Do not eat raw seeds. Avoid heavy drinking with large amounts of durian (traditional warning).",
+   "id": "Jangan makan biji mentah. Hindari minum alkohol berlebihan bersama durian dalam jumlah banyak (pantangan tradisional)."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general",
+   "prosea"
+  ]
+ },
+ {
+  "id": "durio-kutejensis",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Durio kutejensis",
+  "names": {
+   "id": "Lai",
+   "en": "Lai durian",
+   "alt": [
+    "Pampaken",
+    "Durian merah"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "seed": "processing"
+  },
+  "summary": {
+   "en": "Borneo durian with orange, mild-smelling flesh. Same use as durian.",
+   "id": "Durian Kalimantan berdaging jingga dan beraroma lembut. Dimanfaatkan seperti durian."
+  },
+  "identify": {
+   "en": "Like durian but with shorter spines; flesh deep yellow to orange; red flowers on the trunk.",
+   "id": "Mirip durian tetapi durinya lebih pendek; daging kuning tua hingga jingga; bunga merah di batang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "artocarpus-integer",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Artocarpus integer",
+  "names": {
+   "id": "Cempedak",
+   "en": "Cempedak"
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW",
+   "SUL",
+   "MAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "seed": "processing",
+   "latex": "caution"
+  },
+  "summary": {
+   "en": "Sweet, strong-smelling fruit related to jackfruit. Flesh eaten raw or fried; seeds boiled or roasted are filling.",
+   "id": "Buah manis beraroma tajam, kerabat nangka. Daging dimakan mentah atau digoreng; biji direbus atau dibakar mengenyangkan."
+  },
+  "identify": {
+   "en": "Smaller, more cylindrical than jackfruit; grows on the trunk; sticky white latex.",
+   "id": "Lebih kecil dan lonjong dari nangka; tumbuh di batang; getah putih lengket."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "artocarpus-heterophyllus"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "artocarpus-odoratissimus",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Artocarpus odoratissimus",
+  "names": {
+   "id": "Tarap",
+   "en": "Marang",
+   "alt": [
+    "Terap"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "seed": "processing"
+  },
+  "summary": {
+   "en": "Soft, very sweet white flesh; seeds roasted. Common in Kalimantan villages and forest edges.",
+   "id": "Daging putih lembut dan sangat manis; biji dibakar. Umum di desa dan tepi hutan Kalimantan."
+  },
+  "identify": {
+   "en": "Round green fruit covered in soft, blunt spikes; leaves very large and hairy.",
+   "id": "Buah bulat hijau berduri lunak tumpul; daun sangat besar dan berbulu."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "artocarpus-elasticus",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Artocarpus elasticus",
+  "names": {
+   "id": "Terap hutan",
+   "en": "Terap",
+   "alt": [
+    "Bendo"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "seed": "processing",
+   "latex": "caution"
+  },
+  "summary": {
+   "en": "Forest breadfruit relative; ripe pulp and roasted seeds edible. Bark used for cloth and twine.",
+   "id": "Kerabat sukun di hutan; daging buah matang dan biji bakar dapat dimakan. Kulit kayu untuk kain dan tali."
+  },
+  "identify": {
+   "en": "Tall tree with huge deeply lobed leaves; long cylindrical fruit with soft spines.",
+   "id": "Pohon tinggi berdaun sangat besar bercangap dalam; buah lonjong panjang berduri lunak."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "lansium-parasiticum",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Lansium parasiticum",
+  "names": {
+   "id": "Langsat",
+   "en": "Langsat / duku",
+   "alt": [
+    "Duku",
+    "Kokosan"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW",
+   "SUL",
+   "MAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "seed": "caution",
+   "fruit_skin": "caution"
+  },
+  "summary": {
+   "en": "Translucent sweet-sour segments. Spit out the bitter seeds; the latex in the skin is sticky.",
+   "id": "Segmen bening manis-asam. Buang bijinya yang pahit; getah di kulit lengket."
+  },
+  "identify": {
+   "en": "Clusters of round yellow fruit growing straight from the trunk and big branches.",
+   "id": "Tandan buah bulat kuning tumbuh langsung dari batang dan cabang besar."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "baccaurea-motleyana",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Baccaurea motleyana",
+  "names": {
+   "id": "Rambai",
+   "en": "Rambai"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Sweet-sour white pulp around the seeds. Fruit hangs in long strings from the trunk.",
+   "id": "Daging putih manis-asam membungkus biji. Buah bergantung dalam untaian panjang dari batang."
+  },
+  "identify": {
+   "en": "Small tree; dangling chains of round, pale yellow-brown velvety fruit.",
+   "id": "Pohon kecil; untaian buah bulat kuning kecoklatan berbulu halus yang menjuntai."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "baccaurea-macrocarpa",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Baccaurea macrocarpa",
+  "names": {
+   "id": "Kapul",
+   "en": "Tampoi",
+   "alt": [
+    "Tampoi",
+    "Pintau"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Thick-skinned yellow fruit with sweet white segments. Peel and eat the pulp.",
+   "id": "Buah kuning berkulit tebal dengan segmen putih manis. Kupas dan makan dagingnya."
+  },
+  "identify": {
+   "en": "Tennis-ball fruit on short stalks along the trunk; skin splits when ripe.",
+   "id": "Buah sebesar bola tenis bertangkai pendek di sepanjang batang; kulit merekah saat matang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "baccaurea-racemosa",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Baccaurea racemosa",
+  "names": {
+   "id": "Menteng",
+   "en": "Menteng",
+   "alt": [
+    "Kepundung"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Sour to sweet pulp; ripe fruit eaten raw, unripe in sambal.",
+   "id": "Daging asam hingga manis; buah matang dimakan mentah, yang muda untuk sambal."
+  },
+  "identify": {
+   "en": "Small round fruit in hanging bunches; greenish-yellow to reddish skin.",
+   "id": "Buah bulat kecil dalam tandan menggantung; kulit hijau kekuningan hingga kemerahan."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "garcinia-wild",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Garcinia spp. (G. dulcis, G. parvifolia, G. atroviridis…)",
+  "names": {
+   "id": "Asam kandis / mundu",
+   "en": "Wild mangosteens"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW",
+   "SUL",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "latex": "caution"
+  },
+  "summary": {
+   "en": "Wild mangosteen relatives; almost all have edible sour-sweet pulp. Asam gelugur and kandis are dried as souring agents.",
+   "id": "Kerabat manggis liar; hampir semuanya berdaging asam-manis yang bisa dimakan. Asam gelugur dan kandis dikeringkan sebagai pengasam."
+  },
+  "identify": {
+   "en": "Shiny opposite leaves; yellow latex when cut; round fruit with a persistent star-shaped stigma cap.",
+   "id": "Daun mengilap berhadapan; getah kuning saat dilukai; buah bulat dengan kepala putik berbentuk bintang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ],
+  "wiki": "Garcinia"
+ },
+ {
+  "id": "bouea-macrophylla",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Bouea macrophylla",
+  "names": {
+   "id": "Gandaria",
+   "en": "Marian plum"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf_young": "edible"
+  },
+  "summary": {
+   "en": "Mango relative: ripe fruit sweet, unripe sour; young purple leaves eaten as lalapan.",
+   "id": "Kerabat mangga: buah matang manis, muda asam; daun muda ungu dimakan sebagai lalapan."
+  },
+  "identify": {
+   "en": "Small orange plum-like fruit; drooping purple young leaves.",
+   "id": "Buah jingga kecil mirip prem; daun muda ungu menjuntai."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "mangifera-foetida",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Mangifera foetida",
+  "names": {
+   "id": "Bacang",
+   "en": "Horse mango",
+   "alt": [
+    "Ambacang",
+    "Embacang"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit_ripe": "edible",
+   "fruit_unripe": "caution",
+   "sap": "toxic"
+  },
+  "summary": {
+   "en": "Ripe fruit edible, very fragrant. The sap of unripe fruit and bark burns skin and lips — peel thickly and wash.",
+   "id": "Buah matang dapat dimakan dan sangat harum. Getah buah muda dan kulit kayu melukai kulit dan bibir — kupas tebal dan cuci."
+  },
+  "identify": {
+   "en": "Mango-like tree; greenish fruit with resin-smelling, fibrous yellow flesh.",
+   "id": "Pohon mirip mangga; buah kehijauan berdaging kuning berserat beraroma getah."
+  },
+  "hazards": [
+   "irritant_sap"
+  ],
+  "lookalikes": [
+   "gluta-renghas"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "mangifera-wild",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Mangifera caesia, M. odorata, M. pajang",
+  "names": {
+   "id": "Binjai / kweni / asam payang",
+   "en": "Wild mangoes"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW",
+   "SUL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit_ripe": "edible",
+   "sap": "toxic"
+  },
+  "summary": {
+   "en": "Wild mangoes are edible when ripe. Their sap irritates skin like mango sap — peel and rinse before eating.",
+   "id": "Mangga liar dapat dimakan saat matang. Getahnya mengiritasi kulit seperti getah mangga — kupas dan bilas sebelum makan."
+  },
+  "identify": {
+   "en": "Mango-shaped leaves and fruit; resinous smell; milky to clear sap.",
+   "id": "Daun dan buah berbentuk mangga; beraroma getah; getah bening hingga putih."
+  },
+  "hazards": [
+   "irritant_sap"
+  ],
+  "lookalikes": [
+   "gluta-renghas"
+  ],
+  "sources": [
+   "prosea"
+  ],
+  "wiki": "Mangifera caesia"
+ },
+ {
+  "id": "dimocarpus-malesianus",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Dimocarpus longan subsp. malesianus",
+  "names": {
+   "id": "Mata kucing",
+   "en": "Wild longan",
+   "alt": [
+    "Isau",
+    "Ihau"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "KAL",
+   "SUM"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Wild longan: translucent sweet flesh around a black seed.",
+   "id": "Lengkeng liar: daging bening manis membungkus biji hitam."
+  },
+  "identify": {
+   "en": "Clusters of small brown to green rough-skinned fruit.",
+   "id": "Tandan buah kecil berkulit kasar coklat hingga hijau."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ],
+  "wiki": "Dimocarpus longan"
+ },
+ {
+  "id": "nephelium-wild",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Nephelium ramboutan-ake, N. cuspidatum…",
+  "names": {
+   "id": "Pulasan / rambutan hutan",
+   "en": "Wild rambutans"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW",
+   "SUL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "seed": "caution"
+  },
+  "summary": {
+   "en": "Wild rambutan relatives with sweet translucent flesh. Do not eat the seeds raw.",
+   "id": "Kerabat rambutan liar berdaging bening manis. Jangan makan bijinya mentah."
+  },
+  "identify": {
+   "en": "Red to yellow fruit with short thick bumps or soft hairs.",
+   "id": "Buah merah hingga kuning dengan tonjolan tebal pendek atau rambut lunak."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "nephelium-lappaceum"
+  ],
+  "sources": [
+   "prosea"
+  ],
+  "wiki": "Nephelium ramboutan-ake"
+ },
+ {
+  "id": "litsea-garciae",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Litsea garciae",
+  "names": {
+   "id": "Engkala",
+   "en": "Engkala",
+   "alt": [
+    "Kalangkala",
+    "Mangkala"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Borneo forest fruit: pink skin, creamy avocado-like flesh, eaten after soaking briefly in hot salted water.",
+   "id": "Buah hutan Kalimantan: kulit merah muda, daging lembut seperti alpukat, dimakan setelah direndam sebentar di air garam panas."
+  },
+  "identify": {
+   "en": "Clusters of pink-red fruit sitting in a cup; aromatic leaves.",
+   "id": "Tandan buah merah muda yang duduk di cawan; daun beraroma."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "dialium-indum",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Dialium indum",
+  "names": {
+   "id": "Keranji",
+   "en": "Velvet tamarind"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit_pulp": "edible"
+  },
+  "summary": {
+   "en": "Thin, dry, sweet-sour orange pulp under a brittle velvety shell. Good energy snack, keeps well.",
+   "id": "Daging jingga tipis kering manis-asam di bawah kulit beludru rapuh. Camilan berenergi dan awet."
+  },
+  "identify": {
+   "en": "Small black velvety pods in large clusters on a tall tree.",
+   "id": "Polong kecil hitam berbeludru dalam tandan besar di pohon tinggi."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "flacourtia-rukam",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Flacourtia rukam",
+  "names": {
+   "id": "Rukem",
+   "en": "Indian prune"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "MAL"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Sour, astringent cherry-sized fruit; better rolled in the hands or with salt. Some trees have thorny trunks.",
+   "id": "Buah sebesar ceri, asam dan sepat; lebih enak diremas atau digarami. Beberapa pohon berduri di batang."
+  },
+  "identify": {
+   "en": "Shrub or tree with toothed leaves; dark red round fruit with a crown of styles.",
+   "id": "Perdu atau pohon berdaun bergerigi; buah bulat merah gelap bermahkota putik."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "flacourtia-inermis",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Flacourtia inermis",
+  "names": {
+   "id": "Lobi-lobi",
+   "en": "Batoko plum"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "MAL"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Very sour bright red fruit used like tamarind or eaten with salt and sugar.",
+   "id": "Buah merah cerah sangat asam, dipakai seperti asam atau dimakan dengan garam dan gula."
+  },
+  "identify": {
+   "en": "Clusters of glossy red cherry-like fruit on a thornless tree.",
+   "id": "Tandan buah merah mengilap mirip ceri di pohon tak berduri."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "syzygium-polycephalum",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Syzygium polycephalum",
+  "names": {
+   "id": "Kupa",
+   "en": "Kupa"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Dark purple sour-sweet berries in dense bunches; stains the mouth like juwet.",
+   "id": "Buah buni ungu gelap asam-manis dalam tandan rapat; menodai mulut seperti juwet."
+  },
+  "identify": {
+   "en": "Dense heads of small round purple-black fruit at branch ends.",
+   "id": "Kepala rapat buah bulat kecil ungu kehitaman di ujung cabang."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "syzygium-cumini"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "syzygium-malaccense",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Syzygium malaccense",
+  "names": {
+   "id": "Jambu bol",
+   "en": "Malay rose apple"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "flower": "edible",
+   "leaf_young": "edible"
+  },
+  "summary": {
+   "en": "Crisp, juicy pear-shaped fruit; pink flower tufts and young leaves also eaten. Many wild Syzygium are edible but taste varies.",
+   "id": "Buah renyah berair berbentuk pir; bunga merah muda dan daun muda juga dimakan. Banyak Syzygium liar bisa dimakan tetapi rasanya beragam."
+  },
+  "identify": {
+   "en": "Large glossy leaves; magenta pompom flowers; dark red bell-shaped fruit.",
+   "id": "Daun besar mengilap; bunga magenta seperti pompom; buah merah tua berbentuk lonceng."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "stelechocarpus-burahol",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Stelechocarpus burahol",
+  "names": {
+   "id": "Kepel",
+   "en": "Kepel apple"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Rare Javanese fruit with sweet, slightly grainy flesh. Pick only fully ripe fruit that yields to the touch.",
+   "id": "Buah langka Jawa berdaging manis agak berpasir. Petik hanya yang benar-benar matang dan empuk saat ditekan."
+  },
+  "identify": {
+   "en": "Round brown fruit clustered on the lower trunk of a tall, conical tree.",
+   "id": "Buah bulat coklat bergerombol di batang bawah pohon tinggi berbentuk kerucut."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "rhodomyrtus-tomentosa",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Rhodomyrtus tomentosa",
+  "names": {
+   "id": "Kemunting",
+   "en": "Rose myrtle",
+   "alt": [
+    "Karamunting",
+    "Harendong sabrang"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "heath",
+   "secondary",
+   "coast"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Purple berries, sweet when soft and dark. One of the few foods in kerangas heath and on sandy coasts.",
+   "id": "Buah ungu, manis saat lunak dan gelap. Salah satu dari sedikit makanan di hutan kerangas dan pantai berpasir."
+  },
+  "identify": {
+   "en": "Shrub with grey-woolly leaf undersides, 3 strong veins and pink 5-petal flowers.",
+   "id": "Perdu dengan bagian bawah daun berbulu kelabu, 3 tulang daun jelas, dan bunga merah muda berkelopak 5."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "melastoma-malabathricum"
+  ],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "eleiodoxa-conferta",
+  "kingdom": "plant",
+  "group": "palm",
+  "sci": "Eleiodoxa conferta",
+  "names": {
+   "id": "Kelubi",
+   "en": "Kelubi palm",
+   "alt": [
+    "Asam paya",
+    "Salak hutan"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "peat_swamp",
+   "freshwater_swamp"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "heart": "edible",
+   "spines": "caution"
+  },
+  "summary": {
+   "en": "Spiny swamp palm: very sour scaly fruit used for souring or pickled; the heart is edible.",
+   "id": "Palem rawa berduri: buah bersisik sangat asam untuk pengasam atau acar; umbutnya dapat dimakan."
+  },
+  "identify": {
+   "en": "Stemless clumping palm with spiny leaf stalks; clusters of reddish scaly fruit at the base.",
+   "id": "Palem berumpun tanpa batang dengan pelepah berduri; tandan buah bersisik kemerahan di pangkal."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "dracontomelon-dao",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Dracontomelon dao",
+  "names": {
+   "id": "Dahu",
+   "en": "Argus pheasant tree",
+   "alt": [
+    "Rau",
+    "Sengkuang"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUL",
+   "KAL",
+   "JAW",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "river_lake"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf_young": "edible"
+  },
+  "summary": {
+   "en": "Sour fruit eaten raw or cooked in soup; young leaves cooked as a vegetable.",
+   "id": "Buah asam dimakan mentah atau dimasak dalam sayur; daun muda dimasak sebagai sayur."
+  },
+  "identify": {
+   "en": "Huge riverside tree; round yellow fruit with a seed patterned like a face.",
+   "id": "Pohon raksasa di tepi sungai; buah bulat kuning dengan biji bermotif seperti wajah."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "diospyros-blancoi",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Diospyros blancoi",
+  "names": {
+   "id": "Bisbul",
+   "en": "Velvet apple",
+   "alt": [
+    "Buah mentega"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "SUL"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "fruit_skin": "caution"
+  },
+  "summary": {
+   "en": "Rich, cheese-scented flesh. Peel off the hairy skin, which irritates the mouth.",
+   "id": "Daging lembut beraroma keju. Kupas kulitnya yang berbulu karena mengiritasi mulut."
+  },
+  "identify": {
+   "en": "Reddish-brown velvety fruit the size of an apple.",
+   "id": "Buah coklat kemerahan berbulu halus sebesar apel."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "sandoricum-koetjape",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Sandoricum koetjape",
+  "names": {
+   "id": "Kecapi",
+   "en": "Santol",
+   "alt": [
+    "Sentul"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "seed": "toxic"
+  },
+  "summary": {
+   "en": "Sweet-sour pulp around large seeds. Never swallow the seeds — they cause bowel blockage and perforation.",
+   "id": "Daging asam-manis membungkus biji besar. Jangan menelan bijinya — dapat menyumbat dan melubangi usus."
+  },
+  "identify": {
+   "en": "Round yellow fruit with downy skin; leaves of 3 leaflets turning red when old.",
+   "id": "Buah bulat kuning berkulit berbulu halus; daun 3 anak daun yang memerah saat tua."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "cynometra-cauliflora",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Cynometra cauliflora",
+  "names": {
+   "id": "Namnam",
+   "en": "Nam-nam"
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "SUM"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Kidney-shaped wrinkled fruit on the trunk; sour, better cooked or with salt.",
+   "id": "Buah berbentuk ginjal berkerut di batang; asam, lebih enak dimasak atau digarami."
+  },
+  "identify": {
+   "en": "Small tree; brown wrinkled kidney-shaped pods on the trunk.",
+   "id": "Pohon kecil; buah coklat berkerut berbentuk ginjal di batang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "phyllanthus-acidus",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Phyllanthus acidus",
+  "names": {
+   "id": "Cermai",
+   "en": "Otaheite gooseberry",
+   "alt": [
+    "Ceremai"
+   ]
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf_young": "edible"
+  },
+  "summary": {
+   "en": "Very sour ribbed pale-yellow berries; young leaves cooked.",
+   "id": "Buah kuning pucat berusuk sangat asam; daun muda dimasak."
+  },
+  "identify": {
+   "en": "Clusters of waxy, ribbed, pale-yellow fruit along the branches.",
+   "id": "Tandan buah kuning pucat berlilin dan berusuk di sepanjang cabang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "vaccinium-varingiifolium",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Vaccinium varingiifolium",
+  "names": {
+   "id": "Cantigi",
+   "en": "Javanese blueberry",
+   "alt": [
+    "Manis rejo"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "NT"
+  ],
+  "habitats": [
+   "subalpine",
+   "montane_forest",
+   "volcanic"
+  ],
+  "parts": {
+   "fruit": "edible",
+   "leaf_young": "edible"
+  },
+  "summary": {
+   "en": "Small dark berries on high volcanoes (Gede, Papandayan, Bromo, Rinjani). Edible; young red leaves eaten too.",
+   "id": "Buah buni kecil gelap di gunung api tinggi (Gede, Papandayan, Bromo, Rinjani). Dapat dimakan; daun muda merah juga dimakan."
+  },
+  "identify": {
+   "en": "Shrub with small leathery leaves, red when young; bell-shaped flowers.",
+   "id": "Perdu berdaun kecil kaku, merah saat muda; bunga berbentuk lonceng."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "clidemia-hirta",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Clidemia hirta",
+  "names": {
+   "id": "Harendong bulu",
+   "en": "Koster's curse"
+  },
+  "status": "edible",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "secondary"
+  ],
+  "parts": {
+   "fruit": "edible"
+  },
+  "summary": {
+   "en": "Invasive hairy shrub with sweet blue-black berries.",
+   "id": "Perdu berbulu invasif dengan buah biru kehitaman yang manis."
+  },
+  "identify": {
+   "en": "Very hairy leaves with 5 parallel curved veins; small white flowers; dark berries.",
+   "id": "Daun sangat berbulu dengan 5 tulang daun melengkung sejajar; bunga putih kecil; buah gelap."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "melastoma-malabathricum"
+  ],
+  "sources": [
+   "general"
+  ]
+ },
+ {
+  "id": "willughbeia-spp",
+  "kingdom": "plant",
+  "group": "vine",
+  "sci": "Willughbeia spp.",
+  "names": {
+   "id": "Kubal",
+   "en": "Kubal (forest rubber fruit)",
+   "alt": [
+    "Gerit-gerit",
+    "Akar gerip"
+   ]
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL"
+  ],
+  "habitats": [
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit_pulp": "edible",
+   "latex": "caution"
+  },
+  "summary": {
+   "en": "Forest liana with orange fruit; sweet-sour pulp around the seeds is edible. Rinse off the sticky latex.",
+   "id": "Liana hutan berbuah jingga; daging asam-manis di sekitar biji dapat dimakan. Bilas getah lengketnya."
+  },
+  "identify": {
+   "en": "Woody climber with white latex; round orange fruit the size of a fist.",
+   "id": "Tumbuhan memanjat berkayu bergetah putih; buah bulat jingga sebesar kepalan."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Willughbeia"
+ },
+ {
+  "id": "pandanus-tectorius",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Pandanus tectorius",
+  "names": {
+   "id": "Pandan laut",
+   "en": "Screw pine"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "coast",
+   "mangrove"
+  ],
+  "parts": {
+   "fruit_ripe": "edible",
+   "seed": "edible",
+   "leaf": "caution"
+  },
+  "summary": {
+   "en": "Ripe orange keys: chew or cook the soft base, never eat the fibrous rest raw in quantity (oxalate irritation). Seeds edible roasted.",
+   "id": "Ruas buah jingga matang: kunyah atau masak bagian pangkal yang lunak, jangan makan sisa yang berserat mentah dalam jumlah banyak (iritasi oksalat). Biji bisa dimakan dibakar."
+  },
+  "identify": {
+   "en": "Coastal tree on stilt roots; spiral spiny leaves; pineapple-like fruit.",
+   "id": "Pohon pantai berakar tunjang; daun berduri tersusun spiral; buah seperti nanas."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "pandanus-conoideus"
+  ],
+  "sources": [
+   "general",
+   "prosea"
+  ]
+ },
+ {
+  "id": "pandanus-julianettii",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Pandanus julianettii, P. brosimos",
+  "names": {
+   "id": "Kelapa hutan / buah tawi",
+   "en": "Karuka nut",
+   "alt": [
+    "Karuka"
+   ]
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "PAP"
+  ],
+  "habitats": [
+   "montane_forest"
+  ],
+  "parts": {
+   "nut": "edible"
+  },
+  "summary": {
+   "en": "Highland Papua nut pandan: rich, oily nuts eaten raw or roasted; an important seasonal food.",
+   "id": "Pandan kacang dataran tinggi Papua: kacang kaya minyak dimakan mentah atau dibakar; makanan musiman penting."
+  },
+  "identify": {
+   "en": "Tall pandan on stilt roots at 1,800–3,000 m; heavy dark heads packed with long nuts.",
+   "id": "Pandan tinggi berakar tunjang di 1.800–3.000 m; kepala buah gelap berat berisi kacang panjang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "general"
+  ],
+  "wiki": "Pandanus julianettii"
+ },
+ {
+  "id": "inocarpus-fagifer",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Inocarpus fagifer",
+  "names": {
+   "id": "Gayam",
+   "en": "Tahitian chestnut"
+  },
+  "status": "processing",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "SUL",
+   "NT",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "secondary",
+   "river_lake"
+  ],
+  "parts": {
+   "seed": "processing"
+  },
+  "summary": {
+   "en": "Large kidney-shaped seeds are a staple in eastern Indonesia once boiled or roasted; raw seeds cause stomach upset.",
+   "id": "Biji besar berbentuk ginjal menjadi pangan pokok di Indonesia timur setelah direbus atau dibakar; biji mentah menyebabkan sakit perut."
+  },
+  "identify": {
+   "en": "Tree with fluted trunk near water; flattened, kidney-shaped single-seeded pods.",
+   "id": "Pohon berbatang beralur di dekat air; polong pipih berbentuk ginjal berbiji satu."
+  },
+  "prepare": {
+   "en": "Boil 30–60 min or roast until soft; discard the shell.",
+   "id": "Rebus 30–60 menit atau bakar hingga empuk; buang kulitnya."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "sterculia-foetida",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Sterculia foetida",
+  "names": {
+   "id": "Kepuh",
+   "en": "Java olive",
+   "alt": [
+    "Kelumpang"
+   ]
+  },
+  "status": "processing",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "NT",
+   "SUL"
+  ],
+  "habitats": [
+   "savanna",
+   "coast",
+   "secondary"
+  ],
+  "parts": {
+   "seed": "processing"
+  },
+  "summary": {
+   "en": "Seeds eaten only well roasted and in small amounts; raw seeds are purgative. Flowers smell foul.",
+   "id": "Biji dimakan hanya setelah dibakar matang dan sedikit; biji mentah menyebabkan diare. Bunga berbau busuk."
+  },
+  "identify": {
+   "en": "Tall tree with hand-shaped leaves; star of 5 large red woody pods splitting to show black seeds.",
+   "id": "Pohon tinggi berdaun menjari; 5 polong kayu merah besar berbentuk bintang merekah memperlihatkan biji hitam."
+  },
+  "prepare": {
+   "en": "Roast and peel; eat a handful at most.",
+   "id": "Bakar dan kupas; makan paling banyak segenggam."
+  },
+  "hazards": [
+   "gi_irritant"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "schleichera-oleosa",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Schleichera oleosa",
+  "names": {
+   "id": "Kesambi",
+   "en": "Ceylon oak"
+  },
+  "status": "edible",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "JAW",
+   "NT"
+  ],
+  "habitats": [
+   "savanna"
+  ],
+  "parts": {
+   "fruit_pulp": "edible",
+   "seed": "toxic"
+  },
+  "summary": {
+   "en": "Sour-sweet pulp of ripe fruit is edible. Seeds contain cyanide-releasing compounds — do not eat them.",
+   "id": "Daging buah matang asam-manis dapat dimakan. Biji mengandung senyawa pelepas sianida — jangan dimakan."
+  },
+  "identify": {
+   "en": "Dry-forest tree with bright red young leaves; small yellow egg-shaped fruit.",
+   "id": "Pohon hutan kering berdaun muda merah cerah; buah kuning kecil berbentuk telur."
+  },
+  "hazards": [
+   "cyanogenic"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "myristica-fragrans",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Myristica fragrans",
+  "names": {
+   "id": "Pala",
+   "en": "Nutmeg"
+  },
+  "status": "caution",
+  "famine": 1,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "MAL",
+   "SUL",
+   "PAP"
+  ],
+  "habitats": [
+   "secondary",
+   "lowland_forest"
+  ],
+  "parts": {
+   "fruit_pulp": "edible",
+   "seed": "toxic"
+  },
+  "summary": {
+   "en": "Maluku spice tree. The fruit flesh is candied and eaten; the seed (nutmeg) is a spice only — 2 or more teaspoons cause poisoning.",
+   "id": "Pohon rempah Maluku. Daging buah dimanisan dan dimakan; biji (pala) hanya untuk bumbu — 2 sendok teh atau lebih menyebabkan keracunan."
+  },
+  "identify": {
+   "en": "Yellow apricot-like fruit splitting to show a brown seed wrapped in red mace.",
+   "id": "Buah kuning mirip aprikot merekah memperlihatkan biji coklat berselaput fuli merah."
+  },
+  "hazards": [
+   "hallucinogen"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "shorea-macrophylla",
+  "kingdom": "plant",
+  "group": "nut_seed",
+  "sci": "Shorea macrophylla, S. stenoptera",
+  "names": {
+   "id": "Tengkawang",
+   "en": "Illipe nut"
+  },
+  "status": "processing",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "KAL",
+   "SUM"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "river_lake"
+  ],
+  "parts": {
+   "seed": "processing"
+  },
+  "summary": {
+   "en": "Winged seeds rich in fat. Traditionally soaked, dried and pressed for cooking fat; eat only processed.",
+   "id": "Biji bersayap kaya lemak. Secara tradisional direndam, dikeringkan, dan dikempa untuk minyak masak; makan hanya setelah diolah."
+  },
+  "identify": {
+   "en": "Giant riverside dipterocarp; masses of seeds with 2 long wings in mast years.",
+   "id": "Pohon meranti raksasa di tepi sungai; biji bersayap 2 panjang berlimpah di tahun berbuah serentak."
+  },
+  "prepare": {
+   "en": "Soak seeds 1–2 weeks, sun-dry, then roast or press for fat.",
+   "id": "Rendam biji 1–2 minggu, jemur, lalu sangrai atau kempa minyaknya."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ],
+  "wiki": "Shorea macrophylla"
+ },
+ {
+  "id": "ficus-racemosa",
+  "kingdom": "plant",
+  "group": "fruit",
+  "sci": "Ficus racemosa (and other figs)",
+  "names": {
+   "id": "Elo / ara",
+   "en": "Cluster fig",
+   "alt": [
+    "Loa",
+    "Lowa"
+   ]
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "habitats": [
+   "river_lake",
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "fruit_ripe": "edible",
+   "latex": "caution"
+  },
+  "summary": {
+   "en": "Ripe figs are edible and a key forest food — fig trees attract birds and animals. Eat only soft ripe figs; tear open to check for insects.",
+   "id": "Buah ara matang dapat dimakan dan menjadi pangan hutan utama — pohon ara menarik burung dan satwa. Makan hanya yang lunak dan matang; belah untuk memeriksa serangga."
+  },
+  "identify": {
+   "en": "Clusters of round figs directly on the trunk; milky latex.",
+   "id": "Tandan buah ara bulat langsung di batang; getah putih susu."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ],
+  "wiki": "Ficus racemosa"
+ },
+ {
+  "id": "caryota-mitis",
+  "kingdom": "plant",
+  "group": "palm",
+  "sci": "Caryota mitis",
+  "names": {
+   "id": "Sarai",
+   "en": "Fishtail palm",
+   "alt": [
+    "Genduru",
+    "Dudu"
+   ]
+  },
+  "status": "caution",
+  "famine": 2,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "heart": "edible",
+   "fruit": "toxic"
+  },
+  "summary": {
+   "en": "Heart (umbut) edible cooked. Never touch or eat the fruit — the pulp is full of oxalate needles that burn skin and mouth.",
+   "id": "Umbut dapat dimakan setelah dimasak. Jangan sentuh atau makan buahnya — dagingnya penuh jarum oksalat yang membakar kulit dan mulut."
+  },
+  "identify": {
+   "en": "Clumping palm with leaflets shaped like fish tails; strings of round red-to-black fruit.",
+   "id": "Palem berumpun dengan anak daun berbentuk ekor ikan; untaian buah bulat merah hingga hitam."
+  },
+  "hazards": [
+   "oxalate_raphides"
+  ],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "calamus-spp",
+  "kingdom": "plant",
+  "group": "palm",
+  "sci": "Calamus spp., Daemonorops spp.",
+  "names": {
+   "id": "Rotan",
+   "en": "Rattan"
+  },
+  "status": "edible",
+  "famine": 4,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "JAW",
+   "KAL",
+   "SUL",
+   "MAL",
+   "PAP"
+  ],
+  "habitats": [
+   "lowland_forest",
+   "secondary"
+  ],
+  "parts": {
+   "shoot": "edible",
+   "fruit": "edible",
+   "water": "edible",
+   "spines": "caution"
+  },
+  "summary": {
+   "en": "Survival staple: the growing heart (umbut rotan) is edible raw or boiled (bitter, boil twice); many scaly fruits are edible; cut canes drip drinkable water.",
+   "id": "Andalan bertahan hidup: umbut rotan dapat dimakan mentah atau direbus (pahit, rebus dua kali); banyak buah bersisik dapat dimakan; batang yang dipotong meneteskan air minum."
+  },
+  "identify": {
+   "en": "Spiny climbing palm with whip-like hooked tendrils; scaly fruit in clusters.",
+   "id": "Palem memanjat berduri dengan sulur seperti cambuk berkait; buah bersisik dalam tandan."
+  },
+  "prepare": {
+   "en": "Cut a 1 m section high then low to drain water. Peel the spiny sheath to reach the white heart.",
+   "id": "Potong bagian atas lalu bawah sepanjang 1 m untuk mengalirkan air. Kupas pelepah berduri untuk mendapatkan umbut putih."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea",
+   "fm21-76"
+  ],
+  "wiki": "Rattan"
+ },
+ {
+  "id": "oncosperma-tigillarium",
+  "kingdom": "plant",
+  "group": "palm",
+  "sci": "Oncosperma tigillarium",
+  "names": {
+   "id": "Nibung",
+   "en": "Nibung palm"
+  },
+  "status": "edible",
+  "famine": 3,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "SUM",
+   "KAL",
+   "JAW"
+  ],
+  "habitats": [
+   "mangrove",
+   "peat_swamp",
+   "coast"
+  ],
+  "parts": {
+   "heart": "edible",
+   "spines": "caution"
+  },
+  "summary": {
+   "en": "Clumping swamp palm; the heart is a good vegetable. The trunk is covered in long black spines.",
+   "id": "Palem rawa berumpun; umbutnya sayur yang baik. Batang dipenuhi duri hitam panjang."
+  },
+  "identify": {
+   "en": "Tall slender stems in clumps behind mangroves; black needle spines on trunk.",
+   "id": "Batang tinggi ramping berumpun di belakang mangrove; duri jarum hitam di batang."
+  },
+  "hazards": [],
+  "lookalikes": [],
+  "sources": [
+   "prosea"
+  ]
+ },
+ {
+  "id": "corypha-utan",
+  "kingdom": "plant",
+  "group": "palm",
+  "sci": "Corypha utan",
+  "names": {
+   "id": "Gewang",
+   "en": "Gebang palm"
+  },
+  "status": "processing",
+  "famine": 5,
+  "regions": [
+   "ID",
+   "SEA"
+  ],
+  "islands": [
+   "NT",
+   "JAW",
+   "SUL",
+   "MAL"
+  ],
+  "habitats": [
+   "savanna",
+   "coast"
+  ],
+  "parts": {
+   "pith": "processing",
+   "sap": "edible"
+  },
+  "summary": {
+   "en": "Famine food of Timor and Sumba: starch washed out of the trunk pith like sago, then cooked with grated coconut. Sap tapped for sugar.",
+   "id": "Pangan paceklik Timor dan Sumba: pati diperas dari empulur batang seperti sagu, lalu dimasak dengan kelapa parut. Nira disadap untuk gula."
+  },
+  "identify": {
+   "en": "Massive fan-leaved palm in dry savanna; flowers once with a huge crown then dies.",
+   "id": "Palem besar berdaun kipas di sabana kering; berbunga sekali dengan malai raksasa lalu mati."
+  },
+  "prepare": {
+   "en": "Fell, split and pound the pith; knead in water, let starch settle, dry it, then cook.",
+   "id": "Tebang, belah, dan tumbuk empulur; remas dalam air, endapkan pati, keringkan, lalu masak."
+  },
+  "hazards": [],
+  "lookalikes": [
+   "borassus-flabellifer"
+  ],
+  "sources": [
+   "gewang",
+   "prosea"
+  ]
+ }
+]

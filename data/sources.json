@@ -1,34 +1,197 @@
 [
- {"key":"general","title":"Widely documented culinary / ethnobotanical knowledge — verify with local experts","url":null},
- {"key":"fm21-76","title":"US Army Field Manual FM 21-76 / FM 3-05.70, Survival (public domain)","url":null},
- {"key":"prosea","title":"PROSEA — Plant Resources of South-East Asia","url":null},
- {"key":"purdue-famine","title":"Famine Foods database (R. Freedman), Purdue University","url":"https://www.purdue.edu/hla/sites/famine-foods/"},
- {"key":"pmc-gadung","title":"Estiasih et al. — Traditional detoxification of wild yam (Dioscorea hispida) tuber in chips processing, East Java","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC9761636"},
- {"key":"bioresources-gadung","title":"Hazrati et al. 2020 — Dioscorine removal by soaking, BioResources 15(3)","url":"https://bioresources.cnr.ncsu.edu/?p=31088"},
- {"key":"anu-konzo","title":"ANU Konzo Prevention Unit — cassava wetting method (Bradbury)","url":"https://biology.anu.edu.au/research/divisions/konzo-prevention-unit/about"},
- {"key":"keluak","title":"Buah keluak (Pangium edule) — NLB Singapore Infopedia; Villame-Gayagas et al. 2023 (pangi seed processing)","url":"https://eresources.nlb.gov.sg/infopedia/articles/SIP_2014-12-16_135833.html"},
- {"key":"cerbera","title":"Cerbera odollam poisoning — Menon et al. (PMC5363088); Misek et al. 2018 (PMC6075506)","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC5363088"},
- {"key":"hk-toxicplant","title":"Hospital Authority Hong Kong — Toxic Plants database","url":"https://www3.ha.org.hk/toxicplant/en/"},
- {"key":"inchem","title":"IPCS INCHEM — Poisons Information Monographs","url":"https://inchem.org"},
- {"key":"djenkol","title":"Bunawan et al. 2014 — Djenkolism: case report and literature review","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC3998865/"},
- {"key":"jamur-ipb","title":"Putra 2021 — Kasus-kasus keracunan jamur liar di Indonesia; Al-Kauniyah 2025 review of poisonous wild mushrooms in Indonesia","url":"https://garuda.kemdiktisaintek.go.id/documents/detail/2558811"},
- {"key":"msd-mushroom","title":"MSD Manual (ID) — Keracunan jamur","url":"https://www.msdmanuals.com/id/home/cedera-dan-keracunan/keracunan/keracunan-jamur-toadstool"},
- {"key":"cdc-ratlungworm","title":"CDC — Rat lungworm (Angiostrongylus); Banda Aceh survey 2025 (PLoS NTD)","url":"https://www.cdc.gov/angiostrongylus/about/"},
- {"key":"toad","title":"Trakulsrichai et al. 2020 — Toad poisoning: clinical characteristics and outcomes","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC7752649"},
- {"key":"cycas","title":"Acute Cycas seed poisoning in Taiwan (2004); Purdue Famine Foods — Cycas","url":"https://pubmed.ncbi.nlm.nih.gov/15083936/"},
- {"key":"jatropha","title":"INCHEM PIM — Jatropha curcas","url":"https://inchem.org/documents/pims/plant/jcurc.htm"},
- {"key":"alocasia","title":"Centre for Food Safety HK — Beware of food poisoning related to Giant Alocasia","url":"https://www.cfs.gov.hk/english/whatsnew/whatsnew_fst/whatsnew_fst_Beware_Food_Poisoning_Giant_Alocasia.html"},
- {"key":"cdc-water","title":"CDC — How to make water safe in an emergency","url":"https://www.cdc.gov/water-emergency/about"},
- {"key":"who-boil","title":"WHO — Boil water technical brief (2015)","url":"https://www.who.int/publications/i/item/WHO-FWC-WSH-15.02"},
- {"key":"who-tn5","title":"WHO Technical Note 5 — Emergency treatment of drinking-water at the point of use","url":"https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_05_Emergency_treatment_of_drinking_water_at_the_point_of_use.pdf"},
- {"key":"cdc-lepto","title":"CDC — Preventing leptospirosis after flooding","url":"https://www.cdc.gov/leptospirosis/prevention/"},
- {"key":"ivhhn","title":"IVHHN — Protection from breathing volcanic ash (via USGS Volcanic Ash)","url":"https://volcanoes.usgs.gov/volcanic_ash/health.html"},
- {"key":"msf-methanol","title":"MSF Methanol Poisoning Initiative; Kemenkes — bahaya miras oplosan","url":"https://methanolpoisoning.msf.org"},
- {"key":"who-snakebite","title":"WHO SEARO — Guidelines for the management of snakebites (2nd ed.)","url":null},
- {"key":"bnpb","title":"BNPB — Badan Nasional Penanggulangan Bencana guidance","url":"https://bnpb.go.id"},
- {"key":"bmkg","title":"BMKG — open earthquake data and early warnings","url":"https://data.bmkg.go.id/gempabumi/"},
- {"key":"sphere","title":"The Sphere Handbook — humanitarian minimum standards","url":"https://spherestandards.org/handbook/"},
- {"key":"who-ors","title":"WHO/UNICEF — Oral rehydration therapy","url":null},
- {"key":"rabies-who","title":"WHO — Rabies post-exposure prophylaxis","url":null},
- {"key":"uet-critique","title":"Critiques of the Universal Edibility Test (P. Kirtley & G. Dedman, 2023)","url":"https://paulkirtley.co.uk/2023/discussing-problems-universal-edibility-test/"}
+ {
+  "key": "general",
+  "title": "Widely documented culinary / ethnobotanical knowledge — verify with local experts",
+  "url": null
+ },
+ {
+  "key": "fm21-76",
+  "title": "US Army Field Manual FM 21-76 / FM 3-05.70, Survival (public domain)",
+  "url": null
+ },
+ {
+  "key": "prosea",
+  "title": "PROSEA — Plant Resources of South-East Asia",
+  "url": null
+ },
+ {
+  "key": "purdue-famine",
+  "title": "Famine Foods database (R. Freedman), Purdue University",
+  "url": "https://www.purdue.edu/hla/sites/famine-foods/"
+ },
+ {
+  "key": "pmc-gadung",
+  "title": "Estiasih et al. — Traditional detoxification of wild yam (Dioscorea hispida) tuber in chips processing, East Java",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9761636"
+ },
+ {
+  "key": "bioresources-gadung",
+  "title": "Hazrati et al. 2020 — Dioscorine removal by soaking, BioResources 15(3)",
+  "url": "https://bioresources.cnr.ncsu.edu/?p=31088"
+ },
+ {
+  "key": "anu-konzo",
+  "title": "ANU Konzo Prevention Unit — cassava wetting method (Bradbury)",
+  "url": "https://biology.anu.edu.au/research/divisions/konzo-prevention-unit/about"
+ },
+ {
+  "key": "keluak",
+  "title": "Buah keluak (Pangium edule) — NLB Singapore Infopedia; Villame-Gayagas et al. 2023 (pangi seed processing)",
+  "url": "https://eresources.nlb.gov.sg/infopedia/articles/SIP_2014-12-16_135833.html"
+ },
+ {
+  "key": "cerbera",
+  "title": "Cerbera odollam poisoning — Menon et al. (PMC5363088); Misek et al. 2018 (PMC6075506)",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5363088"
+ },
+ {
+  "key": "hk-toxicplant",
+  "title": "Hospital Authority Hong Kong — Toxic Plants database",
+  "url": "https://www3.ha.org.hk/toxicplant/en/"
+ },
+ {
+  "key": "inchem",
+  "title": "IPCS INCHEM — Poisons Information Monographs",
+  "url": "https://inchem.org"
+ },
+ {
+  "key": "djenkol",
+  "title": "Bunawan et al. 2014 — Djenkolism: case report and literature review",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3998865/"
+ },
+ {
+  "key": "jamur-ipb",
+  "title": "Putra 2021 — Kasus-kasus keracunan jamur liar di Indonesia; Al-Kauniyah 2025 review of poisonous wild mushrooms in Indonesia",
+  "url": "https://garuda.kemdiktisaintek.go.id/documents/detail/2558811"
+ },
+ {
+  "key": "msd-mushroom",
+  "title": "MSD Manual (ID) — Keracunan jamur",
+  "url": "https://www.msdmanuals.com/id/home/cedera-dan-keracunan/keracunan/keracunan-jamur-toadstool"
+ },
+ {
+  "key": "cdc-ratlungworm",
+  "title": "CDC — Rat lungworm (Angiostrongylus); Banda Aceh survey 2025 (PLoS NTD)",
+  "url": "https://www.cdc.gov/angiostrongylus/about/"
+ },
+ {
+  "key": "toad",
+  "title": "Trakulsrichai et al. 2020 — Toad poisoning: clinical characteristics and outcomes",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7752649"
+ },
+ {
+  "key": "cycas",
+  "title": "Acute Cycas seed poisoning in Taiwan (2004); Purdue Famine Foods — Cycas",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/15083936/"
+ },
+ {
+  "key": "jatropha",
+  "title": "INCHEM PIM — Jatropha curcas",
+  "url": "https://inchem.org/documents/pims/plant/jcurc.htm"
+ },
+ {
+  "key": "alocasia",
+  "title": "Centre for Food Safety HK — Beware of food poisoning related to Giant Alocasia",
+  "url": "https://www.cfs.gov.hk/english/whatsnew/whatsnew_fst/whatsnew_fst_Beware_Food_Poisoning_Giant_Alocasia.html"
+ },
+ {
+  "key": "cdc-water",
+  "title": "CDC — How to make water safe in an emergency",
+  "url": "https://www.cdc.gov/water-emergency/about"
+ },
+ {
+  "key": "who-boil",
+  "title": "WHO — Boil water technical brief (2015)",
+  "url": "https://www.who.int/publications/i/item/WHO-FWC-WSH-15.02"
+ },
+ {
+  "key": "who-tn5",
+  "title": "WHO Technical Note 5 — Emergency treatment of drinking-water at the point of use",
+  "url": "https://wedc-knowledge.lboro.ac.uk/resources/who_notes/WHO_TNE_05_Emergency_treatment_of_drinking_water_at_the_point_of_use.pdf"
+ },
+ {
+  "key": "cdc-lepto",
+  "title": "CDC — Preventing leptospirosis after flooding",
+  "url": "https://www.cdc.gov/leptospirosis/prevention/"
+ },
+ {
+  "key": "ivhhn",
+  "title": "IVHHN — Protection from breathing volcanic ash (via USGS Volcanic Ash)",
+  "url": "https://volcanoes.usgs.gov/volcanic_ash/health.html"
+ },
+ {
+  "key": "msf-methanol",
+  "title": "MSF Methanol Poisoning Initiative; Kemenkes — bahaya miras oplosan",
+  "url": "https://methanolpoisoning.msf.org"
+ },
+ {
+  "key": "who-snakebite",
+  "title": "WHO SEARO — Guidelines for the management of snakebites (2nd ed.)",
+  "url": null
+ },
+ {
+  "key": "bnpb",
+  "title": "BNPB — Badan Nasional Penanggulangan Bencana guidance",
+  "url": "https://bnpb.go.id"
+ },
+ {
+  "key": "bmkg",
+  "title": "BMKG — open earthquake data and early warnings",
+  "url": "https://data.bmkg.go.id/gempabumi/"
+ },
+ {
+  "key": "sphere",
+  "title": "The Sphere Handbook — humanitarian minimum standards",
+  "url": "https://spherestandards.org/handbook/"
+ },
+ {
+  "key": "who-ors",
+  "title": "WHO/UNICEF — Oral rehydration therapy",
+  "url": null
+ },
+ {
+  "key": "rabies-who",
+  "title": "WHO — Rabies post-exposure prophylaxis",
+  "url": null
+ },
+ {
+  "key": "uet-critique",
+  "title": "Critiques of the Universal Edibility Test (P. Kirtley & G. Dedman, 2023)",
+  "url": "https://paulkirtley.co.uk/2023/discussing-problems-universal-edibility-test/"
+ },
+ {
+  "key": "p106",
+  "title": "Permen LHK P.106/2018 — protected plant and animal species of Indonesia",
+  "url": "https://ksdae.kehutanan.go.id/assets/news/peraturan/P.106-2018_JENIS_TSL_.pdf"
+ },
+ {
+  "key": "magma",
+  "title": "MAGMA Indonesia (PVMBG) — volcano activity levels",
+  "url": "https://magma.esdm.go.id"
+ },
+ {
+  "key": "klhk-tn",
+  "title": "Ministry of Forestry — Indonesian national parks (KSDAE)",
+  "url": "https://ksdae.kehutanan.go.id"
+ },
+ {
+  "key": "gewang",
+  "title": "Witono et al. — traditional processing of gewang palm (Corypha utan) starch, Timor",
+  "url": "https://journal.biotrop.org/index.php/biotropia/article/view/999"
+ },
+ {
+  "key": "who-schisto",
+  "title": "WHO — Schistosomiasis fact sheet",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/schistosomiasis"
+ },
+ {
+  "key": "dendrocnide",
+  "title": "PROSEA — Dendrocnide stimulans (stinging tree)",
+  "url": "https://uses.plantnet-project.org/en/Dendrocnide_stimulans_(PROSEA)"
+ },
+ {
+  "key": "wikimedia",
+  "title": "Wikimedia Commons — freely licensed photos (credits shown per photo)",
+  "url": "https://commons.wikimedia.org"
+ }
 ]
