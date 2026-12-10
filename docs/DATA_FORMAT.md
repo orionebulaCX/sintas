@@ -76,3 +76,20 @@ Bilingual fields are open objects, so add a key (for example `"jv"` for Javanese
 **`data/places.json`**: national parks, volcanoes, peaks, lakes, waterfalls, karst, craters, coasts, wetlands and savanna. Each has `type`, `province`, `island`, `lat`/`lon`, optional `elev`, `habitats`, `hazards` (hazard keys), `dangers`, and `parent` (for example a volcano inside a national park). Advice common to a whole type, such as checking MAGMA for volcanoes, lives in `placeTypeAdvice` in `src/i18n.ts`, so entries hold only what is specific to them.
 
 **Photos.** `scripts/fetch-photos.mjs` runs in GitHub Actions through `.github/workflows/photos.yml`. It runs automatically when species, places or landscapes change, or by hand with "refresh". For each entry it takes the lead image of the Wikipedia article (then iNaturalist for species). It keeps only CC0, public-domain, CC BY and CC BY-SA images, saves them to `public/photos/<id>.webp`, and writes the credits to `data/photos.json`. The app shows the credit under every photo. Photos are bundled in the APK. On the web they are cached as they are viewed, or all at once from Settings → "Save all photos for offline". Photos are real, never generated, because a wrong picture in an identification guide can kill.
+
+## Orchids (v1.3)
+
+`data/orchids.json` is generated, not hand-written. To rebuild it:
+
+```
+python3 scripts/build-orchids.py --rda <rWCVPdata>/data        # or --csv <folder with Kew's wcvp.zip files>
+```
+
+It lists every accepted orchid species that Kew's World Checklist of Vascular Plants records as native to the Indonesian TDWG areas (Sumatera, Jawa, Borneo, Sulawesi, Lesser Sunda Is., Maluku, New Guinea). Rows are `[name, authors, islandBits, lifeform, confidence, flags, ipni, range]`.
+
+`confidence` matters because Borneo and New Guinea are shared:
+- `1`: recorded in Indonesia.
+- `2`: recorded for Borneo or New Guinea without the country.
+- `3`: recorded only on the Malaysian, Bruneian or Papua New Guinea side.
+
+The 28 orchids protected by P.106/2018 are listed in the script. The validator fails if there are fewer than 5,000 species. There are no photos.

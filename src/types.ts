@@ -74,6 +74,15 @@ export interface Place {
 /** Credit for a real photo fetched in CI (Wikimedia Commons / iNaturalist). */
 export interface PhotoCredit { file: string; w: number; h: number; credit: string; license: string; url: string }
 
+/** [name, authors, islandBits, lifeform (E/L/T/C/M), confidence 1|2|3, flags, ipni, WCVP range text] */
+export type OrchidRow = [string, string, number, string, 1 | 2 | 3, number, string, string];
+export interface OrchidSet {
+  source: string; wcvpVersion: string; built: string;
+  islandBits: Record<string, number>; flagBits: Record<string, number>;
+  counts: { total: number; inIndonesia: number; sideUnknown: number; neighbourOnly: number; genera: number; protected: number };
+  items: OrchidRow[];
+}
+
 export interface Pack {
   format: 'sintas-pack';
   formatVersion: number;
@@ -86,6 +95,7 @@ export interface Pack {
   habitats?: Habitat[];
   places?: Place[];
   photos?: Record<string, PhotoCredit>;
+  orchids?: OrchidSet;
   hazards: Hazard[];
   substances: Substance[];
   guides: Guide[];

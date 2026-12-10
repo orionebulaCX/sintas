@@ -315,3 +315,10 @@ label.check.done span { color: var(--muted); text-decoration: line-through; }
 .seg::-webkit-scrollbar { display: none; }
 .seg button { white-space: nowrap; flex: 1 0 auto; }
 .seg button { padding-left: 12px; padding-right: 12px; font-size: 15px; }
+/* ---- Orchids ---- */
+.row.orchid { grid-template-columns: 1fr auto; }
+.row.orchid.c3 .t { color: var(--muted); }
+.tag { font-size: 12px; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+.tag.prot { background: color-mix(in srgb, var(--brand, #6457E8) 14%, transparent); color: var(--brand, #6457E8); font-weight: 600; }
+.tag.dim { color: var(--muted); border: 1px solid var(--line, #ddd); }
+.orchid-card { margin-top: 12px; }

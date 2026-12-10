@@ -1,20 +1,21 @@
 {
   "format": "sintas-manifest",
   "formatVersion": 1,
-  "version": "2026.12.02.1",
+  "version": "2026.12.10.1",
   "minAppVersion": "1.0.0",
-  "publishedAt": "2026-12-02T12:03:27.311Z",
+  "publishedAt": "2026-12-10T05:47:01.047Z",
   "url": "pack.json",
-  "size": 658820,
-  "sha256": "9b2146e7ba0fb95b849b2c3a104b1d790609c8a0c908183c5e32df7bd4a59f1a",
+  "size": 1170549,
+  "sha256": "f49c6fc82b16676a1991dfadac6492f8649073f0192be0b657ce2acf02297d00",
   "counts": {
     "species": 360,
     "habitats": 14,
     "places": 154,
     "photos": 503,
+    "orchids": 6025,
     "hazards": 53,
     "substances": 28,
     "guides": 34,
-    "sources": 39
+    "sources": 41
   }
 }

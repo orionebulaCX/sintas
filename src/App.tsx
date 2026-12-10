@@ -17,6 +17,7 @@ import { loadGame } from './game/state';
 import IndexPage from './pages/IndexPage';
 import { SpeciesView, SubstanceView } from './pages/Detail';
 import { PlaceView, HabitatView } from './pages/Nature';
+import { OrchidsPage, OrchidView } from './pages/Orchids';
 import { GuideList, GuideView } from './pages/Guides';
 import Alerts from './pages/Alerts';
 import SOSPage from './pages/SOS';
@@ -60,6 +61,8 @@ export default function App() {
     case 'x': page = <SubstanceView id={p1} />; break;
     case 'p': page = <PlaceView id={p1} />; break;
     case 'h': page = <HabitatView id={p1} />; break;
+    case 'orchids': page = <OrchidsPage route={route} />; break;
+    case 'o': page = <OrchidView name={p1} />; break;
     case 'guides': page = <GuideList />; break;
     case 'g': page = <GuideView id={p1} />; break;
     case 'alerts': page = <Alerts />; break;
@@ -72,7 +75,7 @@ export default function App() {
     case 'walk': page = <Walk />; break;
     default: page = <Today />;
   }
-  const active = ['s', 'x', 'p', 'h', 'g', 'guides', 'index'].includes(p0) ? 'explore' : ['k', 'kawan'].includes(p0) ? 'kawan' : p0 === 'alerts' || p0 === 'sos' ? p0 : 'today';
+  const active = ['s', 'x', 'p', 'h', 'o', 'orchids', 'g', 'guides', 'index'].includes(p0) ? 'explore' : ['k', 'kawan'].includes(p0) ? 'kawan' : p0 === 'alerts' || p0 === 'sos' ? p0 : 'today';
   const tabs: [string, string, () => JSX.Element, string?][] = [
     ['today', '#/', Icon.home], ['explore', '#/index', Icon.leaf], ['kawan', '#/kawan', Icon.kawan], ['alerts', '#/alerts', Icon.wave], ['sos', '#/sos', Icon.sos, 'sos'],
   ];

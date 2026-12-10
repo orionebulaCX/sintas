@@ -5,6 +5,7 @@ import { useStore } from '../lib/store';
 import { go, href, type Route } from '../router';
 import { Icon, Pill, Famine, Photo, hasPhoto, statusOrder, subOrder } from '../components';
 import { NatureList } from './Nature';
+import { searchOrchids, OrchidRowLink } from './Orchids';
 import { L, t, groupLabel, statusShort, getLang, islandLabel, placeTypeOne } from '../i18n';
 import type { Species, Substance, Place } from '../types';
 import { GuideList } from './Guides';
@@ -28,6 +29,7 @@ export default function IndexPage({ route }: { route: Route }) {
   };
   const toggleSt = (s: string) => { const n = new Set(st); n.has(s) ? n.delete(s) : n.add(s); set({ st: [...n].join(',') }); };
 
+  const orchidHits = useMemo(() => searchOrchids(d.pack?.orchids, q), [d, q]);
   const items = useMemo(() => {
     type Item = { kind: 'species'; item: Species } | { kind: 'substance'; item: Substance } | { kind: 'place'; item: Place };
     if (q.trim()) {
@@ -67,6 +69,12 @@ export default function IndexPage({ route }: { route: Route }) {
             <button aria-pressed={tab === 'nature'} onClick={() => set({ tab: 'nature', st: '' })}>{t('nature')}</button>
           </div>
           {tab === 'guides' && <GuideList embedded />}
+          {(tab === 'living' || tab === 'nature') && d.pack?.orchids && (
+            <a className="card link orchid-card" href={href('orchids')}>
+              <b>{t('orchids')}</b><br />
+              <span className="small muted">{d.pack.orchids.counts.total.toLocaleString()} {t('orchidsCard')}</span>
+            </a>
+          )}
           {tab === 'nature' && <NatureList route={route} />}
           {tab !== 'guides' && tab !== 'nature' && <div className="chips" role="group" aria-label="status">
             {(tab === 'subs' ? subOrder : statusOrder).map((s) => (
@@ -91,7 +99,7 @@ export default function IndexPage({ route }: { route: Route }) {
       )}
 
       {(!['guides', 'nature'].includes(tab) || q.trim()) && <p className="count" aria-live="polite">{items.length} {t('results')}</p>}
-      {!items.length && (!['guides', 'nature'].includes(tab) || q.trim()) && <p className="muted">{t('noResults')}</p>}
+      {!items.length && !orchidHits.length && (!['guides', 'nature'].includes(tab) || q.trim()) && <p className="muted">{t('noResults')}</p>}
       <ul className="list" hidden={['guides', 'nature'].includes(tab) && !q.trim()}>
         {items.map((h) =>
           h.kind === 'species' ? (
@@ -130,6 +138,13 @@ export default function IndexPage({ route }: { route: Route }) {
           ),
         )}
       </ul>
+      {orchidHits.length > 0 && d.pack?.orchids && (
+        <>
+          <h2 className="sub">{t('orchidsShort')} ({orchidHits.length}{orchidHits.length >= 15 ? '+' : ''})</h2>
+          <ul className="list">{orchidHits.map((r) => <li key={r[0]}><OrchidRowLink set={d.pack!.orchids!} r={r} /></li>)}</ul>
+          {orchidHits.length >= 15 && <a className="btn ghost" href={href('orchids', { q })}>{t('showAll')}</a>}
+        </>
+      )}
     </>
   );
 }

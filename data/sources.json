@@ -193,5 +193,15 @@
   "key": "wikimedia",
   "title": "Wikimedia Commons — freely licensed photos (credits shown per photo)",
   "url": "https://commons.wikimedia.org"
+ },
+ {
+  "key": "wcvp",
+  "title": "World Checklist of Vascular Plants (WCVP), Royal Botanic Gardens, Kew — CC BY 4.0",
+  "url": "https://powo.science.kew.org/about-wcvp"
+ },
+ {
+  "key": "cites-orchids",
+  "title": "CITES Appendices — Orchidaceae (all species Appendix II; Paphiopedilum Appendix I)",
+  "url": "https://cites.org/eng/app/appendices.php"
  }
 ]
